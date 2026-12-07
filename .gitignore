@@ -1,0 +1,28 @@
+# --- Gradle ---
+.gradle/
+build/
+out/
+
+# --- Dev client instance: worlds, logs, extracted runtime ---
+run/
+logs/
+crash-reports/
+
+# --- IDE ---
+.idea/
+*.iml
+.vscode/
+
+# --- Java ---
+*.class
+hs_err_pid*
+replay_pid*
+
+# --- Local scratch ---
+*.log
+*.tmp
+
+# --- OS ---
+Thumbs.db
+.DS_Store
+desktop.ini

@@ -1,0 +1,166 @@
+class,id,name,category,subgroup,description
+a.uo,73,Cape,CLIENT,,Allows setting a custom player cape
+a.xm,78,Resource Pack Bypass,CLIENT,,Bypasses mandatory server resource packs
+a.xx,106,Protect,CLIENT,,Allows to anonymize names and skins
+a.x4,107,Middle Click Friend,CLIENT,,Adds players as friends with middle click
+a.xi,109,Transactions,CLIENT,,Displays transactions sent by the server
+a.ux,146,Spammer,CLIENT,,Automatically sends configured chat messages
+a.xB,160,Anti Packet Kick,CLIENT,,Prevents disconnects from invalid server packets
+a.um,166,Teams,CLIENT,,Prevents combat modules from targeting teammates
+a.xS,170,No Friend Damage,CLIENT,,Cancels attacks against marked friends
+a.hX,1,Trigger Bot,COMBAT,,Automatically hits entities when in range
+a.xQ,2,Auto Logout,COMBAT,,Logs you out when a player is nearby
+a.hE,3,Auto Shield Break,COMBAT,,Automatically breaks enemy shields
+a.hP,4,Hitbox,COMBAT,,Displays visible entity hitboxes
+a.hu,5,Kill Aura,COMBAT,,Automatically attacks nearby entities
+a.hq,6,Target Margin,COMBAT,,Invisible extension of entity hitboxes
+a.x6,8,Aim Assist,COMBAT,,Automatically aims toward entities
+a.hJ,9,Backtrack,COMBAT,,Delays incoming packets for an advantage
+a.hx,10,Auto Web,COMBAT,,Automatically places webs on enemies
+a.hi,11,Auto Trap,COMBAT,,Automatically traps nearby enemies
+a.x_,12,Anti Bot,COMBAT,,Distinguishes real players from bots
+a.hH,13,W-Tap,COMBAT,,Automatically performs W-Taps
+a.xj,14,Auto Drain,COMBAT,,Automatically picks up liquid from cobwebs
+a.xp,15,Auto Dripstone,COMBAT,,Automatically places dripstone and opens trapdoors
+a.hn,16,Auto Armor,COMBAT,,Automatically replaces worn armor
+a.hZ,17,No Miss,COMBAT,,Cancels attacks that would miss
+a.hF,18,Fake Lag,COMBAT,,Creates an artificial lag effect
+a.hg,19,Uncharge Block,COMBAT,,Prevents attacks below the set threshold
+a.hv,20,Reach,COMBAT,,Extends the player's attack reach
+a.xG,21,Auto MLG,COMBAT,,Places blocks below you to prevent fall damage
+a.hN,22,Auto Tool,COMBAT,,Automatically selects the best mining tool
+a.xd,23,Auto Jump Reset,COMBAT,,Reduces knockback by jumping when hit
+a.hc,24,Velocity,COMBAT,,Modifies the player's received knockback
+a.hk,27,Anchor Macro,COMBAT,,Automatically charges and explodes anchors
+a.ho,28,Auto Crystal,COMBAT,,Automatically places and breaks crystals
+a.hY,29,Auto Hit Crystal,COMBAT,,Automatically breaks nearby crystals
+a.hW,30,Auto Double Hand,COMBAT,,Automatically performs double hand
+a.he,31,Auto Totem,COMBAT,,Automatically manages your offhand totem
+a.hI,33,Crystal Optimizer,COMBAT,,Optimizes crystal explosion handling
+a.hK,67,Elytra Swapper,COMBAT,,Swaps your chestplate with an elytra
+a.h2,111,Projectile Aim Bot,COMBAT,,Automatically aims projectiles at targets
+a.hr,114,Air Anchor,COMBAT,,Allows placing anchors without block support
+a.hL,115,Mace Swap,COMBAT,,Automatically performs breach and windburst swaps
+a.ha,117,Auto Stun Slam,COMBAT,,Breaks shields then performs a mace slam
+a.h4,118,Auto Pearl Catch,COMBAT,,Catches airborne pearls using wind charges
+a.hC,119,Wind Hop,COMBAT,,Throws a wind charge beneath the player
+a.hh,120,Mace Aura,COMBAT,,Automatically attacks nearby targets with a mace
+a.hz,121,Double Tap,COMBAT,,Automatically performs an aerial D-Tap
+a.xO,127,Auto Potion,COMBAT,,Automatically uses selected potions
+a.hf,128,Spear Reach,COMBAT,,Extends reach through spear attribute swapping
+a.h0,135,Criticals,COMBAT,,Makes critical hits easier to perform
+a.hD,136,Target Lock,COMBAT,,Locks combat features onto one target
+a.xs,139,Attribute Swap,COMBAT,,Automatically performs item attribute swaps
+a.hR,141,Hotbar Restorer,COMBAT,,Restores the hotbar to a saved state
+a.x7,144,Auto GApple,COMBAT,,Automatically eats golden apples when needed
+a.ht,145,Pearl Chaser,COMBAT,,Automatically throws pearls toward players
+a.hs,148,Spear Lunge,COMBAT,,Automatically performs lunges with a spear
+a.h6,149,Spear Dash,COMBAT,,Automatically dashes in the selected direction
+a.h_,150,Spear Double Tap,COMBAT,,Performs spear and mace double taps
+a.hM,151,Knockback Displacement,COMBAT,,Pushes targets toward a custom direction
+a.hb,152,Mace Elytra Target,COMBAT,,Follows targets with fireworks and mace attacks
+a.hA,155,Shield Block,COMBAT,,Automatically equips a shield on right click
+a.hT,156,Shield Drain,COMBAT,,Rapidly attacks enemy shields to break them
+a.xf,161,Auto Clicker,COMBAT,,Automatically clicks while holding the attack key
+a.hy,163,Cart Assist,COMBAT,,Automatically performs insta-cart attacks
+a.h1,164,Auto X-Bow,COMBAT,,Automatically performs crossbow cart attacks
+a.h9,168,Refill,COMBAT,,Automatically refills selected hotbar items
+a.hU,171,Totem Hit,COMBAT,,Switches to given slot after hitting with totem
+a.h3,172,Auto Mace,COMBAT,,Makes fighting with Mace much easier
+a.hl,173,Cart Pop,COMBAT,,Automatically carts enemies after they pop a totem
+a.h8,174,Cart Pearl Catch,COMBAT,,Places TNT carts where enemy pearls land
+a.hV,175,Wind Charge Deflect,COMBAT,,Hits enemy wind charges away to stop pearl catches
+a.hm,183,Stun Web,COMBAT,,Places a web at an enemy's feet right after you hit them
+a.uD,34,Sprint,MOVEMENT,,Automatically keeps the player sprinting
+a.uq,35,Strafe,MOVEMENT,,Improves player strafing movement
+a.uF,36,No Fall,MOVEMENT,,Attempts to prevent incoming fall damage
+a.uu,37,No Push,MOVEMENT,,Prevents entities from pushing you
+a.uv,38,Scaffold,MOVEMENT,,Automatically places blocks while bridging
+a.uM,39,No Slow,MOVEMENT,,Reduces slowdown while using items
+a.ug,40,Trident Boost,MOVEMENT,,Allows trident boosting without water or rain
+a.uZ,41,Null Movement,MOVEMENT,,Prevents actions from blocking movement
+a.hp,42,Anti Web,MOVEMENT,,Allows faster movement through webs
+a.hj,43,Air Stuck,MOVEMENT,,Freezes the player's current movement
+a.uE,44,Flight,MOVEMENT,,Allows the player to fly
+a.h7,45,Blink,MOVEMENT,,Temporarily stops sending movement packets
+a.hd,46,Bow Boost,MOVEMENT,,Automatically performs a bow boost
+a.u0,47,Inventory Move,MOVEMENT,,Allows movement while screens are open
+a.uP,49,No Jump Delay,MOVEMENT,,Removes the delay between jumps
+a.hQ,50,Bridge Assist,MOVEMENT,,Automatically sneaks near block edges
+a.u2,51,Safe Walk,MOVEMENT,,Prevents walking off block edges
+a.ut,52,Parkour,MOVEMENT,,Automatically jumps at block edges
+a.uX,113,Super Firework,MOVEMENT,,Increases speed after using fireworks
+a.uA,133,Speed,MOVEMENT,,Increases the player's movement speed
+a.uc,134,Water Speed,MOVEMENT,,Increases movement speed while swimming
+a.uN,167,High Jump,MOVEMENT,,Allows the player to jump higher
+a.hG,169,Clutch,MOVEMENT,,Automatically places blocks while falling to prevent a fall
+a.hO,181,Fast Accel,MOVEMENT,,Speeds up acceleration while moving on the ground
+a.uJ,182,Instant Stop,MOVEMENT,,Brakes for one tick when forward movement is released
+a.uy,25,Auto Exp,PLAYER,,Throws experience bottles faster
+a.ur,26,Auto Market,PLAYER,,Automatically buys and sells market items
+a.uU,53,Custom FOV,PLAYER,,Allows setting a custom field of view
+a.uH,54,Anti Invisible,PLAYER,,Makes invisible entities visible
+a.uL,55,No Clip,PLAYER,,Allows targeting through selected entities and blocks
+a.un,57,No Break Delay,PLAYER,,Removes the block breaking delay
+a.u4,58,Nuker,PLAYER,,Automatically mines nearby blocks
+a.uw,59,Elytra Target,PLAYER,,Automatically uses fireworks toward targets
+a.uY,60,Click Actions,PLAYER,,Allows to create own actions
+a.u1,61,Anti Trap,PLAYER,,Hides rendering of selected entities
+a.ue,62,Fast Place,PLAYER,,Removes the right-click placement delay
+a.u3,63,Hit Sounds,PLAYER,,Plays a sound after successful hits
+a.uB,64,Slot Lock,PLAYER,,Prevents dropping items from selected slots
+a.ub,65,Multi Task,PLAYER,,Allows using multiple items simultaneously
+a.u8,66,Auto Fish,PLAYER,,Automatically fishes for the player
+a.uW,68,Chest Stealer,PLAYER,,Automatically takes loot from containers
+a.uT,69,No Miss Delay,PLAYER,,Removes the delay after missed attacks
+a.ua,70,Item Frame Blocker,PLAYER,,Prevents placing items into item frames
+a.uK,71,Full Bright,PLAYER,,Increases the game's brightness level
+a.u5,72,Fake Player,PLAYER,,Spawns a simulated player entity
+a.uI,74,Custom Camera Distance,PLAYER,,Changes the camera distance from player
+a.uR,75,Ghost Hand,PLAYER,,Allows opening containers through walls
+a.u9,76,Freecam,PLAYER,,Detaches the camera for free movement
+a.uC,77,No Swing,PLAYER,,Disables the player's swing animation
+a.uz,112,Lever Replace,PLAYER,,Automatically replaces levers and buttons
+a.ul,130,Auto Lever Replace,PLAYER,,Automatically destroys nearby levers
+a.uV,138,No Sign Screen,PLAYER,WORLD,Prevents the sign editing screen opening
+a.uk,143,Block Piercer,PLAYER,,Allows placing blocks through entity hitboxes
+a.uh,157,Mouse Tweaks,PLAYER,,Improves mouse-based inventory management
+a.Uu,79,Tracers,VISUALS,PLAYERS,Draws lines toward selected entities
+a.UH,80,Entity ESP,VISUALS,PLAYERS,Draws boxes around nearby entities
+a.Ug,82,Block ESP,VISUALS,WORLD,Highlights selected block types
+a.Uk,83,Target ESP,VISUALS,PLAYERS,Highlights the currently selected target
+a.Uc,84,Circle ESP,VISUALS,PLAYERS,Draws circles around selected entities
+a.U8,85,Sound ESP,VISUALS,WORLD,Highlights locations of nearby sounds
+a.ud,86,Glow,VISUALS,PLAYERS,Adds a glowing effect to entities
+a.UM,87,Trajectories,VISUALS,WORLD,Displays projected item trajectories
+a.us,88,Arrows,VISUALS,WORLD,Draws directional arrows toward entities
+a.uG,89,Jump Circle,VISUALS,PLAYERS,Draws a circle whenever you jump
+a.uQ,91,Health Indicators,VISUALS,PLAYERS,Displays player health above their heads
+a.uf,92,Aspect Ratio,VISUALS,WORLD,Changes the game's display aspect ratio
+a.Uo,93,Predictions,VISUALS,WORLD,Displays throwables trajectories
+a.UP,94,Swing Animations,VISUALS,PLAYERS,Changes the appearance of swing animations
+a.ui,95,View Model,VISUALS,PLAYERS,Changes the first-person view model
+a.UZ,96,XRay,VISUALS,WORLD,Allows viewing selected blocks through walls
+a.UE,97,Nametags,VISUALS,PLAYERS,Displays additional information above players
+a.up,98,Firework Spots,VISUALS,WORLD,Marks locations where fireworks were used
+a.uO,99,Logout Spots,VISUALS,PLAYERS,Marks locations where players logged out
+a.u_,100,Anti Blind,VISUALS,WORLD,Disables selected screen visual effects
+a.UD,101,Chams,VISUALS,PLAYERS,Renders selected entities through walls
+a.uj,122,China Hat,VISUALS,PLAYERS,Renders a hat above your player
+a.u6,123,Ambience,VISUALS,WORLD,Changes the world's visual ambience
+a.UW,124,Trails,VISUALS,PLAYERS,Renders visual trails behind players
+a.UJ,125,Particles,VISUALS,WORLD,Renders custom particles in the world
+a.Uy,126,Skeleton ESP,VISUALS,PLAYERS,Renders skeleton overlays on player models
+a.UX,129,Pop Chams,VISUALS,PLAYERS,Highlights players after totem pops
+a.UN,131,Outlines,VISUALS,PLAYERS,Renders outlines around selected entities
+a.Uq,132,Hand Chams,VISUALS,PLAYERS,Customizes hand colors and transparency
+a.u7,137,Friend Indicator,VISUALS,PLAYERS,Visually highlights players marked as friends
+a.Ul,140,Trap ESP,VISUALS,PLAYERS,Highlights potential player trap locations
+a.U1,147,Hole ESP,VISUALS,WORLD,Highlights nearby safe hole locations
+a.Ur,158,2D ESP,VISUALS,PLAYERS,Displays 2D target boxes through walls
+a.U0,159,Shield Status,VISUALS,PLAYERS,Displays shield status using visual colors
+a.UF,162,Soul Effects,VISUALS,PLAYERS,Spawns soul effects after killing entities
+a.Uv,177,Leak ESP,VISUALS,WORLD,"Reveals hidden storage, spawners and underground light"
+a.U2,178,Base Finder,VISUALS,WORLD,Finds likely bases and shows the evidence
+a.Ut,179,Activity Radar,VISUALS,WORLD,Shows where other players are active from what the server sends
+a.UA,180,Tunnel ESP,VISUALS,WORLD,Highlights tunnels and shafts dug by players

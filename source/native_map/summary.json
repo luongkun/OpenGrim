@@ -1,0 +1,13 @@
+{
+  "classes": 911,
+  "methods": 20749,
+  "registered_classes": 911,
+  "pool_a_classes": 1637,
+  "union_a_classes": 1639,
+  "missing_jar": 0,
+  "not_funcstart": 741,
+  "unique_jar_a_methods": 20749,
+  "name_status": {
+    "matched_jar": 20749
+  }
+}

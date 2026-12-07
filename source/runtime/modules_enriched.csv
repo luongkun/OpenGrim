@@ -1,0 +1,166 @@
+﻿class,id,name,category,subgroup,description,enabled,setting_count,direct_field_count,nested_setting_count,group_count,leaf_count,option_total,native_method_count,source_file,runtime_name
+a.hX,1,Trigger Bot,COMBAT,,Automatically hits entities when in range,False,21,14,7,3,18,151,36,grim_clean/final_source/modules/COMBAT/TriggerBot.java,This feature is not supported with Stream Proof
+a.xQ,2,Auto Logout,COMBAT,,Logs you out when a player is nearby,False,8,8,0,0,8,135,27,grim_clean/final_source/modules/COMBAT/AutoLogout.java,This feature is not supported with Stream Proof
+a.hE,3,Auto Shield Break,COMBAT,,Automatically breaks enemy shields,False,17,10,7,2,15,12,38,grim_clean/final_source/modules/COMBAT/AutoShieldBreak.java,This feature is not supported with Stream Proof
+a.hP,4,Hitbox,COMBAT,,Displays visible entity hitboxes,False,11,2,9,0,11,2,55,grim_clean/final_source/modules/COMBAT/Hitbox.java,This feature is not supported with Stream Proof
+a.hu,5,Kill Aura,COMBAT,,Automatically attacks nearby entities,False,38,19,19,4,34,48,86,grim_clean/final_source/modules/COMBAT/KillAura.java,This feature is not supported with Stream Proof
+a.hq,6,Target Margin,COMBAT,,Invisible extension of entity hitboxes,False,6,6,0,0,6,0,19,grim_clean/final_source/modules/COMBAT/TargetMargin.java,This feature is not supported with Stream Proof
+a.x6,8,Aim Assist,COMBAT,,Automatically aims toward entities,False,31,12,19,4,27,31,49,grim_clean/final_source/modules/COMBAT/AimAssist.java,This feature is not supported with Stream Proof
+a.hJ,9,Backtrack,COMBAT,,Delays incoming packets for an advantage,False,14,12,2,1,13,5,68,grim_clean/final_source/modules/COMBAT/Backtrack.java,This feature is not supported with Stream Proof
+a.hx,10,Auto Web,COMBAT,,Automatically places webs on enemies,False,31,18,13,2,29,33,27,grim_clean/final_source/modules/COMBAT/AutoWeb.java,This feature is not supported with Stream Proof
+a.hi,11,Auto Trap,COMBAT,,Automatically traps nearby enemies,False,35,22,13,2,33,36,55,grim_clean/final_source/modules/COMBAT/AutoTrap.java,This feature is not supported with Stream Proof
+a.x_,12,Anti Bot,COMBAT,,Distinguishes real players from bots,False,6,6,0,0,6,14,40,grim_clean/final_source/modules/COMBAT/AntiBot.java,This feature is not supported with Stream Proof
+a.hH,13,W-Tap,COMBAT,,Automatically performs W-Taps,False,5,5,0,0,5,3,28,grim_clean/final_source/modules/COMBAT/WTap.java,This feature is not supported with Stream Proof
+a.xj,14,Auto Drain,COMBAT,,Automatically picks up liquid from cobwebs,False,12,7,5,1,11,14,0,grim_clean/final_source/modules/COMBAT/AutoDrain.java,This feature is not supported with Stream Proof
+a.xp,15,Auto Dripstone,COMBAT,,Automatically places dripstone and opens trapdoors,False,1,1,0,0,1,0,30,grim_clean/final_source/modules/COMBAT/AutoDripstone.java,This feature is not supported with Stream Proof
+a.hn,16,Auto Armor,COMBAT,,Automatically replaces worn armor,False,22,12,10,3,19,144,18,grim_clean/final_source/modules/COMBAT/AutoArmor.java,This feature is not supported with Stream Proof
+a.hZ,17,No Miss,COMBAT,,Cancels attacks that would miss,False,5,2,3,1,4,4,19,grim_clean/final_source/modules/COMBAT/NoMiss.java,This feature is not supported with Stream Proof
+a.hF,18,Fake Lag,COMBAT,,Creates an artificial lag effect,False,10,8,2,1,9,5,52,grim_clean/final_source/modules/COMBAT/FakeLag.java,This feature is not supported with Stream Proof
+a.hg,19,Uncharge Block,COMBAT,,Prevents attacks below the set threshold,False,5,2,3,1,4,4,19,grim_clean/final_source/modules/COMBAT/UnchargeBlock.java,This feature is not supported with Stream Proof
+a.hv,20,Reach,COMBAT,,Extends the player's attack reach,False,2,2,0,0,2,0,20,grim_clean/final_source/modules/COMBAT/Reach.java,This feature is not supported with Stream Proof
+a.xG,21,Auto MLG,COMBAT,,Places blocks below you to prevent fall damage,False,4,4,0,0,4,6,31,grim_clean/final_source/modules/COMBAT/AutoMLG.java,This feature is not supported with Stream Proof
+a.hN,22,Auto Tool,COMBAT,,Automatically selects the best mining tool,False,6,1,5,1,5,4,24,grim_clean/final_source/modules/COMBAT/AutoTool.java,This feature is not supported with Stream Proof
+a.xd,23,Auto Jump Reset,COMBAT,,Reduces knockback by jumping when hit,False,4,4,0,0,4,0,25,grim_clean/final_source/modules/COMBAT/AutoJumpReset.java,This feature is not supported with Stream Proof
+a.hc,24,Velocity,COMBAT,,Modifies the player's received knockback,False,18,6,12,2,16,17,27,grim_clean/final_source/modules/COMBAT/Velocity.java,This feature is not supported with Stream Proof
+a.uy,25,Auto Exp,PLAYER,,Throws experience bottles faster,False,1,1,0,0,1,0,20,grim_clean/final_source/modules/PLAYER/AutoExp.java,This feature is not supported with Stream Proof
+a.ur,26,Auto Market,PLAYER,,Automatically buys and sells market items,False,3,3,0,0,3,260,61,grim_clean/final_source/modules/PLAYER/AutoMarket.java,This feature is not supported with Stream Proof
+a.hk,27,Anchor Macro,COMBAT,,Automatically charges and explodes anchors,False,30,11,19,3,27,152,74,grim_clean/final_source/modules/COMBAT/AnchorMacro.java,This feature is not supported with Stream Proof
+a.ho,28,Auto Crystal,COMBAT,,Automatically places and breaks crystals,False,11,11,0,0,11,130,48,grim_clean/final_source/modules/COMBAT/AutoCrystal.java,This feature is not supported with Stream Proof
+a.hY,29,Auto Hit Crystal,COMBAT,,Automatically breaks nearby crystals,False,14,7,7,2,12,140,28,grim_clean/final_source/modules/COMBAT/AutoHitCrystal.java,This feature is not supported with Stream Proof
+a.hW,30,Auto Double Hand,COMBAT,,Automatically performs double hand,False,6,6,0,0,6,5,36,grim_clean/final_source/modules/COMBAT/AutoDoubleHand.java,This feature is not supported with Stream Proof
+a.he,31,Auto Totem,COMBAT,,Automatically manages your offhand totem,False,23,13,10,3,20,146,30,grim_clean/final_source/modules/COMBAT/AutoTotem.java,This feature is not supported with Stream Proof
+a.hI,33,Crystal Optimizer,COMBAT,,Optimizes crystal explosion handling,False,0,0,0,0,0,0,19,grim_clean/final_source/modules/COMBAT/CrystalOptimizer.java,This feature is not supported with Stream Proof
+a.uD,34,Sprint,MOVEMENT,,Automatically keeps the player sprinting,False,7,7,0,0,7,5,0,grim_clean/final_source/modules/MOVEMENT/Sprint.java,This feature is not supported with Stream Proof
+a.uq,35,Strafe,MOVEMENT,,Improves player strafing movement,False,1,1,0,0,1,0,19,grim_clean/final_source/modules/MOVEMENT/Strafe.java,This feature is not supported with Stream Proof
+a.uF,36,No Fall,MOVEMENT,,Attempts to prevent incoming fall damage,False,0,0,0,0,0,0,15,grim_clean/final_source/modules/MOVEMENT/NoFall.java,This feature is not supported with Stream Proof
+a.uu,37,No Push,MOVEMENT,,Prevents entities from pushing you,False,2,2,0,0,2,2,22,grim_clean/final_source/modules/MOVEMENT/NoPush.java,This feature is not supported with Stream Proof
+a.uv,38,Scaffold,MOVEMENT,,Automatically places blocks while bridging,False,52,4,48,8,44,60,0,grim_clean/final_source/modules/MOVEMENT/Scaffold.java,This feature is not supported with Stream Proof
+a.uM,39,No Slow,MOVEMENT,,Reduces slowdown while using items,False,5,5,0,0,5,16,43,grim_clean/final_source/modules/MOVEMENT/NoSlow.java,This feature is not supported with Stream Proof
+a.ug,40,Trident Boost,MOVEMENT,,Allows trident boosting without water or rain,False,2,2,0,0,2,0,26,grim_clean/final_source/modules/MOVEMENT/TridentBoost.java,This feature is not supported with Stream Proof
+a.uZ,41,Null Movement,MOVEMENT,,Prevents actions from blocking movement,False,0,0,0,0,0,0,19,grim_clean/final_source/modules/MOVEMENT/NullMovement.java,This feature is not supported with Stream Proof
+a.hp,42,Anti Web,MOVEMENT,,Allows faster movement through webs,False,3,3,0,0,3,3,27,grim_clean/final_source/modules/MOVEMENT/AntiWeb.java,This feature is not supported with Stream Proof
+a.hj,43,Air Stuck,MOVEMENT,,Freezes the player's current movement,False,0,0,0,0,0,0,17,grim_clean/final_source/modules/MOVEMENT/AirStuck.java,This feature is not supported with Stream Proof
+a.uE,44,Flight,MOVEMENT,,Allows the player to fly,False,7,7,0,0,7,5,47,grim_clean/final_source/modules/MOVEMENT/Flight.java,This feature is not supported with Stream Proof
+a.h7,45,Blink,MOVEMENT,,Temporarily stops sending movement packets,False,9,7,2,1,8,133,29,grim_clean/final_source/modules/MOVEMENT/Blink.java,This feature is not supported with Stream Proof
+a.hd,46,Bow Boost,MOVEMENT,,Automatically performs a bow boost,False,10,2,8,1,9,11,29,grim_clean/final_source/modules/MOVEMENT/BowBoost.java,This feature is not supported with Stream Proof
+a.u0,47,Inventory Move,MOVEMENT,,Allows movement while screens are open,False,1,1,0,0,1,3,33,grim_clean/final_source/modules/MOVEMENT/InventoryMove.java,This feature is not supported with Stream Proof
+a.uP,49,No Jump Delay,MOVEMENT,,Removes the delay between jumps,False,0,0,0,0,0,0,15,grim_clean/final_source/modules/MOVEMENT/NoJumpDelay.java,This feature is not supported with Stream Proof
+a.hQ,50,Bridge Assist,MOVEMENT,,Automatically sneaks near block edges,False,12,6,6,1,11,11,35,grim_clean/final_source/modules/MOVEMENT/BridgeAssist.java,This feature is not supported with Stream Proof
+a.u2,51,Safe Walk,MOVEMENT,,Prevents walking off block edges,False,1,1,0,0,1,0,20,grim_clean/final_source/modules/MOVEMENT/SafeWalk.java,This feature is not supported with Stream Proof
+a.ut,52,Parkour,MOVEMENT,,Automatically jumps at block edges,False,2,2,0,0,2,0,20,grim_clean/final_source/modules/MOVEMENT/Parkour.java,This feature is not supported with Stream Proof
+a.uU,53,Custom FOV,PLAYER,,Allows setting a custom field of view,False,1,1,0,0,1,0,23,grim_clean/final_source/modules/PLAYER/CustomFOV.java,This feature is not supported with Stream Proof
+a.uH,54,Anti Invisible,PLAYER,,Makes invisible entities visible,False,11,2,9,1,10,10,0,grim_clean/final_source/modules/PLAYER/AntiInvisible.java,This feature is not supported with Stream Proof
+a.uL,55,No Clip,PLAYER,,Allows targeting through selected entities and blocks,False,6,2,4,2,4,4,19,grim_clean/final_source/modules/PLAYER/NoClip.java,This feature is not supported with Stream Proof
+a.un,57,No Break Delay,PLAYER,,Removes the block breaking delay,False,1,1,0,0,1,0,20,grim_clean/final_source/modules/PLAYER/NoBreakDelay.java,This feature is not supported with Stream Proof
+a.u4,58,Nuker,PLAYER,,Automatically mines nearby blocks,False,36,22,14,2,34,158,0,grim_clean/final_source/modules/PLAYER/Nuker.java,This feature is not supported with Stream Proof
+a.uw,59,Elytra Target,PLAYER,,Automatically uses fireworks toward targets,False,7,7,0,0,7,133,39,grim_clean/final_source/modules/PLAYER/ElytraTarget.java,This feature is not supported with Stream Proof
+a.uY,60,Click Actions,PLAYER,,Allows to create own actions,False,5,2,3,1,4,3,21,grim_clean/final_source/modules/PLAYER/ClickActions.java,This feature is not supported with Stream Proof
+a.u1,61,Anti Trap,PLAYER,,Hides rendering of selected entities,False,1,1,0,0,1,9,20,grim_clean/final_source/modules/PLAYER/AntiTrap.java,This feature is not supported with Stream Proof
+a.ue,62,Fast Place,PLAYER,,Removes the right-click placement delay,False,8,8,0,0,8,0,24,grim_clean/final_source/modules/PLAYER/FastPlace.java,This feature is not supported with Stream Proof
+a.u3,63,Hit Sounds,PLAYER,,Plays a sound after successful hits,False,5,5,0,0,5,9,25,grim_clean/final_source/modules/PLAYER/HitSounds.java,This feature is not supported with Stream Proof
+a.uB,64,Slot Lock,PLAYER,,Prevents dropping items from selected slots,False,1,1,0,0,1,0,21,grim_clean/final_source/modules/PLAYER/SlotLock.java,This feature is not supported with Stream Proof
+a.ub,65,Multi Task,PLAYER,,Allows using multiple items simultaneously,False,0,0,0,0,0,0,15,grim_clean/final_source/modules/PLAYER/MultiTask.java,This feature is not supported with Stream Proof
+a.u8,66,Auto Fish,PLAYER,,Automatically fishes for the player,False,8,8,0,0,8,0,28,grim_clean/final_source/modules/PLAYER/AutoFish.java,This feature is not supported with Stream Proof
+a.hK,67,Elytra Swapper,COMBAT,,Swaps your chestplate with an elytra,False,24,14,10,3,21,141,54,grim_clean/final_source/modules/COMBAT/ElytraSwapper.java,This feature is not supported with Stream Proof
+a.uW,68,Chest Stealer,PLAYER,,Automatically takes loot from containers,False,21,17,4,1,20,17,46,grim_clean/final_source/modules/PLAYER/ChestStealer.java,This feature is not supported with Stream Proof
+a.uT,69,No Miss Delay,PLAYER,,Removes the delay after missed attacks,False,0,0,0,0,0,0,15,grim_clean/final_source/modules/PLAYER/NoMissDelay.java,This feature is not supported with Stream Proof
+a.ua,70,Item Frame Blocker,PLAYER,,Prevents placing items into item frames,False,2,2,0,0,2,3,19,grim_clean/final_source/modules/PLAYER/ItemFrameBlocker.java,This feature is not supported with Stream Proof
+a.uK,71,Full Bright,PLAYER,,Increases the game's brightness level,False,4,4,0,0,4,3,0,grim_clean/final_source/modules/PLAYER/FullBright.java,This feature is not supported with Stream Proof
+a.u5,72,Fake Player,PLAYER,,Spawns a simulated player entity,True,2,2,0,0,2,0,42,grim_clean/final_source/modules/PLAYER/FakePlayer.java,This feature is not supported with Stream Proof
+a.uo,73,Cape,CLIENT,,Allows setting a custom player cape,False,4,4,0,0,4,13,27,grim_clean/final_source/modules/CLIENT/Cape.java,This feature is not supported with Stream Proof
+a.uI,74,Custom Camera Distance,PLAYER,,Changes the camera distance from player,False,2,2,0,0,2,0,0,grim_clean/final_source/modules/PLAYER/CustomCameraDistance.java,This feature is not supported with Stream Proof
+a.uR,75,Ghost Hand,PLAYER,,Allows opening containers through walls,False,0,0,0,0,0,0,19,grim_clean/final_source/modules/PLAYER/GhostHand.java,This feature is not supported with Stream Proof
+a.u9,76,Freecam,PLAYER,,Detaches the camera for free movement,False,7,5,2,1,6,3,46,grim_clean/final_source/modules/PLAYER/Freecam.java,This feature is not supported with Stream Proof
+a.uC,77,No Swing,PLAYER,,Disables the player's swing animation,False,2,2,0,0,2,0,19,grim_clean/final_source/modules/PLAYER/NoSwing.java,This feature is not supported with Stream Proof
+a.xm,78,Resource Pack Bypass,CLIENT,,Bypasses mandatory server resource packs,True,2,2,0,0,2,2,36,grim_clean/final_source/modules/CLIENT/ResourcePackBypass.java,This feature is not supported with Stream Proof
+a.Uu,79,Tracers,VISUALS,PLAYERS,Draws lines toward selected entities,False,14,5,9,1,13,14,0,grim_clean/final_source/modules/VISUALS/Tracers.java,This feature is not supported with Stream Proof
+a.UH,80,Entity ESP,VISUALS,PLAYERS,Draws boxes around nearby entities,False,16,7,9,1,15,12,0,grim_clean/final_source/modules/VISUALS/EntityESP.java,This feature is not supported with Stream Proof
+a.Ug,82,Block ESP,VISUALS,WORLD,Highlights selected block types,False,2,1,1,0,2,0,0,grim_clean/final_source/modules/VISUALS/BlockESP.java,This feature is not supported with Stream Proof
+a.Uk,83,Target ESP,VISUALS,PLAYERS,Highlights the currently selected target,False,22,2,20,2,20,12,0,grim_clean/final_source/modules/VISUALS/TargetESP.java,This feature is not supported with Stream Proof
+a.Uc,84,Circle ESP,VISUALS,PLAYERS,Draws circles around selected entities,False,17,8,9,1,16,14,0,grim_clean/final_source/modules/VISUALS/CircleESP.java,This feature is not supported with Stream Proof
+a.U8,85,Sound ESP,VISUALS,WORLD,Highlights locations of nearby sounds,True,3,3,0,0,3,0,0,grim_clean/final_source/modules/VISUALS/SoundESP.java,This feature is not supported with Stream Proof
+a.ud,86,Glow,VISUALS,PLAYERS,Adds a glowing effect to entities,False,10,1,9,1,9,10,0,grim_clean/final_source/modules/VISUALS/Glow.java,This feature is not supported with Stream Proof
+a.UM,87,Trajectories,VISUALS,WORLD,Displays projected item trajectories,True,4,4,0,0,4,0,0,grim_clean/final_source/modules/VISUALS/Trajectories.java,This feature is not supported with Stream Proof
+a.us,88,Arrows,VISUALS,WORLD,Draws directional arrows toward entities,True,14,5,9,1,13,10,0,grim_clean/final_source/modules/VISUALS/Arrows.java,This feature is not supported with Stream Proof
+a.uG,89,Jump Circle,VISUALS,PLAYERS,Draws a circle whenever you jump,False,31,9,22,3,28,12,0,grim_clean/final_source/modules/VISUALS/JumpCircle.java,This feature is not supported with Stream Proof
+a.uQ,91,Health Indicators,VISUALS,PLAYERS,Displays player health above their heads,False,12,3,9,1,11,10,0,grim_clean/final_source/modules/VISUALS/HealthIndicators.java,This feature is not supported with Stream Proof
+a.uf,92,Aspect Ratio,VISUALS,WORLD,Changes the game's display aspect ratio,False,2,2,0,0,2,4,0,grim_clean/final_source/modules/VISUALS/AspectRatio.java,This feature is not supported with Stream Proof
+a.Uo,93,Predictions,VISUALS,WORLD,Displays throwables trajectories,False,15,7,8,2,13,19,0,grim_clean/final_source/modules/VISUALS/Predictions.java,This feature is not supported with Stream Proof
+a.UP,94,Swing Animations,VISUALS,PLAYERS,Changes the appearance of swing animations,False,1,1,0,0,1,0,0,grim_clean/final_source/modules/VISUALS/SwingAnimations.java,This feature is not supported with Stream Proof
+a.ui,95,View Model,VISUALS,PLAYERS,Changes the first-person view model,False,30,6,24,3,27,0,27,grim_clean/final_source/modules/VISUALS/ViewModel.java,This feature is not supported with Stream Proof
+a.UZ,96,XRay,VISUALS,WORLD,Allows viewing selected blocks through walls,False,4,4,0,0,4,0,0,grim_clean/final_source/modules/VISUALS/XRay.java,This feature is not supported with Stream Proof
+a.UE,97,Nametags,VISUALS,PLAYERS,Displays additional information above players,False,23,14,9,1,22,21,0,grim_clean/final_source/modules/VISUALS/Nametags.java,This feature is not supported with Stream Proof
+a.up,98,Firework Spots,VISUALS,WORLD,Marks locations where fireworks were used,False,2,2,0,0,2,0,0,grim_clean/final_source/modules/VISUALS/FireworkSpots.java,This feature is not supported with Stream Proof
+a.uO,99,Logout Spots,VISUALS,PLAYERS,Marks locations where players logged out,False,7,7,0,0,7,132,0,grim_clean/final_source/modules/VISUALS/LogoutSpots.java,This feature is not supported with Stream Proof
+a.u_,100,Anti Blind,VISUALS,WORLD,Disables selected screen visual effects,False,2,2,0,0,2,9,0,grim_clean/final_source/modules/VISUALS/AntiBlind.java,This feature is not supported with Stream Proof
+a.UD,101,Chams,VISUALS,PLAYERS,Renders selected entities through walls,False,64,8,56,9,55,21,0,grim_clean/final_source/modules/VISUALS/Chams.java,This feature is not supported with Stream Proof
+a.xx,106,Protect,CLIENT,,Allows to anonymize names and skins,False,13,2,11,2,11,13,0,grim_clean/final_source/modules/CLIENT/Protect.java,This feature is not supported with Stream Proof
+a.x4,107,Middle Click Friend,CLIENT,,Adds players as friends with middle click,False,0,0,0,0,0,0,21,grim_clean/final_source/modules/CLIENT/MiddleClickFriend.java,This feature is not supported with Stream Proof
+a.xi,109,Transactions,CLIENT,,Displays transactions sent by the server,False,0,0,0,0,0,0,0,grim_clean/final_source/modules/CLIENT/Transactions.java,This feature is not supported with Stream Proof
+a.h2,111,Projectile Aim Bot,COMBAT,,Automatically aims projectiles at targets,False,13,7,6,1,12,2,23,grim_clean/final_source/modules/COMBAT/ProjectileAimBot.java,This feature is not supported with Stream Proof
+a.uz,112,Lever Replace,PLAYER,,Automatically replaces levers and buttons,False,3,3,0,0,3,5,28,grim_clean/final_source/modules/PLAYER/LeverReplace.java,This feature is not supported with Stream Proof
+a.uX,113,Super Firework,MOVEMENT,,Increases speed after using fireworks,False,1,1,0,0,1,0,18,grim_clean/final_source/modules/MOVEMENT/SuperFirework.java,This feature is not supported with Stream Proof
+a.hr,114,Air Anchor,COMBAT,,Allows placing anchors without block support,False,2,2,0,0,2,0,27,grim_clean/final_source/modules/COMBAT/AirAnchor.java,This feature is not supported with Stream Proof
+a.hL,115,Mace Swap,COMBAT,,Automatically performs breach and windburst swaps,False,11,3,8,2,9,8,26,grim_clean/final_source/modules/COMBAT/MaceSwap.java,This feature is not supported with Stream Proof
+a.ha,117,Auto Stun Slam,COMBAT,,Breaks shields then performs a mace slam,False,10,6,4,1,9,6,64,grim_clean/final_source/modules/COMBAT/AutoStunSlam.java,This feature is not supported with Stream Proof
+a.h4,118,Auto Pearl Catch,COMBAT,,Catches airborne pearls using wind charges,False,26,13,13,2,24,665,33,grim_clean/final_source/modules/COMBAT/AutoPearlCatch.java,This feature is not supported with Stream Proof
+a.hC,119,Wind Hop,COMBAT,,Throws a wind charge beneath the player,False,18,5,13,2,16,145,31,grim_clean/final_source/modules/COMBAT/WindHop.java,This feature is not supported with Stream Proof
+a.hh,120,Mace Aura,COMBAT,,Automatically attacks nearby targets with a mace,False,26,10,16,3,23,27,41,grim_clean/final_source/modules/COMBAT/MaceAura.java,This feature is not supported with Stream Proof
+a.hz,121,Double Tap,COMBAT,,Automatically performs an aerial D-Tap,False,0,0,0,0,0,0,23,grim_clean/final_source/modules/COMBAT/DoubleTap.java,This feature is not supported with Stream Proof
+a.uj,122,China Hat,VISUALS,PLAYERS,Renders a hat above your player,False,10,3,7,1,9,4,0,grim_clean/final_source/modules/VISUALS/ChinaHat.java,This feature is not supported with Stream Proof
+a.u6,123,Ambience,VISUALS,WORLD,Changes the world's visual ambience,False,25,4,21,5,20,20,0,grim_clean/final_source/modules/VISUALS/Ambience.java,Fog settings are not supported with Stream Proof
+a.UW,124,Trails,VISUALS,PLAYERS,Renders visual trails behind players,False,20,1,19,1,19,8,0,grim_clean/final_source/modules/VISUALS/Trails.java,This feature is not supported with Stream Proof
+a.UJ,125,Particles,VISUALS,WORLD,Renders custom particles in the world,False,14,7,7,1,13,19,0,grim_clean/final_source/modules/VISUALS/Particles.java,This feature is not supported with Stream Proof
+a.Uy,126,Skeleton ESP,VISUALS,PLAYERS,Renders skeleton overlays on player models,False,12,3,9,1,11,10,0,grim_clean/final_source/modules/VISUALS/SkeletonESP.java,This feature is not supported with Stream Proof
+a.xO,127,Auto Potion,COMBAT,,Automatically uses selected potions,False,12,12,0,0,12,16,49,grim_clean/final_source/modules/COMBAT/AutoPotion.java,This feature is not supported with Stream Proof
+a.hf,128,Spear Reach,COMBAT,,Extends reach through spear attribute swapping,False,6,2,4,1,5,4,29,grim_clean/final_source/modules/COMBAT/SpearReach.java,This feature is not supported with Stream Proof
+a.UX,129,Pop Chams,VISUALS,PLAYERS,Highlights players after totem pops,False,66,10,56,9,57,21,0,grim_clean/final_source/modules/VISUALS/PopChams.java,This feature is not supported with Stream Proof
+a.ul,130,Auto Lever Replace,PLAYER,,Automatically destroys nearby levers,False,2,2,0,0,2,2,33,grim_clean/final_source/modules/PLAYER/AutoLeverReplace.java,This feature is not supported with Stream Proof
+a.UN,131,Outlines,VISUALS,PLAYERS,Renders outlines around selected entities,False,25,16,9,1,24,16,0,grim_clean/final_source/modules/VISUALS/Outlines.java,This feature is not supported with Stream Proof
+a.Uq,132,Hand Chams,VISUALS,PLAYERS,Customizes hand colors and transparency,False,77,23,54,9,68,19,0,grim_clean/final_source/modules/VISUALS/HandChams.java,This feature is not supported with Stream Proof
+a.uA,133,Speed,MOVEMENT,,Increases the player's movement speed,False,10,10,0,0,10,6,0,grim_clean/final_source/modules/MOVEMENT/Speed.java,This feature is not supported with Stream Proof
+a.uc,134,Water Speed,MOVEMENT,,Increases movement speed while swimming,False,0,0,0,0,0,0,21,grim_clean/final_source/modules/MOVEMENT/WaterSpeed.java,This feature is not supported with Stream Proof
+a.h0,135,Criticals,COMBAT,,Makes critical hits easier to perform,False,27,7,20,5,22,5,37,grim_clean/final_source/modules/COMBAT/Criticals.java,This feature is not supported with Stream Proof
+a.hD,136,Target Lock,COMBAT,,Locks combat features onto one target,False,3,3,0,0,3,130,22,grim_clean/final_source/modules/COMBAT/TargetLock.java,This feature is not supported with Stream Proof
+a.u7,137,Friend Indicator,VISUALS,PLAYERS,Visually highlights players marked as friends,False,1,1,0,0,1,0,0,grim_clean/final_source/modules/VISUALS/FriendIndicator.java,This feature is not supported with Stream Proof
+a.uV,138,No Sign Screen,PLAYER,WORLD,Prevents the sign editing screen opening,False,0,0,0,0,0,0,15,grim_clean/final_source/modules/PLAYER/NoSignScreen.java,This feature is not supported with Stream Proof
+a.xs,139,Attribute Swap,COMBAT,,Automatically performs item attribute swaps,False,4,4,0,1,3,2,24,grim_clean/final_source/modules/COMBAT/AttributeSwap.java,This feature is not supported with Stream Proof
+a.Ul,140,Trap ESP,VISUALS,PLAYERS,Highlights potential player trap locations,False,4,4,0,0,4,9,0,grim_clean/final_source/modules/VISUALS/TrapESP.java,This feature is not supported with Stream Proof
+a.hR,141,Hotbar Restorer,COMBAT,,Restores the hotbar to a saved state,False,20,10,10,3,17,271,47,grim_clean/final_source/modules/COMBAT/HotbarRestorer.java,This feature is not supported with Stream Proof
+a.uk,143,Block Piercer,PLAYER,,Allows placing blocks through entity hitboxes,False,2,2,0,0,2,0,23,grim_clean/final_source/modules/PLAYER/BlockPiercer.java,This feature is not supported with Stream Proof
+a.x7,144,Auto GApple,COMBAT,,Automatically eats golden apples when needed,False,6,6,0,0,6,3,35,grim_clean/final_source/modules/COMBAT/AutoGApple.java,This feature is not supported with Stream Proof
+a.ht,145,Pearl Chaser,COMBAT,,Automatically throws pearls toward players,False,2,2,0,0,2,0,30,grim_clean/final_source/modules/COMBAT/PearlChaser.java,This feature is not supported with Stream Proof
+a.ux,146,Spammer,CLIENT,,Automatically sends configured chat messages,False,16,16,0,0,16,0,40,grim_clean/final_source/modules/CLIENT/Spammer.java,This feature is not supported with Stream Proof
+a.U1,147,Hole ESP,VISUALS,WORLD,Highlights nearby safe hole locations,True,16,16,0,0,16,2,0,grim_clean/final_source/modules/VISUALS/HoleESP.java,This feature is not supported with Stream Proof
+a.hs,148,Spear Lunge,COMBAT,,Automatically performs lunges with a spear,False,11,6,5,1,10,134,35,grim_clean/final_source/modules/COMBAT/SpearLunge.java,This feature is not supported with Stream Proof
+a.h6,149,Spear Dash,COMBAT,,Automatically dashes in the selected direction,False,13,8,5,1,12,136,42,grim_clean/final_source/modules/COMBAT/SpearDash.java,This feature is not supported with Stream Proof
+a.h_,150,Spear Double Tap,COMBAT,,Performs spear and mace double taps,False,13,4,9,2,11,10,36,grim_clean/final_source/modules/COMBAT/SpearDoubleTap.java,This feature is not supported with Stream Proof
+a.hM,151,Knockback Displacement,COMBAT,,Pushes targets toward a custom direction,False,7,7,0,0,7,136,62,grim_clean/final_source/modules/COMBAT/KnockbackDisplacement.java,This feature is not supported with Stream Proof
+a.hb,152,Mace Elytra Target,COMBAT,,Follows targets with fireworks and mace attacks,False,6,6,0,0,6,135,49,grim_clean/final_source/modules/COMBAT/MaceElytraTarget.java,This feature is not supported with Stream Proof
+a.hA,155,Shield Block,COMBAT,,Automatically equips a shield on right click,False,1,1,0,0,1,130,29,grim_clean/final_source/modules/COMBAT/ShieldBlock.java,This feature is not supported with Stream Proof
+a.hT,156,Shield Drain,COMBAT,,Rapidly attacks enemy shields to break them,False,3,3,0,0,3,2,25,grim_clean/final_source/modules/COMBAT/ShieldDrain.java,This feature is not supported with Stream Proof
+a.uh,157,Mouse Tweaks,PLAYER,,Improves mouse-based inventory management,False,7,7,0,0,7,8,44,grim_clean/final_source/modules/PLAYER/MouseTweaks.java,This feature is not supported with Stream Proof
+a.Ur,158,2D ESP,VISUALS,PLAYERS,Displays 2D target boxes through walls,False,12,2,10,1,11,10,0,grim_clean/final_source/modules/VISUALS/TwoDESP.java,This feature is not supported with Stream Proof
+a.U0,159,Shield Status,VISUALS,PLAYERS,Displays shield status using visual colors,False,5,5,0,0,5,0,0,grim_clean/final_source/modules/VISUALS/ShieldStatus.java,This feature is not supported with Stream Proof
+a.xB,160,Anti Packet Kick,CLIENT,,Prevents disconnects from invalid server packets,True,0,0,0,0,0,0,13,grim_clean/final_source/modules/CLIENT/AntiPacketKick.java,This feature is not supported with Stream Proof
+a.xf,161,Auto Clicker,COMBAT,,Automatically clicks while holding the attack key,False,10,10,0,0,10,7,36,grim_clean/final_source/modules/COMBAT/AutoClicker.java,This feature is not supported with Stream Proof
+a.UF,162,Soul Effects,VISUALS,PLAYERS,Spawns soul effects after killing entities,False,24,8,16,2,22,12,0,grim_clean/final_source/modules/VISUALS/SoulEffects.java,This feature is not supported with Stream Proof
+a.hy,163,Cart Assist,COMBAT,,Automatically performs insta-cart attacks,False,12,4,8,1,11,16,49,grim_clean/final_source/modules/COMBAT/CartAssist.java,This feature is not supported with Stream Proof
+a.h1,164,Auto X-Bow,COMBAT,,Automatically performs crossbow cart attacks,False,12,4,8,1,11,274,26,grim_clean/final_source/modules/COMBAT/AutoXBow.java,This feature is not supported with Stream Proof
+a.um,166,Teams,CLIENT,,Prevents combat modules from targeting teammates,False,0,0,0,0,0,0,0,grim_clean/final_source/modules/CLIENT/Teams.java,This feature is not supported with Stream Proof
+a.uN,167,High Jump,MOVEMENT,,Allows the player to jump higher,False,3,3,0,0,3,2,21,grim_clean/final_source/modules/MOVEMENT/HighJump.java,This feature is not supported with Stream Proof
+a.h9,168,Refill,COMBAT,,Automatically refills selected hotbar items,False,27,11,16,4,23,146,27,grim_clean/final_source/modules/COMBAT/Refill.java,This feature is not supported with Stream Proof
+a.hG,169,Clutch,MOVEMENT,,Automatically places blocks while falling to prevent a fall,False,22,4,18,2,20,21,0,grim_clean/final_source/modules/MOVEMENT/Clutch.java,This feature is not supported with Stream Proof
+a.xS,170,No Friend Damage,CLIENT,,Cancels attacks against marked friends,False,0,0,0,0,0,0,15,grim_clean/final_source/modules/CLIENT/NoFriendDamage.java,This feature is not supported with Stream Proof
+a.hU,171,Totem Hit,COMBAT,,Switches to given slot after hitting with totem,False,2,2,0,0,2,0,22,grim_clean/final_source/modules/COMBAT/TotemHit.java,This feature is not supported with Stream Proof
+a.h3,172,Auto Mace,COMBAT,,Makes fighting with Mace much easier,False,33,2,31,3,30,27,69,grim_clean/final_source/modules/COMBAT/AutoMace.java,This feature is not supported with Stream Proof
+a.hl,173,Cart Pop,COMBAT,,Automatically carts enemies after they pop a totem,False,13,5,8,1,12,11,31,grim_clean/final_source/modules/COMBAT/CartPop.java,This feature is not supported with Stream Proof
+a.h8,174,Cart Pearl Catch,COMBAT,,Places TNT carts where enemy pearls land,False,13,5,8,1,12,13,29,grim_clean/final_source/modules/COMBAT/CartPearlCatch.java,This feature is not supported with Stream Proof
+a.hV,175,Wind Charge Deflect,COMBAT,,Hits enemy wind charges away to stop pearl catches,False,11,3,8,1,10,11,26,grim_clean/final_source/modules/COMBAT/WindChargeDeflect.java,This feature is not supported with Stream Proof
+a.Uv,177,Leak ESP,VISUALS,WORLD,"Reveals hidden storage, spawners and underground light",False,21,10,11,2,19,10,0,grim_clean/final_source/modules/VISUALS/LeakESP.java,This feature is not supported with Stream Proof
+a.U2,178,Base Finder,VISUALS,WORLD,Finds likely bases and shows the evidence,False,17,12,5,2,15,29,0,grim_clean/final_source/modules/VISUALS/BaseFinder.java,This feature is not supported with Stream Proof
+a.Ut,179,Activity Radar,VISUALS,WORLD,Shows where other players are active from what the server sends,False,7,7,0,0,7,0,0,grim_clean/final_source/modules/VISUALS/ActivityRadar.java,This feature is not supported with Stream Proof
+a.UA,180,Tunnel ESP,VISUALS,WORLD,Highlights tunnels and shafts dug by players,False,7,7,0,0,7,4,0,grim_clean/final_source/modules/VISUALS/TunnelESP.java,This feature is not supported with Stream Proof
+a.hO,181,Fast Accel,MOVEMENT,,Speeds up acceleration while moving on the ground,False,3,3,0,0,3,0,0,grim_clean/final_source/modules/MOVEMENT/FastAccel.java,This feature is not supported with Stream Proof
+a.uJ,182,Instant Stop,MOVEMENT,,Brakes for one tick when forward movement is released,False,0,0,0,0,0,0,20,grim_clean/final_source/modules/MOVEMENT/InstantStop.java,This feature is not supported with Stream Proof
+a.hm,183,Stun Web,COMBAT,,Places a web at an enemy's feet right after you hit them,False,30,17,13,2,28,29,42,grim_clean/final_source/modules/COMBAT/StunWeb.java,This feature is not supported with Stream Proof

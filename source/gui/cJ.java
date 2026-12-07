@@ -1,0 +1,139 @@
+/*
+ * Grim Client 5.0 — recovered GUI source
+ *
+ * Original class : a/cJ
+ * Role           : UI scene wrapper around an OB root node
+ * Confidence     : high
+ *
+ * Binds a render root (OB k) into a render pass and tracks the root list,
+ * layout offsets, hit-test results and frame timestamps.  Constructed by yN
+ * (screen render) and CuN (HUD scene).
+ */
+
+package a;
+
+import java.util.List;
+import org.jspecify.annotations.Nullable;
+
+public class cJ {
+
+    /** Root node. */
+    private final OB k;
+
+    /** Root list. */
+    private final List<OB> B;
+
+    /** Layout offsets. */
+    private float N;
+    private float I;
+
+    /** Hovered node. */
+    private @Nullable OB n;
+
+    /** Focused node. */
+    private @Nullable OB R;
+
+    /** Frame timestamps. */
+    private long b;
+    private long u;
+    private long O;
+
+    /** Cached traversal arrays. */
+    private @Nullable OB[] P;
+    private int h;
+    private @Nullable OB[] p;
+    private int F;
+
+    public cJ(OB oB) {
+        this.k = oB;
+        this.B = new java.util.ArrayList<OB>();
+    }
+
+    /** Root node. */
+    public OB s() {
+        return this.k;
+    }
+
+    /** Sets the layout offset. */
+    public void M(float local1_1, float local2_2) {
+        this.N = local1_1;
+        this.I = local2_2;
+    }
+
+    private void P(Object[] local1_1) {
+    }
+
+    private static boolean s(Object[] var0) {
+        return false;
+    }
+
+    private static void y(Object[] objectArray) {
+    }
+
+    private static float b(Object[] objectArray) {
+        return 0.0f;
+    }
+
+    /** Sets the pointer snapshot. */
+    public void q(Po po) {
+    }
+
+    /** Layout width. */
+    public int Q() {
+        return (int)this.N;
+    }
+
+    /** Layout height. */
+    public int V() {
+        return (int)this.I;
+    }
+
+    private void r(Object[] objectArray) {
+    }
+
+    /** Hovered node. */
+    public @Nullable f m() {
+        return null;
+    }
+
+    public void M(@Nullable f f2) {
+    }
+
+    /** Whether a node is hovered. */
+    public boolean y() {
+        return this.n != null;
+    }
+
+    /** Whether a node is focused. */
+    public boolean u() {
+        return this.R != null;
+    }
+
+    /** First timestamp. */
+    public long z() {
+        return this.b;
+    }
+
+    /** Last timestamp. */
+    public long G() {
+        return this.u;
+    }
+
+    private void H(Object[] local1_1) {
+    }
+
+    private static boolean o(Object[] var0) {
+        return false;
+    }
+
+    public static void L(int n) {
+    }
+
+    public static int k() {
+        return 0;
+    }
+
+    public static int R() {
+        return 0;
+    }
+}

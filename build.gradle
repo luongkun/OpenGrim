@@ -1,0 +1,405 @@
+plugins {
+    id 'base'
+}
+
+group = 'dev.grim.recovered'
+version = '5.0-recovered'
+description = 'Reproducible packaging and verification of the recovered Grim Client 5.0 jar.'
+
+def payloadJar = layout.projectDirectory.file('payload/grim-client-5.0.jar')
+def recoveredJar = layout.buildDirectory.file('libs/grim-client-recovered.jar')
+def verificationReport = layout.buildDirectory.file('reports/recovery-verification.txt')
+def sourceDir = layout.projectDirectory.dir('source')
+def sourceSurfaceJar = layout.buildDirectory.file('libs/grim-client-5.0-source-surface.jar')
+def sourceValidationReport = layout.buildDirectory.file('reports/source-surface-validation.txt')
+
+def expectedDlls = [
+    'recovery-bundle/native/native-core.dll',
+    'recovery-bundle/native/native-agent.dll',
+    'recovery-bundle/native/jni-bridge.dll',
+]
+
+def sha256 = { File file ->
+    def digest = java.security.MessageDigest.getInstance('SHA-256')
+    file.withInputStream { input ->
+        byte[] buffer = new byte[1024 * 1024]
+        int read
+        while ((read = input.read(buffer)) != -1) {
+            digest.update(buffer, 0, read)
+        }
+    }
+    digest.digest().collect { String.format('%02x', ((int) it) & 0xff) }.join()
+}
+
+/*
+ * The build intentionally does not apply the Java plugin. The recovered sources
+ * under source/ are documentation/reference material and must not be compiled.
+ * The runnable artifact is the recovered jar itself, copied byte-for-byte from
+ * payload/ so repeated builds produce identical content.
+ */
+tasks.register('recoveredJar', Copy) {
+    group = 'build'
+    description = 'Copies the recovered payload to build/libs/grim-client-recovered.jar.'
+    from(payloadJar)
+    into(layout.buildDirectory.dir('libs'))
+    rename { 'grim-client-recovered.jar' }
+    inputs.file(payloadJar)
+    outputs.file(recoveredJar)
+
+    doFirst {
+        File source = payloadJar.asFile
+        if (!source.isFile()) {
+            throw new GradleException(
+                "Missing payload jar: ${source}. Place grim-client-5.0.jar in payload/."
+            )
+        }
+    }
+
+    doLast {
+        File artifact = recoveredJar.get().asFile
+        if (!artifact.isFile()) {
+            throw new GradleException("Build did not produce ${artifact}")
+        }
+        logger.lifecycle("Recovered jar: ${artifact}")
+        logger.lifecycle("SHA-256: ${sha256(artifact)}")
+    }
+}
+
+tasks.register('verifyRecoveredJar') {
+    group = 'verification'
+    description = 'Verifies fabric.mod.json, entrypoints, native DLLs, class count and copy integrity.'
+    dependsOn tasks.named('recoveredJar')
+    inputs.file(recoveredJar)
+    outputs.file(verificationReport)
+
+    doLast {
+        File artifact = recoveredJar.get().asFile
+        if (!artifact.isFile()) {
+            throw new GradleException("Recovered jar not found: ${artifact}")
+        }
+
+        def failures = []
+        def entrySizes = [:]
+        def dllMagic = [:]
+        int classCount = 0
+        int nestedJarCount = 0
+        def mod = null
+
+        new java.util.zip.ZipFile(artifact).withCloseable { zip ->
+            def entries = zip.entries()
+            while (entries.hasMoreElements()) {
+                def entry = entries.nextElement()
+                entrySizes[entry.name] = entry.size
+                if (entry.name.endsWith('.class')) {
+                    classCount++
+                }
+                if (entry.name.startsWith('META-INF/jars/') && entry.name.endsWith('.jar')) {
+                    nestedJarCount++
+                }
+            }
+
+            def modEntry = zip.getEntry('fabric.mod.json')
+            if (modEntry == null) {
+                failures << 'fabric.mod.json is missing'
+            } else {
+                try {
+                    mod = new groovy.json.JsonSlurper().parseText(
+                        zip.getInputStream(modEntry).getText('UTF-8')
+                    )
+                } catch (Exception exception) {
+                    failures << "fabric.mod.json is not valid JSON: ${exception.message}"
+                }
+            }
+
+            expectedDlls.each { String name ->
+                def entry = zip.getEntry(name)
+                if (entry == null || entry.size <= 0) {
+                    failures << "missing or empty native DLL: ${name}"
+                    dllMagic[name] = false
+                } else {
+                    byte[] magic = new byte[2]
+                    int read = zip.getInputStream(entry).withCloseable { input -> input.read(magic) }
+                    dllMagic[name] = read == 2 &&
+                        magic[0] == (byte) 0x4d && magic[1] == (byte) 0x5a
+                }
+            }
+        }
+
+        if (classCount <= 3900) {
+            failures << "class count is ${classCount}; expected more than 3900"
+        }
+
+        if (mod != null) {
+            if (!mod.id) {
+                failures << 'fabric.mod.json has no mod id'
+            }
+            def preLaunch = mod.entrypoints?.preLaunch
+            if (!(preLaunch instanceof List) ||
+                !preLaunch.collect { it.toString() }.contains('BundledRecovery')) {
+                failures << 'preLaunch entrypoint BundledRecovery is missing'
+            }
+            def client = mod.entrypoints?.client
+            if (!(client instanceof List) ||
+                !client.collect { it.toString() }.contains('RecoveryEntry')) {
+                failures << 'client entrypoint RecoveryEntry is missing'
+            }
+            if (mod.depends?.fabricloader != '>=0.20.1') {
+                failures << "fabricloader dependency is ${mod.depends?.fabricloader}; expected >=0.20.1"
+            }
+            if (mod.depends?.minecraft != '26.2') {
+                failures << "minecraft dependency is ${mod.depends?.minecraft}; expected 26.2"
+            }
+            if (mod.depends?.java != '>=25') {
+                failures << "java dependency is ${mod.depends?.java}; expected >=25"
+            }
+        }
+
+        ['BundledRecovery.class', 'RecoveryEntry.class', 'NativeBootstrap.class'].each { String name ->
+            if (!entrySizes.containsKey(name)) {
+                failures << "entrypoint/bootstrap class is missing: ${name}"
+            }
+        }
+
+        expectedDlls.each { String name ->
+            if (dllMagic[name] != true) {
+                failures << "native DLL is not a valid PE file: ${name}"
+            }
+        }
+
+        if (!entrySizes.containsKey('recovered.accesswidener')) {
+            failures << 'recovered.accesswidener is missing'
+        }
+
+        String artifactHash = sha256(artifact)
+        String payloadHash = sha256(payloadJar.asFile)
+        if (artifactHash != payloadHash) {
+            failures << 'output jar is not byte-identical to the payload jar'
+        }
+
+        def lines = []
+        lines << 'Grim Client recovered artifact verification'
+        lines << '=========================================='
+        lines << "artifact      : ${artifact.absolutePath}"
+        lines << "size bytes    : ${artifact.length()}"
+        lines << "sha256        : ${artifactHash}"
+        lines << "payload       : ${payloadJar.asFile.absolutePath}"
+        lines << "payload sha256: ${payloadHash}"
+        lines << "class count   : ${classCount} (required > 3900)"
+        lines << "fabric id     : ${mod?.id ?: 'n/a'}"
+        lines << "mod version   : ${mod?.version ?: 'n/a'}"
+        lines << "entrypoints   : preLaunch=${mod?.entrypoints?.preLaunch ?: []}, client=${mod?.entrypoints?.client ?: []}"
+        lines << "depends       : fabricloader=${mod?.depends?.fabricloader ?: 'n/a'}, minecraft=${mod?.depends?.minecraft ?: 'n/a'}, java=${mod?.depends?.java ?: 'n/a'}"
+        lines << "nested jars   : ${nestedJarCount}"
+        lines << "accesswidener : ${entrySizes.containsKey('recovered.accesswidener')}"
+        lines << 'native DLLs   :'
+        expectedDlls.each { String name ->
+            lines << "  ${name}: ${entrySizes[name] ?: 0} bytes, PE32=${dllMagic[name] == true}"
+        }
+        lines << "result        : ${failures.isEmpty() ? 'PASS' : 'FAIL'}"
+        if (!failures.isEmpty()) {
+            lines << 'failures      :'
+            failures.each { lines << "  - ${it}" }
+        }
+
+        File report = verificationReport.get().asFile
+        report.parentFile.mkdirs()
+        report.setText(lines.join(System.lineSeparator()) + System.lineSeparator(), 'UTF-8')
+        logger.lifecycle(lines.join(System.lineSeparator()))
+
+        if (!failures.isEmpty()) {
+            throw new GradleException(
+                'Recovered jar verification failed:\n - ' + failures.join('\n - ')
+            )
+        }
+    }
+}
+
+/*
+ * Readable source surface. This is reference material only: the tree is
+ * packaged as-is and is never compiled into the runnable jar.
+ */
+def countFilesWithSuffix = { File root, String suffix ->
+    if (!root.isDirectory()) {
+        return 0
+    }
+    int count = 0
+    root.eachFileRecurse { File file ->
+        if (file.isFile() && file.name.endsWith(suffix)) {
+            count++
+        }
+    }
+    count
+}
+
+def countJavaFiles = { File root -> countFilesWithSuffix(root, '.java') }
+def countCFiles = { File root -> countFilesWithSuffix(root, '.c') }
+
+def countCsvDataRows = { File file ->
+    if (!file.isFile()) {
+        return -1
+    }
+    List<String> lines = file.readLines('UTF-8').findAll { String line -> !line.trim().isEmpty() }
+    return lines.size() - 1
+}
+
+tasks.register('validateSourceSurface') {
+    group = 'verification'
+    description = 'Validates recovered source counts: 165 modules, 21 HUD widgets, 46 GUI classes, 97 hooks, 911 native classes / 20,749 methods.'
+    inputs.dir(sourceDir)
+    outputs.file(sourceValidationReport)
+
+    doLast {
+        File sourceRoot = sourceDir.asFile
+        if (!sourceRoot.isDirectory()) {
+            throw new GradleException("Missing source directory: ${sourceRoot}")
+        }
+
+        def failures = []
+        def expected = [
+            modules          : 165,
+            hudWidgets       : 21,
+            guiClasses       : 46,
+            hooks            : 97,
+            nativeClasses    : 911,
+            nativeMethods    : 20749,
+            decompiledFiles  : 912,
+        ]
+        def actual = [
+            modules          : countJavaFiles(new File(sourceRoot, 'modules')),
+            hudWidgets       : countJavaFiles(new File(sourceRoot, 'hud')),
+            guiClasses       : countJavaFiles(new File(sourceRoot, 'gui')),
+            hooks            : countJavaFiles(new File(sourceRoot, 'hooks')),
+            nativeClasses    : countCsvDataRows(new File(sourceRoot, 'native_map/classes.csv')),
+            nativeMethods    : countCsvDataRows(new File(sourceRoot, 'native_map/methods.csv')),
+            decompiledFiles  : countCFiles(new File(sourceRoot, 'native_map/decomp')),
+        ]
+
+        def indexExpectations = [
+            'mapping/modules.csv'     : expected.modules,
+            'mapping/hud_widgets.csv' : expected.hudWidgets,
+            'modules/index.csv'       : expected.modules,
+            'gui/index.csv'           : expected.guiClasses,
+            'hooks/index.csv'         : expected.hooks,
+        ]
+        indexExpectations.each { String relativePath, int expectedRows ->
+            actual[relativePath] = countCsvDataRows(new File(sourceRoot, relativePath))
+            if (actual[relativePath] != expectedRows) {
+                failures << "${relativePath} has ${actual[relativePath]} data rows; expected ${expectedRows}"
+            }
+        }
+
+        expected.each { String key, int expectedValue ->
+            if (actual[key] != expectedValue) {
+                failures << "${key} count is ${actual[key]}; expected ${expectedValue}"
+            }
+        }
+
+        def summaryFile = new File(sourceRoot, 'native_map/summary.json')
+        def summary = null
+        if (!summaryFile.isFile()) {
+            failures << 'native_map/summary.json is missing'
+        } else {
+            try {
+                summary = new groovy.json.JsonSlurper().parseText(summaryFile.getText('UTF-8'))
+            } catch (Exception exception) {
+                failures << "native_map/summary.json is not valid JSON: ${exception.message}"
+            }
+        }
+        if (summary != null) {
+            if (summary.classes != expected.nativeClasses) {
+                failures << "summary.json classes is ${summary.classes}; expected ${expected.nativeClasses}"
+            }
+            if (summary.methods != expected.nativeMethods) {
+                failures << "summary.json methods is ${summary.methods}; expected ${expected.nativeMethods}"
+            }
+            if (summary.registered_classes != expected.nativeClasses) {
+                failures << "summary.json registered_classes is ${summary.registered_classes}; expected ${expected.nativeClasses}"
+            }
+        }
+
+        def lines = []
+        lines << 'Grim Client recovered source-surface validation'
+        lines << '================================================'
+        lines << "source root       : ${sourceRoot.absolutePath}"
+        lines << "modules           : ${actual.modules} .java files (expected ${expected.modules})"
+        lines << "HUD widgets       : ${actual.hudWidgets} .java files (expected ${expected.hudWidgets})"
+        lines << "GUI classes       : ${actual.guiClasses} .java files (expected ${expected.guiClasses})"
+        lines << "hooks             : ${actual.hooks} .java files (expected ${expected.hooks})"
+        lines << "native classes    : ${actual.nativeClasses} CSV rows (expected ${expected.nativeClasses})"
+        lines << "native methods    : ${actual.nativeMethods} CSV rows (expected ${expected.nativeMethods})"
+        lines << "decompiled C files: ${actual.decompiledFiles} (expected ${expected.decompiledFiles}: 911 registrars + initClass)"
+        lines << 'indexes           :'
+        indexExpectations.each { String relativePath, int expectedRows ->
+            lines << "  ${relativePath}: ${actual[relativePath]} rows (expected ${expectedRows})"
+        }
+        lines << "summary.json      : classes=${summary?.classes ?: 'n/a'}, methods=${summary?.methods ?: 'n/a'}, registered_classes=${summary?.registered_classes ?: 'n/a'}"
+        lines << "result            : ${failures.isEmpty() ? 'PASS' : 'FAIL'}"
+        if (!failures.isEmpty()) {
+            lines << 'failures          :'
+            failures.each { lines << "  - ${it}" }
+        }
+
+        File report = sourceValidationReport.get().asFile
+        report.parentFile.mkdirs()
+        report.setText(lines.join(System.lineSeparator()) + System.lineSeparator(), 'UTF-8')
+        logger.lifecycle(lines.join(System.lineSeparator()))
+
+        if (!failures.isEmpty()) {
+            throw new GradleException(
+                'Recovered source-surface validation failed:\n - ' + failures.join('\n - ')
+            )
+        }
+    }
+}
+
+tasks.register('sourceSurfaceJar', Jar) {
+    group = 'build'
+    description = 'Packages the cleaned source/ tree as a readable, non-compiled source reference jar.'
+    dependsOn tasks.named('validateSourceSurface')
+    archiveFileName = 'grim-client-5.0-source-surface.jar'
+    destinationDirectory = layout.buildDirectory.dir('libs')
+    from(sourceDir)
+    includeEmptyDirs = false
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    outputs.file(sourceSurfaceJar)
+
+    manifest {
+        attributes(
+            'Implementation-Title': 'Grim Client 5.0 recovered source surface',
+            'Implementation-Version': project.version,
+            'Source-Surface-Mode': 'reference-only; not compiled',
+            'Source-Surface-Counts': '165 modules; 21 HUD widgets; 46 GUI classes; 97 hooks; 911 native classes; 20749 native methods'
+        )
+    }
+
+    doLast {
+        File artifact = sourceSurfaceJar.get().asFile
+        if (!artifact.isFile()) {
+            throw new GradleException("Build did not produce ${artifact}")
+        }
+        logger.lifecycle("Source-surface jar: ${artifact}")
+        logger.lifecycle("SHA-256: ${sha256(artifact)}")
+    }
+}
+
+tasks.named('assemble') {
+    dependsOn tasks.named('recoveredJar'), tasks.named('sourceSurfaceJar')
+}
+
+tasks.named('check') {
+    dependsOn tasks.named('verifyRecoveredJar'), tasks.named('validateSourceSurface')
+}
+
+def configureBuildTask = { task ->
+    task.group = 'build'
+    task.description = 'Builds and verifies the runnable recovered client jar plus the source-surface reference archive.'
+    task.dependsOn tasks.named('assemble'), tasks.named('check')
+}
+
+def existingBuild = tasks.findByName('build')
+if (existingBuild == null) {
+    tasks.register('build') { configureBuildTask(it) }
+} else {
+    configureBuildTask(existingBuild)
+}

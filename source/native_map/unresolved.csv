@@ -1,0 +1,5 @@
+class,method_name,descriptor,status,reason
+NativeBootstrap,installHooks,(Ljava/lang/String;)Z,UNRESOLVED,implemented by jni-bridge.dll export Java_NativeBootstrap_installHooks; not in native-core initClass map
+NativeBootstrap,bindLoader,(J)V,UNRESOLVED,implemented by jni-bridge.dll export Java_NativeBootstrap_bindLoader; not in native-core initClass map
+NativeBootstrap,traceNativeFailure,(J)V,UNRESOLVED,implemented by jni-bridge.dll export Java_NativeBootstrap_traceNativeFailure; not in native-core initClass map
+native/Loader,initClass,(Ljava/lang/Class;)V,UNRESOLVED,implemented by jni-bridge.dll; native-core only supplies the 0x1A80 entry point reached through bindLoader

@@ -1,0 +1,309 @@
+area,class_,name,category,total,native,high,medium,low,asm,java,visible,verified,findings,clean,file
+module,a.uo,Cape,CLIENT,28,27,5,1,21,1,1,62.5,25.0,0,clean,modules\CLIENT\Cape.java
+module,a.xm,Resource Pack Bypass,CLIENT,41,36,5,1,30,0,5,63.4,26.8,6,noisy,modules\CLIENT\ResourcePackBypass.java
+module,a.xx,Protect,CLIENT,70,0,0,0,0,0,70,100.0,100.0,25,noisy,modules\CLIENT\Protect.java
+module,a.x4,Middle Click Friend,CLIENT,22,21,1,0,20,1,1,54.5,9.1,0,clean,modules\CLIENT\MiddleClickFriend.java
+module,a.xi,Transactions,CLIENT,17,0,0,0,0,0,17,100.0,100.0,5,minor,modules\CLIENT\Transactions.java
+module,a.ux,Spammer,CLIENT,41,40,1,0,39,0,1,52.4,4.9,0,clean,modules\CLIENT\Spammer.java
+module,a.xB,Anti Packet Kick,CLIENT,16,13,0,0,13,0,3,59.4,18.8,0,clean,modules\CLIENT\AntiPacketKick.java
+module,a.um,Teams,CLIENT,25,0,0,0,0,0,25,100.0,100.0,0,clean,modules\CLIENT\Teams.java
+module,a.xS,No Friend Damage,CLIENT,16,15,1,0,14,0,1,56.2,12.5,0,clean,modules\CLIENT\NoFriendDamage.java
+module,a.hX,Trigger Bot,COMBAT,37,36,3,4,29,2,1,60.8,21.6,0,clean,modules\COMBAT\TriggerBot.java
+module,a.xQ,Auto Logout,COMBAT,28,27,1,0,26,0,1,53.6,7.1,0,clean,modules\COMBAT\AutoLogout.java
+module,a.hE,Auto Shield Break,COMBAT,39,38,2,1,35,1,1,55.1,10.3,0,clean,modules\COMBAT\AutoShieldBreak.java
+module,a.hP,Hitbox,COMBAT,57,55,21,2,32,3,2,71.9,43.9,5,minor,modules\COMBAT\Hitbox.java
+module,a.hu,Kill Aura,COMBAT,93,86,41,5,40,3,7,78.5,57.0,6,noisy,modules\COMBAT\KillAura.java
+module,a.hq,Target Margin,COMBAT,23,19,1,1,17,0,4,63.0,26.1,12,noisy,modules\COMBAT\TargetMargin.java
+module,a.x6,Aim Assist,COMBAT,55,49,23,0,26,0,6,76.4,52.7,16,noisy,modules\COMBAT\AimAssist.java
+module,a.hJ,Backtrack,COMBAT,72,68,25,1,42,2,4,70.8,41.7,26,noisy,modules\COMBAT\Backtrack.java
+module,a.hx,Auto Web,COMBAT,34,27,7,0,20,1,7,70.6,41.2,24,noisy,modules\COMBAT\AutoWeb.java
+module,a.hi,Auto Trap,COMBAT,72,55,19,4,32,4,17,77.8,55.6,21,noisy,modules\COMBAT\AutoTrap.java
+module,a.x_,Anti Bot,COMBAT,47,40,1,0,39,0,7,58.5,17.0,4,minor,modules\COMBAT\AntiBot.java
+module,a.hH,W-Tap,COMBAT,29,28,1,4,23,1,1,60.3,20.7,0,clean,modules\COMBAT\WTap.java
+module,a.xj,Auto Drain,COMBAT,36,0,0,0,0,0,36,100.0,100.0,96,noisy,modules\COMBAT\AutoDrain.java
+module,a.xp,Auto Dripstone,COMBAT,31,30,1,0,29,0,1,53.2,6.5,0,clean,modules\COMBAT\AutoDripstone.java
+module,a.hn,Auto Armor,COMBAT,37,18,1,1,16,0,19,78.4,56.8,48,noisy,modules\COMBAT\AutoArmor.java
+module,a.hZ,No Miss,COMBAT,20,19,1,0,18,1,1,55.0,10.0,0,clean,modules\COMBAT\NoMiss.java
+module,a.hF,Fake Lag,COMBAT,56,52,17,1,34,3,4,69.6,39.3,9,noisy,modules\COMBAT\FakeLag.java
+module,a.hg,Uncharge Block,COMBAT,20,19,1,0,18,0,1,55.0,10.0,0,clean,modules\COMBAT\UnchargeBlock.java
+module,a.hv,Reach,COMBAT,21,20,0,2,18,0,1,57.1,14.3,0,clean,modules\COMBAT\Reach.java
+module,a.xG,Auto MLG,COMBAT,32,31,1,1,29,1,1,54.7,9.4,0,clean,modules\COMBAT\AutoMLG.java
+module,a.hN,Auto Tool,COMBAT,25,24,1,0,23,1,1,54.0,8.0,0,clean,modules\COMBAT\AutoTool.java
+module,a.xd,Auto Jump Reset,COMBAT,26,25,1,1,23,1,1,55.8,11.5,0,clean,modules\COMBAT\AutoJumpReset.java
+module,a.hc,Velocity,COMBAT,28,27,2,0,25,1,1,55.4,10.7,0,clean,modules\COMBAT\Velocity.java
+module,a.hk,Anchor Macro,COMBAT,75,74,37,0,37,2,1,75.3,50.7,0,clean,modules\COMBAT\AnchorMacro.java
+module,a.ho,Auto Crystal,COMBAT,50,48,13,1,34,3,2,66.0,32.0,1,minor,modules\COMBAT\AutoCrystal.java
+module,a.hY,Auto Hit Crystal,COMBAT,30,28,3,0,25,0,2,58.3,16.7,1,minor,modules\COMBAT\AutoHitCrystal.java
+module,a.hW,Auto Double Hand,COMBAT,37,36,1,0,35,1,1,52.7,5.4,0,clean,modules\COMBAT\AutoDoubleHand.java
+module,a.he,Auto Totem,COMBAT,31,30,2,1,27,0,1,56.5,12.9,0,clean,modules\COMBAT\AutoTotem.java
+module,a.hI,Crystal Optimizer,COMBAT,20,19,1,0,18,0,1,55.0,10.0,0,clean,modules\COMBAT\CrystalOptimizer.java
+module,a.hK,Elytra Swapper,COMBAT,55,54,2,8,44,2,1,60.0,20.0,0,clean,modules\COMBAT\ElytraSwapper.java
+module,a.h2,Projectile Aim Bot,COMBAT,27,23,1,0,22,0,4,59.3,18.5,16,noisy,modules\COMBAT\ProjectileAimBot.java
+module,a.hr,Air Anchor,COMBAT,28,27,6,2,19,0,1,66.1,32.1,0,clean,modules\COMBAT\AirAnchor.java
+module,a.hL,Mace Swap,COMBAT,30,26,5,1,20,0,4,66.7,33.3,0,clean,modules\COMBAT\MaceSwap.java
+module,a.ha,Auto Stun Slam,COMBAT,65,64,19,2,43,2,1,66.9,33.8,0,clean,modules\COMBAT\AutoStunSlam.java
+module,a.h4,Auto Pearl Catch,COMBAT,37,33,1,1,31,1,4,58.1,16.2,0,clean,modules\COMBAT\AutoPearlCatch.java
+module,a.hC,Wind Hop,COMBAT,32,31,1,0,30,0,1,53.1,6.2,0,clean,modules\COMBAT\WindHop.java
+module,a.hh,Mace Aura,COMBAT,45,41,5,2,34,1,4,62.2,24.4,0,clean,modules\COMBAT\MaceAura.java
+module,a.hz,Double Tap,COMBAT,24,23,1,1,21,1,1,56.2,12.5,0,clean,modules\COMBAT\DoubleTap.java
+module,a.xO,Auto Potion,COMBAT,50,49,2,3,44,3,1,56.0,12.0,0,clean,modules\COMBAT\AutoPotion.java
+module,a.hf,Spear Reach,COMBAT,30,29,4,1,24,1,1,60.0,20.0,0,clean,modules\COMBAT\SpearReach.java
+module,a.h0,Criticals,COMBAT,38,37,1,0,36,1,1,52.6,5.3,0,clean,modules\COMBAT\Criticals.java
+module,a.hD,Target Lock,COMBAT,23,22,2,0,20,0,1,56.5,13.0,0,clean,modules\COMBAT\TargetLock.java
+module,a.xs,Attribute Swap,COMBAT,25,24,1,2,21,0,1,58.0,16.0,0,clean,modules\COMBAT\AttributeSwap.java
+module,a.hR,Hotbar Restorer,COMBAT,48,47,1,2,44,3,1,54.2,8.3,0,clean,modules\COMBAT\HotbarRestorer.java
+module,a.x7,Auto GApple,COMBAT,36,35,1,1,33,3,1,54.2,8.3,0,clean,modules\COMBAT\AutoGApple.java
+module,a.ht,Pearl Chaser,COMBAT,36,30,1,0,29,1,6,59.7,19.4,32,noisy,modules\COMBAT\PearlChaser.java
+module,a.hs,Spear Lunge,COMBAT,36,35,8,0,27,0,1,62.5,25.0,0,clean,modules\COMBAT\SpearLunge.java
+module,a.h6,Spear Dash,COMBAT,43,42,12,0,30,0,1,65.1,30.2,0,clean,modules\COMBAT\SpearDash.java
+module,a.h_,Spear Double Tap,COMBAT,37,36,10,0,26,2,1,64.9,29.7,0,clean,modules\COMBAT\SpearDoubleTap.java
+module,a.hM,Knockback Displacement,COMBAT,63,62,24,1,37,3,1,70.6,41.3,0,clean,modules\COMBAT\KnockbackDisplacement.java
+module,a.hb,Mace Elytra Target,COMBAT,50,49,16,0,33,1,1,67.0,34.0,0,clean,modules\COMBAT\MaceElytraTarget.java
+module,a.hA,Shield Block,COMBAT,30,29,1,0,28,1,1,53.3,6.7,0,clean,modules\COMBAT\ShieldBlock.java
+module,a.hT,Shield Drain,COMBAT,26,25,1,0,24,0,1,53.8,7.7,0,clean,modules\COMBAT\ShieldDrain.java
+module,a.xf,Auto Clicker,COMBAT,37,36,1,3,32,0,1,56.8,13.5,0,clean,modules\COMBAT\AutoClicker.java
+module,a.hy,Cart Assist,COMBAT,52,49,1,4,44,4,3,57.7,15.4,0,clean,modules\COMBAT\CartAssist.java
+module,a.h1,Auto X-Bow,COMBAT,27,26,1,4,21,2,1,61.1,22.2,0,clean,modules\COMBAT\AutoXBow.java
+module,a.h9,Refill,COMBAT,33,27,2,2,23,0,6,65.2,30.3,16,noisy,modules\COMBAT\Refill.java
+module,a.hU,Totem Hit,COMBAT,23,22,1,2,19,0,1,58.7,17.4,0,clean,modules\COMBAT\TotemHit.java
+module,a.h3,Auto Mace,COMBAT,74,69,25,5,39,2,5,73.6,47.3,4,minor,modules\COMBAT\AutoMace.java
+module,a.hl,Cart Pop,COMBAT,32,31,1,2,28,1,1,56.2,12.5,0,clean,modules\COMBAT\CartPop.java
+module,a.h8,Cart Pearl Catch,COMBAT,32,29,1,1,27,0,3,57.8,15.6,4,minor,modules\COMBAT\CartPearlCatch.java
+module,a.hV,Wind Charge Deflect,COMBAT,30,26,2,0,24,1,4,60.0,20.0,3,minor,modules\COMBAT\WindChargeDeflect.java
+module,a.hm,Stun Web,COMBAT,43,42,9,2,31,2,1,64.0,27.9,0,clean,modules\COMBAT\StunWeb.java
+module,a.uD,Sprint,MOVEMENT,32,0,0,0,0,0,32,100.0,100.0,68,noisy,modules\MOVEMENT\Sprint.java
+module,a.uq,Strafe,MOVEMENT,20,19,1,0,18,0,1,55.0,10.0,0,clean,modules\MOVEMENT\Strafe.java
+module,a.uF,No Fall,MOVEMENT,16,15,1,0,14,0,1,56.2,12.5,0,clean,modules\MOVEMENT\NoFall.java
+module,a.uu,No Push,MOVEMENT,23,22,1,0,21,0,1,54.3,8.7,0,clean,modules\MOVEMENT\NoPush.java
+module,a.uv,Scaffold,MOVEMENT,77,0,0,0,0,0,77,100.0,100.0,226,noisy,modules\MOVEMENT\Scaffold.java
+module,a.uM,No Slow,MOVEMENT,44,43,22,1,20,1,1,77.3,54.5,0,clean,modules\MOVEMENT\NoSlow.java
+module,a.ug,Trident Boost,MOVEMENT,27,26,3,0,23,0,1,57.4,14.8,0,clean,modules\MOVEMENT\TridentBoost.java
+module,a.uZ,Null Movement,MOVEMENT,20,19,1,0,18,1,1,55.0,10.0,0,clean,modules\MOVEMENT\NullMovement.java
+module,a.hp,Anti Web,MOVEMENT,29,27,7,1,19,1,2,67.2,34.5,5,minor,modules\MOVEMENT\AntiWeb.java
+module,a.hj,Air Stuck,MOVEMENT,18,17,2,0,15,0,1,58.3,16.7,0,clean,modules\MOVEMENT\AirStuck.java
+module,a.uE,Flight,MOVEMENT,48,47,18,0,29,1,1,69.8,39.6,0,clean,modules\MOVEMENT\Flight.java
+module,a.h7,Blink,MOVEMENT,32,29,1,0,28,1,3,56.2,12.5,3,minor,modules\MOVEMENT\Blink.java
+module,a.hd,Bow Boost,MOVEMENT,30,29,3,1,25,1,1,58.3,16.7,0,clean,modules\MOVEMENT\BowBoost.java
+module,a.u0,Inventory Move,MOVEMENT,34,33,1,0,32,1,1,52.9,5.9,0,clean,modules\MOVEMENT\InventoryMove.java
+module,a.uP,No Jump Delay,MOVEMENT,16,15,1,0,14,0,1,56.2,12.5,0,clean,modules\MOVEMENT\NoJumpDelay.java
+module,a.hQ,Bridge Assist,MOVEMENT,36,35,1,0,34,1,1,52.8,5.6,0,clean,modules\MOVEMENT\BridgeAssist.java
+module,a.u2,Safe Walk,MOVEMENT,21,20,2,0,18,0,1,57.1,14.3,0,clean,modules\MOVEMENT\SafeWalk.java
+module,a.ut,Parkour,MOVEMENT,21,20,1,0,19,1,1,54.8,9.5,0,clean,modules\MOVEMENT\Parkour.java
+module,a.uX,Super Firework,MOVEMENT,19,18,1,0,17,0,1,55.3,10.5,0,clean,modules\MOVEMENT\SuperFirework.java
+module,a.uA,Speed,MOVEMENT,31,0,0,0,0,0,31,100.0,100.0,71,noisy,modules\MOVEMENT\Speed.java
+module,a.uc,Water Speed,MOVEMENT,22,21,1,0,20,2,1,54.5,9.1,0,clean,modules\MOVEMENT\WaterSpeed.java
+module,a.uN,High Jump,MOVEMENT,22,21,1,0,20,1,1,54.5,9.1,0,clean,modules\MOVEMENT\HighJump.java
+module,a.hG,Clutch,MOVEMENT,42,0,0,0,0,0,42,100.0,100.0,61,noisy,modules\MOVEMENT\Clutch.java
+module,a.hO,Fast Accel,MOVEMENT,22,0,0,0,0,0,22,100.0,100.0,26,noisy,modules\MOVEMENT\FastAccel.java
+module,a.uJ,Instant Stop,MOVEMENT,21,20,1,0,19,1,1,54.8,9.5,0,clean,modules\MOVEMENT\InstantStop.java
+module,a.uy,Auto Exp,PLAYER,21,20,1,0,19,0,1,54.8,9.5,0,clean,modules\PLAYER\AutoExp.java
+module,a.ur,Auto Market,PLAYER,62,61,19,2,40,2,1,67.7,35.5,0,clean,modules\PLAYER\AutoMarket.java
+module,a.uU,Custom FOV,PLAYER,24,23,3,0,20,0,1,58.3,16.7,0,clean,modules\PLAYER\CustomFOV.java
+module,a.uH,Anti Invisible,PLAYER,24,0,0,0,0,0,24,100.0,100.0,10,noisy,modules\PLAYER\AntiInvisible.java
+module,a.uL,No Clip,PLAYER,22,19,1,0,18,0,3,59.1,18.2,13,noisy,modules\PLAYER\NoClip.java
+module,a.un,No Break Delay,PLAYER,21,20,1,0,19,0,1,54.8,9.5,0,clean,modules\PLAYER\NoBreakDelay.java
+module,a.u4,Nuker,PLAYER,89,0,0,0,0,0,89,100.0,100.0,141,noisy,modules\PLAYER\Nuker.java
+module,a.uw,Elytra Target,PLAYER,40,39,14,0,25,1,1,68.8,37.5,0,clean,modules\PLAYER\ElytraTarget.java
+module,a.uY,Click Actions,PLAYER,22,21,2,1,18,0,1,59.1,18.2,0,clean,modules\PLAYER\ClickActions.java
+module,a.u1,Anti Trap,PLAYER,29,20,3,0,17,0,9,70.7,41.4,38,noisy,modules\PLAYER\AntiTrap.java
+module,a.ue,Fast Place,PLAYER,25,24,3,0,21,1,1,58.0,16.0,0,clean,modules\PLAYER\FastPlace.java
+module,a.u3,Hit Sounds,PLAYER,26,25,1,1,23,1,1,55.8,11.5,0,clean,modules\PLAYER\HitSounds.java
+module,a.uB,Slot Lock,PLAYER,22,21,1,1,19,0,1,56.8,13.6,0,clean,modules\PLAYER\SlotLock.java
+module,a.ub,Multi Task,PLAYER,16,15,1,0,14,1,1,56.2,12.5,0,clean,modules\PLAYER\MultiTask.java
+module,a.u8,Auto Fish,PLAYER,29,28,1,1,26,1,1,55.2,10.3,0,clean,modules\PLAYER\AutoFish.java
+module,a.uW,Chest Stealer,PLAYER,47,46,1,0,45,1,1,52.1,4.3,0,clean,modules\PLAYER\ChestStealer.java
+module,a.uT,No Miss Delay,PLAYER,16,15,1,0,14,0,1,56.2,12.5,0,clean,modules\PLAYER\NoMissDelay.java
+module,a.ua,Item Frame Blocker,PLAYER,20,19,1,0,18,0,1,55.0,10.0,0,clean,modules\PLAYER\ItemFrameBlocker.java
+module,a.uK,Full Bright,PLAYER,38,0,0,0,0,0,38,100.0,100.0,79,noisy,modules\PLAYER\FullBright.java
+module,a.u5,Fake Player,PLAYER,43,42,4,1,37,1,1,57.0,14.0,0,clean,modules\PLAYER\FakePlayer.java
+module,a.uI,Custom Camera Distance,PLAYER,8,0,0,0,0,0,8,100.0,100.0,0,clean,modules\PLAYER\CustomCameraDistance.java
+module,a.uR,Ghost Hand,PLAYER,20,19,1,0,18,0,1,55.0,10.0,0,clean,modules\PLAYER\GhostHand.java
+module,a.u9,Freecam,PLAYER,56,46,16,3,27,2,10,75.9,51.8,3,minor,modules\PLAYER\Freecam.java
+module,a.uC,No Swing,PLAYER,20,19,2,0,17,0,1,57.5,15.0,0,clean,modules\PLAYER\NoSwing.java
+module,a.uz,Lever Replace,PLAYER,29,28,2,5,21,0,1,63.8,27.6,0,clean,modules\PLAYER\LeverReplace.java
+module,a.ul,Auto Lever Replace,PLAYER,34,33,7,1,25,0,1,63.2,26.5,0,clean,modules\PLAYER\AutoLeverReplace.java
+module,a.uV,No Sign Screen,PLAYER,16,15,1,0,14,0,1,56.2,12.5,0,clean,modules\PLAYER\NoSignScreen.java
+module,a.uk,Block Piercer,PLAYER,24,23,1,0,22,1,1,54.2,8.3,0,clean,modules\PLAYER\BlockPiercer.java
+module,a.uh,Mouse Tweaks,PLAYER,45,44,1,1,42,5,1,53.3,6.7,0,clean,modules\PLAYER\MouseTweaks.java
+module,a.Uu,Tracers,VISUALS,20,0,0,0,0,0,20,100.0,100.0,1,minor,modules\VISUALS\Tracers.java
+module,a.UH,Entity ESP,VISUALS,20,0,0,0,0,0,20,100.0,100.0,6,noisy,modules\VISUALS\EntityESP.java
+module,a.Ug,Block ESP,VISUALS,37,0,0,0,0,0,37,100.0,100.0,11,noisy,modules\VISUALS\BlockESP.java
+module,a.Uk,Target ESP,VISUALS,54,0,0,0,0,0,54,100.0,100.0,13,noisy,modules\VISUALS\TargetESP.java
+module,a.Uc,Circle ESP,VISUALS,26,0,0,0,0,0,26,100.0,100.0,23,noisy,modules\VISUALS\CircleESP.java
+module,a.U8,Sound ESP,VISUALS,28,0,0,0,0,0,28,100.0,100.0,12,noisy,modules\VISUALS\SoundESP.java
+module,a.ud,Glow,VISUALS,15,0,0,0,0,0,15,100.0,100.0,0,clean,modules\VISUALS\Glow.java
+module,a.UM,Trajectories,VISUALS,32,0,0,0,0,0,32,100.0,100.0,41,noisy,modules\VISUALS\Trajectories.java
+module,a.us,Arrows,VISUALS,25,0,0,0,0,0,25,100.0,100.0,12,noisy,modules\VISUALS\Arrows.java
+module,a.uG,Jump Circle,VISUALS,35,0,0,0,0,0,35,100.0,100.0,22,noisy,modules\VISUALS\JumpCircle.java
+module,a.uQ,Health Indicators,VISUALS,19,0,0,0,0,0,19,100.0,100.0,3,minor,modules\VISUALS\HealthIndicators.java
+module,a.uf,Aspect Ratio,VISUALS,25,0,0,0,0,0,25,100.0,100.0,6,noisy,modules\VISUALS\AspectRatio.java
+module,a.Uo,Predictions,VISUALS,71,0,0,0,0,0,71,100.0,100.0,0,clean,modules\VISUALS\Predictions.java
+module,a.UP,Swing Animations,VISUALS,23,0,0,0,0,0,23,100.0,100.0,27,noisy,modules\VISUALS\SwingAnimations.java
+module,a.ui,View Model,VISUALS,31,27,1,2,24,0,4,61.3,22.6,7,noisy,modules\VISUALS\ViewModel.java
+module,a.UZ,XRay,VISUALS,33,0,0,0,0,0,33,100.0,100.0,6,noisy,modules\VISUALS\XRay.java
+module,a.UE,Nametags,VISUALS,40,0,0,0,0,0,40,100.0,100.0,167,noisy,modules\VISUALS\Nametags.java
+module,a.up,Firework Spots,VISUALS,28,0,0,0,0,0,28,100.0,100.0,7,noisy,modules\VISUALS\FireworkSpots.java
+module,a.uO,Logout Spots,VISUALS,38,0,0,0,0,0,38,100.0,100.0,33,noisy,modules\VISUALS\LogoutSpots.java
+module,a.u_,Anti Blind,VISUALS,31,0,0,0,0,0,31,100.0,100.0,3,minor,modules\VISUALS\AntiBlind.java
+module,a.UD,Chams,VISUALS,25,0,0,0,0,0,25,100.0,100.0,19,noisy,modules\VISUALS\Chams.java
+module,a.uj,China Hat,VISUALS,31,0,0,0,0,0,31,100.0,100.0,6,noisy,modules\VISUALS\ChinaHat.java
+module,a.u6,Ambience,VISUALS,87,0,0,0,0,0,87,100.0,100.0,25,noisy,modules\VISUALS\Ambience.java
+module,a.UW,Trails,VISUALS,51,0,0,0,0,0,51,100.0,100.0,42,noisy,modules\VISUALS\Trails.java
+module,a.UJ,Particles,VISUALS,29,0,0,0,0,0,29,100.0,100.0,72,noisy,modules\VISUALS\Particles.java
+module,a.Uy,Skeleton ESP,VISUALS,20,0,0,0,0,0,20,100.0,100.0,3,minor,modules\VISUALS\SkeletonESP.java
+module,a.UX,Pop Chams,VISUALS,33,0,0,0,0,0,33,100.0,100.0,12,noisy,modules\VISUALS\PopChams.java
+module,a.UN,Outlines,VISUALS,28,0,0,0,0,0,28,100.0,100.0,66,noisy,modules\VISUALS\Outlines.java
+module,a.Uq,Hand Chams,VISUALS,63,0,0,0,0,0,63,100.0,100.0,37,noisy,modules\VISUALS\HandChams.java
+module,a.u7,Friend Indicator,VISUALS,21,0,0,0,0,0,21,100.0,100.0,3,minor,modules\VISUALS\FriendIndicator.java
+module,a.Ul,Trap ESP,VISUALS,32,0,0,0,0,0,32,100.0,100.0,46,noisy,modules\VISUALS\TrapESP.java
+module,a.U1,Hole ESP,VISUALS,31,0,0,0,0,0,31,100.0,100.0,23,noisy,modules\VISUALS\HoleESP.java
+module,a.Ur,2D ESP,VISUALS,30,0,0,0,0,0,30,100.0,100.0,11,noisy,modules\VISUALS\TwoDESP.java
+module,a.U0,Shield Status,VISUALS,23,0,0,0,0,0,23,100.0,100.0,8,noisy,modules\VISUALS\ShieldStatus.java
+module,a.UF,Soul Effects,VISUALS,34,0,0,0,0,0,34,100.0,100.0,82,noisy,modules\VISUALS\SoulEffects.java
+module,a.Uv,Leak ESP,VISUALS,48,0,0,0,0,0,48,100.0,100.0,59,noisy,modules\VISUALS\LeakESP.java
+module,a.U2,Base Finder,VISUALS,59,0,0,0,0,0,59,100.0,100.0,81,noisy,modules\VISUALS\BaseFinder.java
+module,a.Ut,Activity Radar,VISUALS,41,0,0,0,0,0,41,100.0,100.0,38,noisy,modules\VISUALS\ActivityRadar.java
+module,a.UA,Tunnel ESP,VISUALS,30,0,0,0,0,0,30,100.0,100.0,19,noisy,modules\VISUALS\TunnelESP.java
+gui,a.yJ,yJ.java,GUI,37,34,4,2,28,1,3,62.2,24.3,0,clean,gui/yJ.java
+gui,a.ru,ru.java,GUI,58,53,8,3,42,6,5,63.8,27.6,0,clean,gui/ru.java
+gui,a.yN,yN.java,GUI,51,0,0,0,0,0,51,100.0,100.0,0,clean,gui/yN.java
+gui,a.Q8,Q8.java,GUI,36,0,0,0,0,0,36,100.0,100.0,0,clean,gui/Q8.java
+gui,a.yg,yg.java,GUI,11,0,0,0,0,0,11,100.0,100.0,0,clean,gui/yg.java
+gui,a.J0,J0.java,GUI,10,0,0,0,0,0,10,100.0,100.0,0,clean,gui/J0.java
+gui,a.o,o.java,GUI,20,0,0,0,0,0,20,100.0,100.0,0,clean,gui/o.java
+gui,a.Vt,Vt.java,GUI,31,0,0,0,0,0,31,100.0,100.0,0,clean,gui/Vt.java
+gui,a.Vk,Vk.java,GUI,29,0,0,0,0,0,29,100.0,100.0,0,clean,gui/Vk.java
+gui,a.LiGui,LiGui.java,GUI,0,0,0,0,0,0,0,0,0,0,clean,gui/LiGui.java
+gui,a.yF,yF.java,GUI,29,26,1,4,21,0,3,63.8,27.6,0,clean,gui/yF.java
+gui,a.yM,yM.java,GUI,27,24,1,2,21,0,3,61.1,22.2,0,clean,gui/yM.java
+gui,a.CuN,CuN.java,GUI,39,0,0,0,0,0,39,100.0,100.0,0,clean,gui/CuN.java
+gui,a.R5,R5.java,GUI,28,0,0,0,0,0,28,100.0,100.0,0,clean,gui/R5.java
+gui,a.II,II.java,GUI,46,0,0,0,0,0,46,100.0,100.0,0,clean,gui/II.java
+gui,a.cJ,cJ.java,GUI,54,0,0,0,0,0,54,100.0,100.0,0,clean,gui/cJ.java
+gui,a.OB,OB.java,GUI,153,0,0,0,0,0,153,100.0,100.0,0,clean,gui/OB.java
+gui,a.N3,N3.java,GUI,47,0,0,0,0,0,47,100.0,100.0,0,clean,gui/N3.java
+gui,a.CFF,CFF.java,GUI,31,0,0,0,0,0,31,100.0,100.0,0,clean,gui/CFF.java
+gui,a.l0,l0.java,GUI,17,0,0,0,0,0,17,100.0,100.0,0,clean,gui/hud_scene/l0.java
+gui,a.yT,yT.java,GUI,42,0,0,0,0,0,42,100.0,100.0,0,clean,gui/yT.java
+gui,a.Uj,Uj.java,GUI,39,0,0,0,0,0,39,100.0,100.0,0,clean,gui/Uj.java
+gui,a.HQ,HQ.java,GUI,25,0,0,0,0,0,25,100.0,100.0,0,clean,gui/HQ.java
+gui,a.HO,HO.java,GUI,16,0,0,0,0,0,16,100.0,100.0,0,clean,gui/HO.java
+gui,a.LA,LA.java,GUI,25,0,0,0,0,0,25,100.0,100.0,0,clean,gui/LA.java
+gui,a.L0,L0.java,GUI,16,0,0,0,0,0,16,100.0,100.0,0,clean,gui/widgets/L0.java
+gui,a.L2,L2.java,GUI,16,0,0,0,0,0,16,100.0,100.0,0,clean,gui/L2.java
+gui,a.LM,LM.java,GUI,60,0,0,0,0,0,60,100.0,100.0,0,clean,gui/LM.java
+gui,a.Lv,Lv.java,GUI,18,0,0,0,0,0,18,100.0,100.0,0,clean,gui/Lv.java
+gui,a.LE,LE.java,GUI,16,0,0,0,0,0,16,100.0,100.0,0,clean,gui/LE.java
+gui,a.LP,LP.java,GUI,16,0,0,0,0,0,16,100.0,100.0,0,clean,gui/LP.java
+gui,a.LJ,LJ.java,GUI,16,0,0,0,0,0,16,100.0,100.0,0,clean,gui/LJ.java
+gui,a.Lt,Lt.java,GUI,16,0,0,0,0,0,16,100.0,100.0,0,clean,gui/Lt.java
+gui,a.Lu,Lu.java,GUI,16,0,0,0,0,0,16,100.0,100.0,0,clean,gui/Lu.java
+gui,a.VR,VR.java,GUI,19,0,0,0,0,0,19,100.0,100.0,0,clean,gui/VR.java
+gui,a.Vw,Vw.java,GUI,24,0,0,0,0,0,24,100.0,100.0,0,clean,gui/Vw.java
+gui,a.HG,HG.java,GUI,2,0,0,0,0,0,2,100.0,100.0,0,clean,gui/HG.java
+gui,a.LZ,LZ.java,GUI,2,0,0,0,0,0,2,100.0,100.0,0,clean,gui/LZ.java
+gui,a.LF,LF.java,GUI,2,0,0,0,0,0,2,100.0,100.0,0,clean,gui/LF.java
+gui,a.LN,LN.java,GUI,17,0,0,0,0,0,17,100.0,100.0,0,clean,gui/LN.java
+gui,a.UI,UI.java,GUI,36,0,0,0,0,0,36,100.0,100.0,0,clean,gui/UI.java
+gui,a.UU,UU.java,GUI,25,20,1,0,19,0,5,62.0,24.0,0,clean,gui/UU.java
+gui,a.UV,UV.java,GUI,27,0,0,0,0,0,27,100.0,100.0,0,clean,gui/UV.java
+gui,a.eX,eX.java,GUI,26,0,0,0,0,0,26,100.0,100.0,0,clean,gui/eX.java
+gui,a.Pe,Pe.java,GUI,22,0,0,0,0,0,22,100.0,100.0,0,clean,gui/Pe.java
+gui,a.gF,gF.java,GUI,29,0,0,0,0,0,29,100.0,100.0,0,clean,gui/gF.java
+hook,a.fR,fR.java,HOOK,21,19,0,0,19,0,2,54.8,9.5,0,clean,a/fR.java
+hook,a.La,La.java,HOOK,64,0,0,0,0,0,64,100.0,100.0,0,clean,a/La.java
+hook,a.Li,Li.java,HOOK,92,0,0,0,0,0,92,100.0,100.0,0,clean,a/Li.java
+hook,a.QO,QO.java,HOOK,30,0,0,0,0,0,30,100.0,100.0,0,clean,a/QO.java
+hook,com.mojang.blaze3d.opengl.GlCommandEncoder,GlCommandEncoder.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,com/mojang/blaze3d/opengl/GlCommandEncoder.java
+hook,com.mojang.blaze3d.opengl.GlDevice,GlDevice.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,com/mojang/blaze3d/opengl/GlDevice.java
+hook,com.mojang.blaze3d.opengl.GlProgram,GlProgram.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,com/mojang/blaze3d/opengl/GlProgram.java
+hook,com.mojang.blaze3d.platform.FramerateLimitTracker,FramerateLimitTracker.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,com/mojang/blaze3d/platform/FramerateLimitTracker.java
+hook,com.mojang.blaze3d.platform.Window,Window.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,com/mojang/blaze3d/platform/Window.java
+hook,com.mojang.blaze3d.systems.CommandEncoder,CommandEncoder.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,com/mojang/blaze3d/systems/CommandEncoder.java
+hook,com.mojang.blaze3d.systems.RenderPass,RenderPass.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,com/mojang/blaze3d/systems/RenderPass.java
+hook,com.mojang.blaze3d.vulkan.glsl.IntermediaryShaderModule,IntermediaryShaderModule.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,com/mojang/blaze3d/vulkan/glsl/IntermediaryShaderModule.java
+hook,com.mojang.blaze3d.vulkan.VulkanDevice,VulkanDevice.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,com/mojang/blaze3d/vulkan/VulkanDevice.java
+hook,net.minecraft.client.Camera,Camera.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/Camera.java
+hook,net.minecraft.client.ClientClockManager,ClientClockManager.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/ClientClockManager.java
+hook,net.minecraft.client.DeltaTracker$Timer,DeltaTracker$Timer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/DeltaTracker$Timer.java
+hook,net.minecraft.client.gui.components.BossHealthOverlay,BossHealthOverlay.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/gui/components/BossHealthOverlay.java
+hook,net.minecraft.client.gui.components.ChatComponent,ChatComponent.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/gui/components/ChatComponent.java
+hook,net.minecraft.client.gui.components.CommandSuggestions,CommandSuggestions.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/gui/components/CommandSuggestions.java
+hook,net.minecraft.client.gui.components.events.ContainerEventHandler,ContainerEventHandler.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/gui/components/events/ContainerEventHandler.java
+hook,net.minecraft.client.gui.Font,Font.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/gui/Font.java
+hook,net.minecraft.client.gui.Gui,Gui.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/gui/Gui.java
+hook,net.minecraft.client.gui.Hud,Hud.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/gui/Hud.java
+hook,net.minecraft.client.gui.render.GuiRenderer,GuiRenderer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/gui/render/GuiRenderer.java
+hook,net.minecraft.client.gui.render.pip.GuiEntityRenderer,GuiEntityRenderer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/gui/render/pip/GuiEntityRenderer.java
+hook,net.minecraft.client.gui.screens.ChatScreen,ChatScreen.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/gui/screens/ChatScreen.java
+hook,net.minecraft.client.gui.screens.inventory.AbstractContainerScreen,AbstractContainerScreen.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/gui/screens/inventory/AbstractContainerScreen.java
+hook,net.minecraft.client.KeyboardHandler,KeyboardHandler.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/KeyboardHandler.java
+hook,net.minecraft.client.KeyMapping,KeyMapping.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/KeyMapping.java
+hook,net.minecraft.client.Minecraft,Minecraft.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/Minecraft.java
+hook,net.minecraft.client.model.player.PlayerModel,PlayerModel.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/model/player/PlayerModel.java
+hook,net.minecraft.client.MouseHandler,MouseHandler.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/MouseHandler.java
+hook,net.minecraft.client.multiplayer.ClientCommonPacketListenerImpl,ClientCommonPacketListenerImpl.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/multiplayer/ClientCommonPacketListenerImpl.java
+hook,net.minecraft.client.multiplayer.ClientLevel,ClientLevel.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/multiplayer/ClientLevel.java
+hook,net.minecraft.client.multiplayer.ClientPacketListener,ClientPacketListener.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/multiplayer/ClientPacketListener.java
+hook,net.minecraft.client.multiplayer.MultiPlayerGameMode,MultiPlayerGameMode.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/multiplayer/MultiPlayerGameMode.java
+hook,net.minecraft.client.multiplayer.RegistryDataCollector,RegistryDataCollector.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/multiplayer/RegistryDataCollector.java
+hook,net.minecraft.client.OptionInstance,OptionInstance.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/OptionInstance.java
+hook,net.minecraft.client.particle.ParticleEngine,ParticleEngine.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/particle/ParticleEngine.java
+hook,net.minecraft.client.player.AbstractClientPlayer,AbstractClientPlayer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/player/AbstractClientPlayer.java
+hook,net.minecraft.client.player.ClientInput,ClientInput.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/player/ClientInput.java
+hook,net.minecraft.client.player.KeyboardInput,KeyboardInput.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/player/KeyboardInput.java
+hook,net.minecraft.client.player.LocalPlayer,LocalPlayer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/player/LocalPlayer.java
+hook,net.minecraft.client.renderer.block.FluidRenderer,FluidRenderer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/block/FluidRenderer.java
+hook,net.minecraft.client.renderer.block.ModelBlockRenderer,ModelBlockRenderer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/block/ModelBlockRenderer.java
+hook,net.minecraft.client.renderer.blockentity.BlockEntityRenderDispatcher,BlockEntityRenderDispatcher.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/blockentity/BlockEntityRenderDispatcher.java
+hook,net.minecraft.client.renderer.blockentity.BlockEntityRenderer,BlockEntityRenderer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/blockentity/BlockEntityRenderer.java
+hook,net.minecraft.client.renderer.DynamicUniformStorage,DynamicUniformStorage.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/DynamicUniformStorage.java
+hook,net.minecraft.client.renderer.entity.EntityRenderer,EntityRenderer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/entity/EntityRenderer.java
+hook,net.minecraft.client.renderer.entity.FishingHookRenderer,FishingHookRenderer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/entity/FishingHookRenderer.java
+hook,net.minecraft.client.renderer.entity.layers.CapeLayer,CapeLayer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/entity/layers/CapeLayer.java
+hook,net.minecraft.client.renderer.entity.layers.PlayerItemInHandLayer,PlayerItemInHandLayer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/entity/layers/PlayerItemInHandLayer.java
+hook,net.minecraft.client.renderer.entity.layers.WingsLayer,WingsLayer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/entity/layers/WingsLayer.java
+hook,net.minecraft.client.renderer.entity.LivingEntityRenderer,LivingEntityRenderer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/entity/LivingEntityRenderer.java
+hook,net.minecraft.client.renderer.entity.player.AvatarRenderer,AvatarRenderer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/entity/player/AvatarRenderer.java
+hook,net.minecraft.client.renderer.feature.FeatureRenderDispatcher$PreparedFrame,FeatureRenderDispatcher$PreparedFrame.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/feature/FeatureRenderDispatcher$PreparedFrame.java
+hook,net.minecraft.client.renderer.feature.FeatureRenderDispatcher,FeatureRenderDispatcher.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/feature/FeatureRenderDispatcher.java
+hook,net.minecraft.client.renderer.fog.FogRenderer,FogRenderer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/fog/FogRenderer.java
+hook,net.minecraft.client.renderer.GameRenderer,GameRenderer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/GameRenderer.java
+hook,net.minecraft.client.renderer.item.ItemStackRenderState$LayerRenderState,ItemStackRenderState$LayerRenderState.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/item/ItemStackRenderState$LayerRenderState.java
+hook,net.minecraft.client.renderer.ItemInHandRenderer,ItemInHandRenderer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/ItemInHandRenderer.java
+hook,net.minecraft.client.renderer.LevelRenderer,LevelRenderer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/LevelRenderer.java
+hook,net.minecraft.client.renderer.Lightmap,Lightmap.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/Lightmap.java
+hook,net.minecraft.client.renderer.rendertype.PreparedRenderType,PreparedRenderType.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/rendertype/PreparedRenderType.java
+hook,net.minecraft.client.renderer.ScreenEffectRenderer,ScreenEffectRenderer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/ScreenEffectRenderer.java
+hook,net.minecraft.client.renderer.special.ShieldSpecialRenderer,ShieldSpecialRenderer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/special/ShieldSpecialRenderer.java
+hook,net.minecraft.client.renderer.WeatherEffectRenderer,WeatherEffectRenderer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/renderer/WeatherEffectRenderer.java
+hook,net.minecraft.client.sounds.SoundEngine,SoundEngine.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/client/sounds/SoundEngine.java
+hook,net.minecraft.core.Direction,Direction.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/core/Direction.java
+hook,net.minecraft.network.chat.MutableComponent,MutableComponent.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/network/chat/MutableComponent.java
+hook,net.minecraft.network.Connection,Connection.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/network/Connection.java
+hook,net.minecraft.network.PacketDecoder,PacketDecoder.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/network/PacketDecoder.java
+hook,net.minecraft.network.UnconfiguredPipelineHandler$Inbound,UnconfiguredPipelineHandler$Inbound.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/network/UnconfiguredPipelineHandler$Inbound.java
+hook,net.minecraft.resources.NetworkRegistryLoadTask,NetworkRegistryLoadTask.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/resources/NetworkRegistryLoadTask.java
+hook,net.minecraft.resources.RegistryDataLoader,RegistryDataLoader.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/resources/RegistryDataLoader.java
+hook,net.minecraft.resources.RegistryLoadTask$PendingRegistration,RegistryLoadTask$PendingRegistration.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/resources/RegistryLoadTask$PendingRegistration.java
+hook,net.minecraft.resources.RegistryLoadTask,RegistryLoadTask.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/resources/RegistryLoadTask.java
+hook,net.minecraft.util.LightCoordsUtil,LightCoordsUtil.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/util/LightCoordsUtil.java
+hook,net.minecraft.util.StringDecomposer,StringDecomposer.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/util/StringDecomposer.java
+hook,net.minecraft.world.entity.Entity,Entity.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/entity/Entity.java
+hook,net.minecraft.world.entity.LivingEntity,LivingEntity.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/entity/LivingEntity.java
+hook,net.minecraft.world.entity.player.Inventory,Inventory.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/entity/player/Inventory.java
+hook,net.minecraft.world.entity.player.Player,Player.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/entity/player/Player.java
+hook,net.minecraft.world.entity.projectile.FireworkRocketEntity,FireworkRocketEntity.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/entity/projectile/FireworkRocketEntity.java
+hook,net.minecraft.world.entity.projectile.ProjectileUtil,ProjectileUtil.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/entity/projectile/ProjectileUtil.java
+hook,net.minecraft.world.item.BowItem,BowItem.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/item/BowItem.java
+hook,net.minecraft.world.item.context.UseOnContext,UseOnContext.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/item/context/UseOnContext.java
+hook,net.minecraft.world.item.EndCrystalItem,EndCrystalItem.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/item/EndCrystalItem.java
+hook,net.minecraft.world.item.Item,Item.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/item/Item.java
+hook,net.minecraft.world.item.ItemStack,ItemStack.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/item/ItemStack.java
+hook,net.minecraft.world.item.TridentItem,TridentItem.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/item/TridentItem.java
+hook,net.minecraft.world.level.block.Block,Block.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/level/block/Block.java
+hook,net.minecraft.world.level.block.state.BlockBehaviour,BlockBehaviour.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/level/block/state/BlockBehaviour.java
+hook,net.minecraft.world.level.block.WebBlock,WebBlock.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/level/block/WebBlock.java
+hook,net.minecraft.world.level.BlockCollisions,BlockCollisions.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/level/BlockCollisions.java
+hook,net.minecraft.world.level.BlockGetter,BlockGetter.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/level/BlockGetter.java
+hook,net.minecraft.world.level.chunk.LevelChunk,LevelChunk.java,HOOK,0,0,0,0,0,0,0,0,0,0,clean,net/minecraft/world/level/chunk/LevelChunk.java

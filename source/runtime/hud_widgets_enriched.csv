@@ -1,0 +1,22 @@
+﻿class,id,component,label,title,enabled,setting_count,option_total,mapping_label,setting_labels
+a.UB,1001,InfoPill,,,True,3,3,,Size; Elements; Protect Name
+a.U4,1002,InfoPill,Player,Player,True,2,2,Player,Size; Elements
+a.UC,1003,InfoPill,Coordinates,Coordinates,True,2,2,Coordinates,Size; Elements
+a.UR,1004,Island,Island,Island,True,2,12,Island,Size; Activities
+a.Uw,1005,HotbarPanel,Hotbar,Hotbar,True,4,2,Hotbar,Size; Sync With Scale; Sync With Position; Style
+a.U5,1006,SidebarPanel,Scoreboard,Scoreboard,True,3,0,Scoreboard,Size; Sync With Scale; Sync With Position
+a.US,1007,InfoPill,Server,Server,True,2,2,Server,Size; Elements
+a.Ui,1008,TargetCard,Target Hud,Target Hud,True,5,5,Target Hud,Size; Look; Follow Target; Health Format; Armor Display Mode
+a.Ue,1009,TimerPanel,Effects,Effects,True,4,2,Effects,Size; Style; Alert; Hide Original
+a.Ub,1010,MusicPlayer,Music,Music,True,2,2,Music,Size; Bars Color Mode
+a.UL,1011,NoticeStack,Notifications,Notifications,True,4,5,Notifications,Size; Position; Alignment; Colored
+a.U3,1012,ArmorPanel,Armor,Armor,True,1,0,Armor,Size
+a.Uz,1013,KeybindPanel,Keybinds,Keybinds,True,7,2,Keybinds,Size; Style; Only Active; Dynamic Color; Hide Mode Icon; Enabled Color; Disabled Color
+a.Un,1014,TimerPanel,Cooldowns,Cooldowns,True,2,2,Cooldowns,Size; Style
+a.Ux,1015,StaffPanel,Staff List,Staff List,True,2,2,Staff List,Size; Style
+a.Ua,1016,InventoryPanel,Inventory,Inventory,True,1,0,Inventory,Size
+a.U9,1017,FeatureList,Arraylist,Arraylist,True,7,5,Arraylist,Size; Style; Font; Show Keybind; Hide Icons; Color; Gradient Speed
+a.Um,1018,TargetPill,Locked Target,Locked Target,True,1,0,Locked Target,Size
+a.UK,1019,BaseFinderPanel,Base Finder,Base Finder,True,1,0,Base Finder,Size
+a.UT,1020,RadarPanel,Radar,Radar,True,3,3,Radar,Size; Range; Show
+a.Uh,1021,KeystrokesPanel,Keystrokes,Keystrokes,True,1,0,Keystrokes,Size
