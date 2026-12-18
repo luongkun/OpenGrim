@@ -83,6 +83,7 @@ public final class Stage2Agent {
 
             Files.deleteIfExists(outDir().resolve("decoded.tsv"));
             process(inst, byClass);
+            dumpPools(inst);
         } catch (Throwable e) {
             Dump.log("stage2 failed: " + e);
         }
@@ -252,6 +253,88 @@ public final class Stage2Agent {
         }
         flush(sb);
         Dump.log("stage2: ok=" + ok + " fail=" + fail + " skipped=" + skipped);
+    }
+
+    /**
+     * Dump encrypted pools (String[] / long[] statics) for machinery classes
+     * listed in -Dgrim.pools.classes=a.Qa,a.BY,... to pools.tsv:
+     *   class <TAB> field <TAB> index <TAB> base64(bytes)   for String[]
+     *   class <TAB> field <TAB> index <TAB> decimal long   for long[]
+     * Used to verify the offline Python decoder model against JVM results.
+     */
+    private static void dumpPools(Instrumentation inst) {
+        String wanted = System.getProperty("grim.pools.classes", "a.Qa,a.BY,a.iI,a.X6,a.x6");
+        Set<String> names = new LinkedHashSet<>();
+        for (String s : wanted.split(",")) if (!s.isBlank()) names.add(s.trim());
+        Map<String, Class<?>> loaded = new HashMap<>();
+        for (Class<?> c : inst.getAllLoadedClasses()) loaded.put(c.getName(), c);
+        StringBuilder sb = new StringBuilder();
+        // Dump EVERY loaded copy (same binary name can exist under several
+        // loaders with different pool state); tag = name@loaderIdentity.
+        List<Class<?>> copies = new ArrayList<>();
+        for (Class<?> c : inst.getAllLoadedClasses()) {
+            if (names.contains(c.getName())) copies.add(c);
+        }
+        for (Class<?> cls0 : copies) {
+            String name = cls0.getName() + "@"
+                    + Integer.toHexString(System.identityHashCode(cls0.getClassLoader()));
+            Class<?> cls = cls0;
+            for (Field f : cls.getDeclaredFields()) {
+                if (!java.lang.reflect.Modifier.isStatic(f.getModifiers())) continue;
+                Class<?> ft = f.getType();
+                f.setAccessible(true);
+                if (ft == long.class || ft == int.class) {
+                    try {
+                        long v = ft == long.class ? f.getLong(null) : f.getInt(null);
+                        sb.append(name).append('\t').append(f.getName()).append('\t')
+                                .append(-1).append('\t').append(v).append('\n');
+                    } catch (Throwable ignored) { }
+                    continue;
+                }
+                if (!ft.isArray()) continue;
+                try {
+                    Object arr = f.get(null);
+                    if (arr == null) continue;
+                    int n = java.lang.reflect.Array.getLength(arr);
+                    if (ft == String[].class) {
+                        for (int i = 0; i < n; i++) {
+                            Object el = java.lang.reflect.Array.get(arr, i);
+                            if (el == null) continue;
+                            String b64 = Base64.getEncoder().encodeToString(
+                                    ((String) el).getBytes(StandardCharsets.ISO_8859_1));
+                            sb.append(name).append('\t').append(f.getName()).append('\t')
+                                    .append(i).append('\t').append(b64).append('\n');
+                        }
+                    } else if (ft == long[].class) {
+                        for (int i = 0; i < n; i++) {
+                            long v = java.lang.reflect.Array.getLong(arr, i);
+                            sb.append(name).append('\t').append(f.getName()).append('\t')
+                                    .append(i).append('\t').append(v).append('\n');
+                        }
+                    } else if (ft == Object[].class) {
+                        for (int i = 0; i < n; i++) {
+                            Object el = java.lang.reflect.Array.get(arr, i);
+                            if (el instanceof String s) {
+                                String b64 = Base64.getEncoder().encodeToString(
+                                        s.getBytes(StandardCharsets.ISO_8859_1));
+                                sb.append(name).append('\t').append(f.getName()).append('\t')
+                                        .append(i).append('\t').append(b64).append('\n');
+                            }
+                        }
+                    }
+                } catch (Throwable t) {
+                    Dump.log("stage2: pool dump failed " + name + "." + f.getName() + ": " + t);
+                }
+                // (loop continues over fields)
+            }
+            Dump.log("stage2: pool dump done for " + name);
+        }
+        try {
+            Files.writeString(outDir().resolve("pools.tsv"), sb.toString(), StandardCharsets.UTF_8,
+                    StandardOpenOption.CREATE, StandardOpenOption.TRUNCATE_EXISTING);
+        } catch (Exception e) {
+            Dump.log("stage2: pools write failed: " + e);
+        }
     }
 
     private static void flush(StringBuilder sb) {

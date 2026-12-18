@@ -31,8 +31,8 @@ SRC = _full if _full.is_dir() and any(_full.rglob("*.java")) else ROOT / "decomp
 OUT = ROOT / "tools" / "decompiler" / "out"
 
 # The per-class salt field is not always named `d`; any single identifier works.
-CONST_RE = re.compile(r"long\s+(var\d+)\s*=\s*([A-Za-z_$][\w$]*)\s*\^\s*(-?\d+)L\s*;")
-INPLACE_RE = re.compile(r"(var\d+)\s*=\s*([A-Za-z_$][\w$]*)\s*\^\s*\1\s*;")
+CONST_RE = re.compile(r"long\s+(var[\w$]*)\s*=\s*([A-Za-z_$][\w$]*)\s*\^\s*(-?\d+)L\s*;")
+INPLACE_RE = re.compile(r"(var[\w$]*)\s*=\s*([A-Za-z_$][\w$]*)\s*\^\s*\1\s*;")
 # The decoder call site is any single-letter receiver, e.g.
 #     b<"c">(19748, 2033635723154250756L ^ var1)
 #     a<"k">(1178,  4368899905168665124L ^ var1)

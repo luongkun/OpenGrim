@@ -39,8 +39,8 @@ SRC = ROOT / "decompiled_full"
 OUT = ROOT / "tools" / "decompiler" / "out"
 DEST = ROOT / "full_sources"
 
-CONST_RE = re.compile(r"long\s+(var\d+)\s*=\s*([A-Za-z_$][\w$]*)\s*\^\s*(-?\d+)L\s*;")
-INPLACE_RE = re.compile(r"(var\d+)\s*=\s*([A-Za-z_$][\w$]*)\s*\^\s*\1\s*;")
+CONST_RE = re.compile(r"long\s+(var[\w$]*)\s*=\s*([A-Za-z_$][\w$]*)\s*\^\s*(-?\d+)L\s*;")
+INPLACE_RE = re.compile(r"(var[\w$]*)\s*=\s*([A-Za-z_$][\w$]*)\s*\^\s*\1\s*;")
 DEC = r'[A-Za-z_$][\w$]*<"[^"]*">\(\s*\d+\s*,\s*-?\d+L\s*\^\s*[A-Za-z_$][\w$]*\)'
 CALL_RE = re.compile(
     r'([A-Za-z_$][\w$]*)<"([^"]*)">\(\s*(\d+)\s*,\s*(-?\d+)L\s*\^\s*([A-Za-z_$][\w$]*)\)'

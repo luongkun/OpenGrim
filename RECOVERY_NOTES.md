@@ -304,3 +304,26 @@ powershell -ExecutionPolicy Bypass -File tools/probe/launch-probe.ps1     # ch�
 python -c "import shutil; shutil.copy2('run/probe-out/decoded.tsv','tools/decompiler/out/decoded.tsv')"
 python tools/decompiler/rewrite_sources.py
 ```
+
+---
+
+## 12. Decoder machinery — semantics (mục 11 tiếp nối)
+
+Phân tích đầy đủ: `tools/decompiler/DECODER_MACHINE_ANALYSIS.md`, model Python
+chạy được: `tools/decompiler/decoder_model.py`.
+
+Tóm tắt đã kiểm chứng:
+
+- Mỗi machinery class (116 lớp) có 3 subsystem: **String** = DES/CBC/PKCS5
+  (key = salt 8 byte BE, IV = 0, seed = `idx ^ (salt & 32767) ^ C_str`, giải
+  modified-UTF8); **Int** = DES/CBC/NoPadding trên pool long[] (seed tương tự
+  với `C_int`, kết quả là int32 của nửa sau block); **Member** = XOR pool j[]
+  bằng key 6 byte rút từ `x = v0 ^ ((v2<<48)|v2)` trừ S-box theo clone, ra
+  descriptor `base36 \x08 name \x08 base36...` để resolve Class/Field/Method.
+- Bootstrap rewire callsite sang stub hằng số có guard sau lần gọi đầu — đó là
+  cơ chế gốc của mọi invokedynamic dạng này trong client.
+- Verify bằng Python thuần đối chiếu JVM oracle: int 74/74 (Qa), string 33/33
+  (X6), member 102/102 (Qa so với k-cache runtime).
+- Trần 7,4% còn lại (mục 11) là các call *bên trong* chính machinery class —
+  param thay đổi theo từng invocation nên không có plaintext tĩnh; chi tiết ở
+  mục 6 của tài liệu phân tích.
