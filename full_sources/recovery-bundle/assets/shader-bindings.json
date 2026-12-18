@@ -1,0 +1,891 @@
+{
+  "runtime/posteffect/composite": {
+    "file": "compiled/opengl/posteffect/composite-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "sourceTexture": 0,
+        "sourceMaskTexture": 3,
+        "destinationTexture": 1,
+        "backdropTexture": 2
+      },
+      "HB": {
+        "sourceTexture": 0,
+        "sourceMaskTexture": 3,
+        "destinationTexture": 1,
+        "backdropTexture": 2
+      }
+    }
+  },
+  "runtime/two/mesh_vertex": {
+    "file": "compiled/opengl/two/mesh_vertex-vertex.spv",
+    "stage": "vertex",
+    "bindings": {
+      "Hq": {
+        "DynamicTransforms": 1,
+        "Projection": 0
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/posteffect/mask_expand": {
+    "file": "compiled/opengl/posteffect/mask_expand-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "sourceTexture": 0
+      },
+      "HB": {
+        "sourceTexture": 0
+      }
+    }
+  },
+  "runtime/three/features/flame": {
+    "file": "compiled/opengl/three/features/flame-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "sceneTexture": 1,
+        "maskTexture": 0,
+        "heatTexture": 2
+      },
+      "HB": {
+        "sceneTexture": 1,
+        "maskTexture": 0,
+        "heatTexture": 2
+      }
+    }
+  },
+  "runtime/two/shadow": {
+    "file": "compiled/opengl/two/shadow-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/posteffect/texture_opaque": {
+    "file": "compiled/opengl/posteffect/texture_opaque-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {},
+      "Hc": {
+        "inTexture": 0
+      },
+      "HB": {
+        "inTexture": 0
+      }
+    }
+  },
+  "runtime/three/features/glass": {
+    "file": "compiled/opengl/three/features/glass-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "frostTexture": 1,
+        "sceneTexture": 0
+      },
+      "HB": {
+        "frostTexture": 1,
+        "sceneTexture": 0
+      }
+    }
+  },
+  "runtime/two/gizmo_arrow": {
+    "file": "compiled/opengl/two/gizmo_arrow-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/two/msdf_mask": {
+    "file": "compiled/opengl/two/msdf_mask-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "Sampler0": 0
+      },
+      "HB": {
+        "Sampler0": 0
+      }
+    }
+  },
+  "runtime/posteffect/texture_copy_opacity": {
+    "file": "compiled/opengl/posteffect/texture_copy_opacity-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "inTexture": 0
+      },
+      "HB": {
+        "inTexture": 0
+      }
+    }
+  },
+  "runtime/posteffect/chams_water": {
+    "file": "compiled/opengl/posteffect/chams_water-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "maskTexture": 0,
+        "backgroundTexture": 1,
+        "surfaceTexture": 2
+      },
+      "HB": {
+        "maskTexture": 0,
+        "backgroundTexture": 1,
+        "surfaceTexture": 2
+      }
+    }
+  },
+  "runtime/three/position_color_tex_lightmap_vertex": {
+    "file": "compiled/opengl/three/position_color_tex_lightmap_vertex-vertex.spv",
+    "stage": "vertex",
+    "bindings": {
+      "Hq": {
+        "DynamicTransforms": 1,
+        "Projection": 0
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/posteffect/bloom_upsample": {
+    "file": "compiled/opengl/posteffect/bloom_upsample-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "inTexture": 0
+      },
+      "HB": {
+        "inTexture": 0
+      }
+    }
+  },
+  "runtime/posteffect/progressive_blur": {
+    "file": "compiled/opengl/posteffect/progressive_blur-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "sourceTexture": 0,
+        "radiusTexture": 1
+      },
+      "HB": {
+        "sourceTexture": 0,
+        "radiusTexture": 1
+      }
+    }
+  },
+  "runtime/posteffect/position_tex_vertex": {
+    "file": "compiled/opengl/posteffect/position_tex_vertex-vertex.spv",
+    "stage": "vertex",
+    "bindings": {
+      "Hq": {
+        "DynamicTransforms": 1,
+        "Projection": 0
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/posteffect/chams_liquidmetal": {
+    "file": "compiled/opengl/posteffect/chams_liquidmetal-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "surfaceTexture": 1,
+        "maskTexture": 0
+      },
+      "HB": {
+        "surfaceTexture": 1,
+        "maskTexture": 0
+      }
+    }
+  },
+  "runtime/three/features/trail": {
+    "file": "compiled/opengl/three/features/trail-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/two/annular_sector": {
+    "file": "compiled/opengl/two/annular_sector-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "inTexture": 0
+      },
+      "HB": {
+        "inTexture": 0
+      }
+    }
+  },
+  "runtime/three/features/hat": {
+    "file": "compiled/opengl/three/features/hat-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {},
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/posteffect/mipmap_downsample": {
+    "file": "compiled/opengl/posteffect/mipmap_downsample-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {},
+      "Hc": {
+        "inTexture": 0
+      },
+      "HB": {
+        "inTexture": 0
+      }
+    }
+  },
+  "runtime/two/shape": {
+    "file": "compiled/opengl/two/shape-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "inTexture": 0
+      },
+      "HB": {
+        "inTexture": 0
+      }
+    }
+  },
+  "runtime/two/shape_instance": {
+    "file": "compiled/opengl/two/shape_instance-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "TextureTable11": 11,
+        "TextureTable0": 0,
+        "TextureTable1": 1,
+        "TextureTable2": 2,
+        "TextureTable3": 3,
+        "TextureTable4": 4,
+        "TextureTable5": 5,
+        "TextureTable6": 6,
+        "TextureTable7": 7,
+        "TextureTable8": 8,
+        "TextureTable9": 9,
+        "TextureTable10": 10
+      },
+      "HB": {
+        "TextureTable11": 11,
+        "TextureTable0": 0,
+        "TextureTable1": 1,
+        "TextureTable2": 2,
+        "TextureTable3": 3,
+        "TextureTable4": 4,
+        "TextureTable5": 5,
+        "TextureTable6": 6,
+        "TextureTable7": 7,
+        "TextureTable8": 8,
+        "TextureTable9": 9,
+        "TextureTable10": 10
+      }
+    }
+  },
+  "runtime/three/mesh3_unlit": {
+    "file": "compiled/opengl/three/mesh3_unlit-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "Sampler0": 1
+      },
+      "HB": {
+        "Sampler0": 0
+      }
+    }
+  },
+  "runtime/two/msdf_vertex": {
+    "file": "compiled/opengl/two/msdf_vertex-vertex.spv",
+    "stage": "vertex",
+    "bindings": {
+      "Hq": {
+        "DynamicTransforms": 1,
+        "Projection": 0
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/posteffect/outlines": {
+    "file": "compiled/opengl/posteffect/outlines-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "Sampler0": 0
+      },
+      "HB": {
+        "Sampler0": 0
+      }
+    }
+  },
+  "runtime/posteffect/chams_glass": {
+    "file": "compiled/opengl/posteffect/chams_glass-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "frostTexture": 2,
+        "shapeTexture": 3,
+        "backgroundTexture": 1,
+        "maskTexture": 0
+      },
+      "HB": {
+        "frostTexture": 2,
+        "shapeTexture": 3,
+        "backgroundTexture": 1,
+        "maskTexture": 0
+      }
+    }
+  },
+  "runtime/three/surface_coordinates_vertex": {
+    "file": "compiled/opengl/three/surface_coordinates_vertex-vertex.spv",
+    "stage": "vertex",
+    "bindings": {
+      "Hq": {
+        "DynamicTransforms": 1,
+        "VertexCustomUniforms": 3,
+        "Projection": 0
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/three/features/soul_particle": {
+    "file": "compiled/opengl/three/features/soul_particle-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/two/bezier": {
+    "file": "compiled/opengl/two/bezier-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/posteffect/posteffect_vertex": {
+    "file": "compiled/opengl/posteffect/posteffect_vertex-vertex.spv",
+    "stage": "vertex",
+    "bindings": {
+      "Hq": {},
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/posteffect/gaussian_blur": {
+    "file": "compiled/opengl/posteffect/gaussian_blur-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "inTexture": 0
+      },
+      "HB": {
+        "inTexture": 0
+      }
+    }
+  },
+  "runtime/posteffect/progressive_blur_map": {
+    "file": "compiled/opengl/posteffect/progressive_blur_map-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/three/mesh3_vertex": {
+    "file": "compiled/opengl/three/mesh3_vertex-vertex.spv",
+    "stage": "vertex",
+    "bindings": {
+      "Hq": {
+        "DynamicTransforms": 1,
+        "Projection": 0
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/posteffect/chams_chrome": {
+    "file": "compiled/opengl/posteffect/chams_chrome-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "maskTexture": 0,
+        "backgroundTexture": 1,
+        "surfaceTexture": 2
+      },
+      "HB": {
+        "maskTexture": 0,
+        "backgroundTexture": 1,
+        "surfaceTexture": 2
+      }
+    }
+  },
+  "runtime/two/shadow_vertex": {
+    "file": "compiled/opengl/two/shadow_vertex-vertex.spv",
+    "stage": "vertex",
+    "bindings": {
+      "Hq": {
+        "DynamicTransforms": 1,
+        "VertexCustomUniforms": 3,
+        "Projection": 0
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/two/mesh_mask": {
+    "file": "compiled/opengl/two/mesh_mask-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {},
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/three/features/jump_circle": {
+    "file": "compiled/opengl/three/features/jump_circle-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "frostTexture": 2,
+        "sceneTexture": 1
+      },
+      "HB": {
+        "frostTexture": 1,
+        "sceneTexture": 0
+      }
+    }
+  },
+  "runtime/two/liquid_glass": {
+    "file": "compiled/opengl/two/liquid_glass-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "sceneTexture": 0
+      },
+      "HB": {
+        "sceneTexture": 0
+      }
+    }
+  },
+  "runtime/posteffect/noise": {
+    "file": "compiled/opengl/posteffect/noise-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "sourceTexture": 0
+      },
+      "HB": {
+        "sourceTexture": 0
+      }
+    }
+  },
+  "runtime/three/features/position_tex_reveal": {
+    "file": "compiled/opengl/three/features/position_tex_reveal-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "Sampler0": 0
+      },
+      "HB": {
+        "Sampler0": 0
+      }
+    }
+  },
+  "runtime/posteffect/bloom_composite": {
+    "file": "compiled/opengl/posteffect/bloom_composite-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "Sampler0": 1,
+        "Sampler1": 2
+      },
+      "HB": {
+        "Sampler0": 0,
+        "Sampler1": 1
+      }
+    }
+  },
+  "runtime/posteffect/alpha_extract": {
+    "file": "compiled/opengl/posteffect/alpha_extract-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {},
+      "Hc": {
+        "sourceTexture": 0
+      },
+      "HB": {
+        "sourceTexture": 0
+      }
+    }
+  },
+  "runtime/two/mesh_paint": {
+    "file": "compiled/opengl/two/mesh_paint-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "inTexture": 1
+      },
+      "HB": {
+        "inTexture": 0
+      }
+    }
+  },
+  "runtime/two/shape_mask": {
+    "file": "compiled/opengl/two/shape_mask-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/three/features/reveal_vertex": {
+    "file": "compiled/opengl/three/features/reveal_vertex-vertex.spv",
+    "stage": "vertex",
+    "bindings": {
+      "Hq": {
+        "DynamicTransforms": 1,
+        "Projection": 0
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/posteffect/fog_blur": {
+    "file": "compiled/opengl/posteffect/fog_blur-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "depthTexture": 1,
+        "blurredTexture": 0
+      },
+      "HB": {
+        "depthTexture": 1,
+        "blurredTexture": 0
+      }
+    }
+  },
+  "runtime/three/mesh3_line_vertex": {
+    "file": "compiled/opengl/three/mesh3_line_vertex-vertex.spv",
+    "stage": "vertex",
+    "bindings": {
+      "Hq": {
+        "DynamicTransforms": 1,
+        "VertexCustomUniforms": 3,
+        "Projection": 0
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/two/shape_instance_vertex": {
+    "file": "compiled/opengl/two/shape_instance_vertex-vertex.spv",
+    "stage": "vertex",
+    "bindings": {
+      "Hq": {
+        "DynamicTransforms": 1,
+        "Projection": 0
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/posteffect/mask_apply": {
+    "file": "compiled/opengl/posteffect/mask_apply-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "sourceTexture": 0,
+        "maskTexture": 1
+      },
+      "HB": {
+        "sourceTexture": 0,
+        "maskTexture": 1
+      }
+    }
+  },
+  "runtime/posteffect/shadow_coverage": {
+    "file": "compiled/opengl/posteffect/shadow_coverage-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "blurredMaskTexture": 1,
+        "originalMaskTexture": 0
+      },
+      "HB": {
+        "blurredMaskTexture": 1,
+        "originalMaskTexture": 0
+      }
+    }
+  },
+  "runtime/posteffect/bloom_downsample": {
+    "file": "compiled/opengl/posteffect/bloom_downsample-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "inTexture": 0
+      },
+      "HB": {
+        "inTexture": 0
+      }
+    }
+  },
+  "runtime/three/surface_coordinates": {
+    "file": "compiled/opengl/three/surface_coordinates-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {},
+      "Hc": {
+        "Sampler0": 0
+      },
+      "HB": {
+        "Sampler0": 0
+      }
+    }
+  },
+  "runtime/two/position_tex_color_vertex": {
+    "file": "compiled/opengl/two/position_tex_color_vertex-vertex.spv",
+    "stage": "vertex",
+    "bindings": {
+      "Hq": {
+        "DynamicTransforms": 1,
+        "Projection": 0
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/two/position_color_vertex": {
+    "file": "compiled/opengl/two/position_color_vertex-vertex.spv",
+    "stage": "vertex",
+    "bindings": {
+      "Hq": {
+        "DynamicTransforms": 1,
+        "Projection": 0
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/three/mesh3_line": {
+    "file": "compiled/opengl/three/mesh3_line-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "Sampler0": 1
+      },
+      "HB": {
+        "Sampler0": 0
+      }
+    }
+  },
+  "runtime/two/gizmo_ring": {
+    "file": "compiled/opengl/two/gizmo_ring-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/posteffect/chams_mirror": {
+    "file": "compiled/opengl/posteffect/chams_mirror-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "backgroundTexture": 1,
+        "maskTexture": 0
+      },
+      "HB": {
+        "backgroundTexture": 1,
+        "maskTexture": 0
+      }
+    }
+  },
+  "runtime/posteffect/texture_copy": {
+    "file": "compiled/opengl/posteffect/texture_copy-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {},
+      "Hc": {
+        "inTexture": 0
+      },
+      "HB": {
+        "inTexture": 0
+      }
+    }
+  },
+  "runtime/posteffect/target_scan": {
+    "file": "compiled/opengl/posteffect/target_scan-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "FragmentCustomUniforms": 2
+      },
+      "Hc": {
+        "depthTexture": 1,
+        "sceneTexture": 2,
+        "frostTexture": 3,
+        "maskTexture": 0
+      },
+      "HB": {
+        "depthTexture": 1,
+        "sceneTexture": 2,
+        "frostTexture": 3,
+        "maskTexture": 0
+      }
+    }
+  },
+  "runtime/three/features/glass_lens_vertex": {
+    "file": "compiled/opengl/three/features/glass_lens_vertex-vertex.spv",
+    "stage": "vertex",
+    "bindings": {
+      "Hq": {
+        "DynamicTransforms": 1,
+        "Projection": 0
+      },
+      "Hc": {},
+      "HB": {}
+    }
+  },
+  "runtime/three/position_color_tex_lightmap": {
+    "file": "compiled/opengl/three/position_color_tex_lightmap-fragment.spv",
+    "stage": "fragment",
+    "bindings": {
+      "Hq": {
+        "DynamicTransforms": 1
+      },
+      "Hc": {
+        "Sampler0": 0
+      },
+      "HB": {
+        "Sampler0": 0
+      }
+    }
+  }
+}

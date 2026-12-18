@@ -1,0 +1,66 @@
+[
+  {
+    "name": "add",
+    "width": 20,
+    "height": 20,
+    "fps": 60,
+    "count": 130,
+    "sha256": "21544e944bff9f2376071b250fd77bf817bd957437247ed5d963395b18b19d52"
+  },
+  {
+    "name": "filter",
+    "width": 20,
+    "height": 20,
+    "fps": 60,
+    "count": 120,
+    "sha256": "48435c8edb348425448ef13a104afd753b7f6a3651f0131ef21f8c87629e8b55"
+  },
+  {
+    "name": "link",
+    "width": 20,
+    "height": 20,
+    "fps": 60,
+    "count": 131,
+    "sha256": "fc999516c4be5d027dfc3516db1e5299a93a7386848eef654cccea8484973e9f"
+  },
+  {
+    "name": "load",
+    "width": 24,
+    "height": 24,
+    "fps": 60,
+    "count": 120,
+    "sha256": "41cdf612e219a6f62ff5706cef61bf323fd35f07ecc4ac22e440b4e39e66cf31"
+  },
+  {
+    "name": "load_default",
+    "width": 20,
+    "height": 20,
+    "fps": 60,
+    "count": 72,
+    "sha256": "2833dffd00385cde8e25a5eef14178d188477faf98a25c4f332f7c029a0d7bfd"
+  },
+  {
+    "name": "order",
+    "width": 20,
+    "height": 20,
+    "fps": 60,
+    "count": 60,
+    "sha256": "3b0c5586c847e66d5e7fe5967119d224bba0cac267a0ff8b7b3be67409cac09e"
+  },
+  {
+    "name": "refresh",
+    "width": 20,
+    "height": 20,
+    "fps": 60,
+    "count": 125,
+    "sha256": "57d40034e913c75dfff42ecc07de4ea7400913a358ce453869f048474df2a6aa"
+  },
+  {
+    "name": "zoom",
+    "width": 24,
+    "height": 24,
+    "fps": 60,
+    "count": 130,
+    "sha256": "f3fab789a8ee3c12ecc406fa1389fecab6e10ecc013376f7b867a5cc7934cc1b"
+  }
+]

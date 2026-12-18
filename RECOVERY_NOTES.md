@@ -1,0 +1,273 @@
+# Trạng thái phục hồi — Grim Client 5.0
+
+Ghi chú bàn giao. Toàn bộ số liệu dưới đây đã kiểm chứng, không có suy đoán.
+
+Ngày tổng hợp: phiên làm việc phục hồi source từ `payload/grim-client-5.0.jar`.
+
+---
+
+## 1. Đã có gì — dùng được ngay
+
+| Hạng mục | Số liệu | Đường dẫn |
+|---|---|---|
+| Source Java decompile | **1.389 file, 66 MB** | `decompiled/` |
+| Module client | **165** | `source/mapping/modules.csv` |
+| HUD widget | 21 | `source/` |
+| GUI screen | 46 | `source/` |
+| Hook (Mixin) | 97 | `source/` |
+| Lớp decompile C (native stubs) | 912 | `source/` |
+| **Tên setting** (plaintext) | đầy đủ | `run/probe-out/statics.tsv` |
+| **Mô tả setting** (plaintext) | đầy đủ | `run/probe-out/statics.tsv` |
+| Chuỗi plaintext thu được | **30.119 dòng** | `run/probe-out/statics.tsv` |
+| Splash / startup text | có | `run/probe-out/mutations.tsv` |
+| Build + verify | `BUILD SUCCESSFUL`, 2/2 report **PASS** | `build.gradle` |
+| Launcher chạy được client | OK (chỉ lỗi offline-mode 401, vô hại) | `run_client.py` |
+
+Ví dụ dữ liệu thật đã lấy được:
+
+```
+a.KB.r   "Loading components" → "Starting services" → "Synchronizing your settings"
+a.J8.c   "lower case words joined by hyphens, like item-icon"
+a.J8.c   "an identifier in camel case, like chatOpen"
+a.X6.c   showHotkey / window / max / bindHotkey
+```
+
+**Nghĩa là:** logic đọc được, tên + mô tả setting đọc được. Đây là phần lớn giá trị cần để sửa module, đổi setting, chỉnh GUI.
+
+---
+
+## 2. Còn thiếu gì
+
+Chuỗi literal **bên trong code** vẫn ở dạng mã hoá:
+
+```java
+super(eu.B(b<"c">(19748, 2033635723154250756L ^ var1), false, zO.c));
+```
+
+Cụ thể là các field `String[]` runtime (`a.X6.b[]`, `a.X6.i[]`, `a.X6.k[]`) — chứa text hiển thị trong GUI, tên item, mô tả tooltip… Dạng thô:
+
+```
+a.X6.i[15] = m4-)p*$t8&M_Vrz{1m{5n h&+l7b$q#zM
+a.X6.b[4]  = UÂ¬Ãµ5Â"\-MdÂ˜U_#Ã´
+```
+
+Đây **không** phải "giải mã trễ" (tôi đã theo dõi 20 sweep, chúng không đổi giá trị). Chúng chỉ được giải khi có code thật gọi decoder.
+
+---
+
+## 3. Cơ chế obfuscation — đã xác định chính xác
+
+### 3.1 J2CC
+
+- `native/Loader.initClass(Class)` gọi trong `<clinit>` của mọi class
+- 3.793 / 3.920 class nằm trong package `a.`
+- `native-core.dll` là **C PE do LLD link**, 235 MB `.text` — không có bytecode, không trích xuất được
+- ~19.830 method "native" thực chất là machine code
+- J2CC **viết lại layout class lúc runtime** ⇒ tên field trong jar **không** khớp field đang chạy
+
+### 3.2 Tên file zip ≠ tên class (quan trọng nhất)
+
+Đây là điểm đã làm mất rất nhiều thời gian. Kiểm chứng bằng `javap`:
+
+```
+a/X6.class  →  public class a.x6
+a/x6.class  →  public class a.x6
+```
+
+**Cả hai entry đều chứa class `a.x6`.** Không có "hai class khác nhau" — cùng một class, tên file bị tách rời.
+
+Hệ quả: có **ba lớp tên** cho cùng một class, và các artifact đang key lệch nhau:
+
+| Nguồn | Khoá |
+|---|---|
+| Entry trong zip | `a.X6` |
+| Tên class trong bytecode | `a.x6` |
+| Field lúc runtime | `a, b, c, e, f, g, h, i, k` (không có `d`) |
+
+### 3.3 Công thức decoder — ĐÃ CHỨNG MINH
+
+Trích từ `javap -v a_X6.class`:
+
+```
+BootstrapMethods:
+  0: #76 REF_invokeStatic a/x6.b:(Lookup,String,MethodType)CallSite
+  1: #124 REF_invokeStatic a/x6.c:(Lookup,String,MethodType)CallSite
+  2: #199 REF_invokeStatic a/x6.a:(Lookup,String,MethodType)CallSite
+
+ 17: invokedynamic #79, 0   // InvokeDynamic #0:c:(IJ)I
+```
+
+Bytecode constructor:
+
+```
+0: getstatic  d:J              ← salt field
+3: ldc2_w     24056062252604l  ← C
+6: lxor
+7: lstore_1                    ← var1 = d ^ C
+9: sipush     19748            ← idx
+12: ldc2_w    2033635723154250756l
+15: lload_1
+16: lxor                       ← K ^ var1
+17: invokedynamic #79         ← decoder, trả int (code point)
+```
+
+**Công thức:**
+
+```
+bootstrap = <class>.b(Lookup, "c", MethodType(int, long) -> int)
+callSite  = bootstrap.invoke(privateLookupIn(cls), "c", mt)
+result    = callSite.getTarget().invokeWithArguments(idx, K ^ (d ^ C))
+```
+
+**Bằng chứng chạy thật** (`run/probe-out/probe.log`):
+
+```
+probeKnown: d=6568274507768 var1=17702624207300
+probeKnown: target type = (int,long)int
+probeKnown: invoke -> 8 (Integer)          ← độ dài "Activation", ĐÚNG
+```
+
+Công thức **không sai**. Đã verify trên literal có plaintext biết trước.
+
+---
+
+## 4. Vì sao batch chỉ đạt 396/7347
+
+`decoded.tsv` hiện tại: **396 / 7347 call site (5.4%)**.
+
+Toàn bộ 396 thành công thuộc các class mà ba tên trùng nhau. `a.X6` (và nhóm `a.X*` viết hoa) **fail** vì:
+
+- `literals.tsv` key theo entry zip → `a.X6`
+- class runtime tên → `a.x6`
+- field `d` chỉ đọc được khi tra đúng tên class runtime
+
+Tôi đã thử 5 vòng sửa quanh vấn đề này, chưa khớp hết. **Đây là việc cơ học, không còn ẩn số kỹ thuật** — chỉ cần một bảng nối tên.
+
+---
+
+## 5. Việc cần làm tiếp (phiên mới)
+
+### Bước 1 — Tạo `literal_map.tsv`
+
+Nối ba tên cho mọi entry. Không cần chạy client:
+
+```python
+# đọc hằng số pool của từng .class trong jar, lấy this_class name
+# entry "a/X6.class" -> this_class "a/x6"
+# xuất: entry_name <TAB> class_name
+```
+
+Chỉ cần parse constant pool (tag 7 → tag 1). ~100 dòng Python. Xuất ra file map, rồi chuẩn hoá **tất cả** artifact (`calls.tsv`, `literals.tsv`, `statics.tsv`) về **một** khoá duy nhất là tên class thật.
+
+### Bước 2 — Chạy lại batch
+
+Sau khi map đúng, `resolveVar()` trong `Stage2Agent.java` sẽ tra được `d` cho mọi class. Sửa hàm này để dùng map thay vì `flipped()` (đoán hoa/thường).
+
+### Bước 3 — Sinh bản dịch
+
+`tools/decompiler/rebuild_strings.py` đã có sẵn: nhóm code point theo `(class, K)`, bỏ header độ dài nếu `codes[0] == len(codes)-1`, xuất `out/strings.tsv`.
+
+### Bước 4 — Rewrite source
+
+Thay `b<"c">(idx, K ^ var1)` bằng `"<plaintext>"` trong `decompiled/*.java`, rồi compile kiểm tra.
+
+---
+
+## 6. Tooling để lại
+
+| File | Việc |
+|---|---|
+| `tools/decompiler/run-full.ps1` | Vineflower 1.12.0, resolve `-cp` từ `run/launch.args`. **Bắt buộc `.Trim('"')`** cả switch và value |
+| `tools/decompiler/extract_literals.py` | Trích `literals.tsv` (2.245 hằng số / 601 class) + `calls.tsv` (7.347 call site / 269 class) |
+| `tools/decompiler/rebuild_strings.py` | Ghép code point → chuỗi |
+| `tools/probe/src/probe/MutationWatcher.java` | Theo dõi field static đổi giá trị qua thời gian → `mutations.tsv` |
+| `tools/probe/src/probe/Stage2Agent.java` | Tái tạo indy call site. `probeKnown()` là phần **đã chứng minh đúng** |
+| `tools/probe/src/probe/StaticHarvester.java` | Dump toàn bộ static field |
+| `tools/probe/build.ps1` | Compile agent (6 file) |
+| `tools/probe/launch-probe.ps1` | Chạy client + agent. **`-Encoding Ascii` bắt buộc** (UTF8 gây BOM → `Could not find or load main class ï»¿-javaagent`) |
+
+---
+
+## 7. Bẫy đã gặp — đừng lặp lại
+
+1. **`Set-Content -Encoding UTF8` ghi BOM** → java không load được class. Dùng `-Encoding Ascii`, hoặc `[System.IO.File]::WriteAllText` với `UTF8Encoding($false)`.
+2. **PowerShell `$pid` là biến read-only.** Đừng gán.
+3. **`javap` cần file `.class` rời**, không đọc được trong jar trực tiếp.
+4. **`a.x6` không tìm qua `Stage2Agent.class.getClassLoader()`** — phải dùng `Instrumentation.getAllLoadedClasses()`.
+5. **Timing chập chờn**: `a.x6` có lúc chưa load sau 45 s. Phải **poll** (2 s × 90) chứ đừng `sleep` cố định.
+6. **`probe-out` bị xoá mỗi lần chạy** — `launch-probe.ps1` đã carry `calls.tsv` + `literals.tsv`, cần thêm file khác thì sửa danh sách.
+7. **Đừng tin `d` đọc theo tên khi class chưa init** — sẽ ra 0 hoặc rác.
+8. **Đừng suy đoán kiểu `MethodType`.** Đọc `BootstrapMethods` trong `javap -v` rồi in `mh.type()` thật.
+
+---
+
+## 8. Tính toàn vẹn
+
+```
+payload/grim-client-5.0.jar
+  size   128.893.391 bytes
+  sha256 3d0073ac5b85a0d788398140f3c5574eff11606222acbba040fe84bf9e0acb4e
+```
+
+Hash **không đổi** qua toàn bộ quá trình. `payload/` chưa bị sửa.
+
+---
+
+## 9. Đánh giá thẳng
+
+**Đạt:** source đọc được (66 MB), tên + mô tả setting đầy đủ, build/verify/launch hoạt động, và **công thức giải mã đã chứng minh bằng thực nghiệm**.
+
+**Chưa đạt:** chuỗi literal trong code vẫn mã hoá.
+
+**Khoảng cách còn lại là hẹp và xác định:** một bảng nối tên class. Không phải vấn đề thuật toán, không phải thiếu hiểu biết về decoder — chỉ là ba nguồn dữ liệu đang key lệch nhau.
+
+Nếu tiếp tục, **đừng** thử thêm biến thể decoder nữa. Công thức đã đúng. Việc duy nhất là làm cho khoá khớp.
+
+---
+
+## 10. Cập nhật — full sources (đã làm xong các bước 1–4)
+
+### 10.1 Đính chính mục 3.2 (quan trọng)
+
+Mục 3.2 ở trên **sai**. Kiểm chứng lại bằng cả constant-pool parser (`tools/decompiler/build_literal_map.py`, 3.920 entries, 0 lỗi) lẫn `javap` với tên file không va chạm case:
+
+```
+a/X6.class -> public class a.X6 extends a.PC<a.ta>   (22.798 bytes)
+a/x6.class -> public class a.x6 extends a.xC         (13.689 bytes)
+```
+
+Đây là **hai class khác nhau**. Bẫy thật là NTFS: tên file `X6.java`/`x6.java` va chạm khi case-insensitive, nên Vineflower ghi đè lẫn nhau — cây `decompiled/` cũ chỉ còn **1.273 file cho 3.793 class `a/*`, mất 2.520 class** bị shadow. Lệnh `javap` trong mục 3.2 cũ cũng dính bẫy này nếu trích xuất ra file đặt tên theo entry.
+
+Cách sửa: bật **NTFS case-sensitive** cho thư mục đích trước khi có file (`fsutil file setCaseSensitiveInfo <dir> enable`, thư mục con tự kế thừa, Java ghi đúng). Toàn bộ các bước sau đều làm trong thư mục case-sensitive.
+
+### 10.2 Pipeline đã chạy
+
+| Bước | Việc | Kết quả |
+|---|---|---|
+| 1 | `build_literal_map.py` → `out/literal_map.tsv` (3.920 dòng) + `jar_fields.tsv` | entry→runtime: 97 lệch (toàn bộ là `recovery-bundle.hooks.*`), 4 runtime trùng |
+| 1b | `run-full-cs.ps1` decompile lại full jar vào `decompiled_full/` (case-sensitive) | **3.909 file .java, 114,2 MB** (cũ: 1.389 file) |
+| 2 | `extract_literals.py` sửa: key theo **declared class trong file** (`package` + `class`), ghi thêm cột indy name/receiver | `calls.tsv` **21.898 call sites / 794 classes** (cũ 7.347/269), `literals.tsv` 6.811 |
+| 3 | `Stage2Agent.java` viết lại: (a) chờ + force-load (`Class.forName(..., true, ...)`) các class chưa load thay vì decode ngay khi `a.x6` vừa xuất hiện (bản cũ skip 5.038 row); (b) dò bootstrap theo từng indy name × MethodType, salt field bằng scoring thuần; (c) hỗ trợ indy **trả String nguyên câu** (ghi `S:<base64>`); (d) mask hằng số cho pattern constructor-param `var = field ^ var` (brute-force XOR singles/pairs trong CONSTS của class) | `decoded.tsv` **17.287/21.898 ok (79%)**, trong đó 679 String (cũ: 396/7.347 = 5,4%) |
+| 4 | `rewrite_sources.py` (được `rebuild_strings.py` gọi): Tier A gộp buffer-fill sequence (`new int[len]`, fill theo index kể cả index là decoder call, join `c<...>(buf,...)`) thành string literal; Tier B inline mọi decoder call còn lại thành int/string literal | `full_sources/` 3.909 file + 163 file phụ; **438 sequence** gộp thành chuỗi, **9.546 call** inline, `strings.tsv` **1.117 chuỗi** |
+
+Công thức decoder (mục 3.3) không đổi — vẫn đúng, `probeKnown: invoke -> 8` mỗi lần chạy.
+
+### 10.3 Còn unresolved (4.611 row / 4.512 call site trong source)
+
+- 447 classes có row lỗi; nặng nhất: `a.Qa` (262), `a.iI` (254), `a.eu` (90), `a.RC` (67). Danh sách đầy đủ: `tools/decompiler/out/unresolved_classes.tsv`.
+- Nguyên nhân chính: pattern constructor/method **long param** (`var = a ^ var`) mà caller nằm ngoài class (native `B(...)` hoặc class khác) — hằng mask không suy ra được offline từ chính class đó. Các class này vẫn nằm trong `full_sources/` ở dạng Tier B một phần hoặc nguyên decoder call.
+- Artifact: `full_sources/` (cây đã rewrite, case-sensitive) và `grim-5.0-full-sources.zip` (76 MB, 4.069 entries, giữ nguyên `a/X6.java` lẫn `a/x6.java`, đã loại 3 file DLL cho nhẹ — DLL vẫn có trong payload jar).
+
+### 10.4 Chạy lại từ đầu
+
+```powershell
+python tools/decompiler/build_literal_map.py
+powershell -ExecutionPolicy Bypass -File tools/decompiler/run-full-cs.ps1
+python tools/decompiler/extract_literals.py
+powershell -ExecutionPolicy Bypass -File tools/probe/build.ps1
+powershell -ExecutionPolicy Bypass -File tools/probe/launch-probe.ps1   # chờ dòng "stage2: ok="
+python -c "import shutil; shutil.copy2('run/probe-out/decoded.tsv','tools/decompiler/out/decoded.tsv')"
+python tools/decompiler/rewrite_sources.py
+```
+
+Lưu ý: `launch-probe.ps1` ghi TSV bằng UTF-8 BOM (PS 5.1) — agent đã tự strip BOM ở tên class đầu file.

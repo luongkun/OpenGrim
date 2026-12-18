@@ -1,0 +1,4860 @@
+{
+  "runtime/two/position_tex_color_vertex": {
+    "name": "runtime/two/position_tex_color_vertex",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "vertex"
+  },
+  "runtime/two/shape": {
+    "name": "runtime/two/shape",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "shapeSize",
+        "offset": 0,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "quadSize",
+        "offset": 8,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "mergeOffset",
+        "offset": 16,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "mergeHalfSize",
+        "offset": 24,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "mergeRadii",
+        "offset": 32,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "mergeBlend",
+        "offset": 48,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "cornerRadii",
+        "offset": 64,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "cornerSmoothing",
+        "offset": 80,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "smoothness",
+        "offset": 96,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "innerSmoothness",
+        "offset": 100,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "strokeThickness",
+        "offset": 104,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "shapeType",
+        "offset": 108,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "strokeMask",
+        "offset": 112,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "paintType",
+        "offset": 116,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "colorModulator",
+        "offset": 128,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "topLeft",
+        "offset": 144,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "bottomLeft",
+        "offset": 160,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "topRight",
+        "offset": 176,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "bottomRight",
+        "offset": 192,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "gradientType",
+        "offset": 208,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopCount",
+        "offset": 212,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopColors",
+        "offset": 224,
+        "length": 64,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "stopOffsets",
+        "offset": 1248,
+        "length": 64,
+        "stride": 16,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "gradientAngle",
+        "offset": 2272,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "paintTransform",
+        "offset": 2288,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "gradientColorSpace",
+        "offset": 2336,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "useGradientTransform",
+        "offset": 2340,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 2352,
+    "stage": "fragment"
+  },
+  "runtime/two/shape_instance_vertex": {
+    "name": "runtime/two/shape_instance_vertex",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "vertex"
+  },
+  "runtime/two/shape_instance": {
+    "name": "runtime/two/shape_instance",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "gradientStopColors",
+        "offset": 0,
+        "length": 64,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "gradientStopOffsets",
+        "offset": 1024,
+        "length": 64,
+        "stride": 16,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "screenSize",
+        "offset": 2048,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      }
+    ],
+    "size": 2064,
+    "stage": "fragment"
+  },
+  "runtime/two/shape_mask": {
+    "name": "runtime/two/shape_mask",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "shapeSize",
+        "offset": 0,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "quadSize",
+        "offset": 8,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "mergeOffset",
+        "offset": 16,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "mergeHalfSize",
+        "offset": 24,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "mergeRadii",
+        "offset": 32,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "mergeBlend",
+        "offset": 48,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "cornerRadii",
+        "offset": 64,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "cornerSmoothing",
+        "offset": 80,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "smoothness",
+        "offset": 96,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "innerSmoothness",
+        "offset": 100,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "strokeThickness",
+        "offset": 104,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "shapeType",
+        "offset": 108,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "strokeMask",
+        "offset": 112,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 128,
+    "stage": "fragment"
+  },
+  "runtime/two/position_color_vertex": {
+    "name": "runtime/two/position_color_vertex",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "vertex"
+  },
+  "runtime/two/bezier": {
+    "name": "runtime/two/bezier",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "size",
+        "offset": 0,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "p0",
+        "offset": 8,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "p1",
+        "offset": 16,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "p2",
+        "offset": 24,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "p3",
+        "offset": 32,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "thickness",
+        "offset": 40,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "smoothness",
+        "offset": 44,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "colorModulator",
+        "offset": 48,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      }
+    ],
+    "size": 64,
+    "stage": "fragment"
+  },
+  "runtime/two/gizmo_arrow": {
+    "name": "runtime/two/gizmo_arrow",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "size",
+        "offset": 0,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "start",
+        "offset": 8,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "end",
+        "offset": 16,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "thickness",
+        "offset": 24,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "headLength",
+        "offset": 28,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "headWidth",
+        "offset": 32,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "colorModulator",
+        "offset": 48,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      }
+    ],
+    "size": 64,
+    "stage": "fragment"
+  },
+  "runtime/two/gizmo_ring": {
+    "name": "runtime/two/gizmo_ring",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "size",
+        "offset": 0,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "conic",
+        "offset": 16,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "thickness",
+        "offset": 64,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "colorModulator",
+        "offset": 80,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      }
+    ],
+    "size": 96,
+    "stage": "fragment"
+  },
+  "runtime/two/mesh_vertex": {
+    "name": "runtime/two/mesh_vertex",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "vertex"
+  },
+  "runtime/two/mesh_paint": {
+    "name": "runtime/two/mesh_paint",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "fillType",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "paintOpacity",
+        "offset": 4,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "shapeSize",
+        "offset": 8,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "paintColor",
+        "offset": 16,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "paintCoordinateTransform",
+        "offset": 32,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "topLeft",
+        "offset": 80,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "bottomLeft",
+        "offset": 96,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "topRight",
+        "offset": 112,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "bottomRight",
+        "offset": 128,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "gradientType",
+        "offset": 144,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopCount",
+        "offset": 148,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopColors",
+        "offset": 160,
+        "length": 64,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "stopOffsets",
+        "offset": 1184,
+        "length": 64,
+        "stride": 16,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "gradientAngle",
+        "offset": 2208,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "paintTransform",
+        "offset": 2224,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "gradientColorSpace",
+        "offset": 2272,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "useGradientTransform",
+        "offset": 2276,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "localToTextureTransform",
+        "offset": 2288,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "textureTileFraction",
+        "offset": 2336,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "clipTextureCoordinates",
+        "offset": 2344,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "repeatTexture",
+        "offset": 2348,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "patternTileType",
+        "offset": 2352,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "useImageFilters",
+        "offset": 2356,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "imageFilterPrimary",
+        "offset": 2368,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "imageFilterSecondary",
+        "offset": 2384,
+        "length": 1,
+        "stride": 12,
+        "type": "vec3",
+        "scalar": "float",
+        "components": 3,
+        "matrixRows": 0,
+        "size": 12
+      },
+      {
+        "name": "colorModulator",
+        "offset": 2400,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      }
+    ],
+    "size": 2416,
+    "stage": "fragment"
+  },
+  "runtime/two/mesh_mask": {
+    "name": "runtime/two/mesh_mask",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "fragment"
+  },
+  "runtime/two/shadow_vertex": {
+    "name": "runtime/two/shadow_vertex",
+    "block": "VertexCustomUniforms",
+    "uniforms": [
+      {
+        "name": "normalizedHalfSize",
+        "offset": 0,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      }
+    ],
+    "size": 16,
+    "stage": "vertex"
+  },
+  "runtime/two/shadow": {
+    "name": "runtime/two/shadow",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "normalizedCornerRadius",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "normalizedHalfSize",
+        "offset": 8,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "normalizedOriginalCornerRadius",
+        "offset": 16,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "normalizedOriginalHalfSize",
+        "offset": 24,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "normalizedOriginalCenterOffset",
+        "offset": 32,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "shadowColor",
+        "offset": 48,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "colorModulator",
+        "offset": 64,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "shapeType",
+        "offset": 80,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "showShadowBehindNode",
+        "offset": 84,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 96,
+    "stage": "fragment"
+  },
+  "runtime/two/msdf_vertex": {
+    "name": "runtime/two/msdf_vertex",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "vertex"
+  },
+  "runtime/two/msdf_mask": {
+    "name": "runtime/two/msdf_mask",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "range",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "thickness",
+        "offset": 4,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "smoothness",
+        "offset": 8,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "coverageMode",
+        "offset": 12,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "strokeWidth",
+        "offset": 16,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 32,
+    "stage": "fragment"
+  },
+  "runtime/two/annular_sector": {
+    "name": "runtime/two/annular_sector",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "size",
+        "offset": 0,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "innerRadius",
+        "offset": 8,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "outerRadius",
+        "offset": 12,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "startAngle",
+        "offset": 16,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "sweepAngle",
+        "offset": 20,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "smoothness",
+        "offset": 24,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "textured",
+        "offset": 28,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "roundCaps",
+        "offset": 32,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "screenTexture",
+        "offset": 36,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "screenSize",
+        "offset": 40,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "colorModulator",
+        "offset": 48,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "gradientFill",
+        "offset": 64,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "topLeft",
+        "offset": 80,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "bottomLeft",
+        "offset": 96,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "topRight",
+        "offset": 112,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "bottomRight",
+        "offset": 128,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "gradientType",
+        "offset": 144,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopCount",
+        "offset": 148,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopColors",
+        "offset": 160,
+        "length": 64,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "stopOffsets",
+        "offset": 1184,
+        "length": 64,
+        "stride": 16,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "gradientAngle",
+        "offset": 2208,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "paintTransform",
+        "offset": 2224,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "gradientColorSpace",
+        "offset": 2272,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "useGradientTransform",
+        "offset": 2276,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 2288,
+    "stage": "fragment"
+  },
+  "runtime/three/position_color_tex_lightmap_vertex": {
+    "name": "runtime/three/position_color_tex_lightmap_vertex",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "vertex"
+  },
+  "runtime/three/position_color_tex_lightmap": {
+    "name": "runtime/three/position_color_tex_lightmap",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "fragment"
+  },
+  "runtime/two/liquid_glass": {
+    "name": "runtime/two/liquid_glass",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "localCenter",
+        "offset": 0,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "localToTextureTransform",
+        "offset": 16,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "textureToLocalTransform",
+        "offset": 64,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "tileExpansionScale",
+        "offset": 112,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "layerRotation",
+        "offset": 116,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "refractionStrength",
+        "offset": 120,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "refractionRadius",
+        "offset": 124,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "dispersionStrength",
+        "offset": 128,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "radialSplay",
+        "offset": 132,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "lightIntensity",
+        "offset": 136,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "lightAngle",
+        "offset": 140,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "bevelSize",
+        "offset": 144,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "cornerRadii",
+        "offset": 160,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "cornerSmoothings",
+        "offset": 176,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "glassShapeType",
+        "offset": 192,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "glassArcParameters",
+        "offset": 208,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "glassArcSmoothness",
+        "offset": 224,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "glassArcRoundedCaps",
+        "offset": 228,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "renderMode",
+        "offset": 232,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "colorModulator",
+        "offset": 240,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "lightColor",
+        "offset": 256,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "tintType",
+        "offset": 272,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "tintColor",
+        "offset": 288,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "tintOpacity",
+        "offset": 304,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "tintStopCount",
+        "offset": 308,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "gradientStopColors",
+        "offset": 320,
+        "length": 64,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "gradientStopOffsets",
+        "offset": 1344,
+        "length": 64,
+        "stride": 16,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "tintTransform",
+        "offset": 2368,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      }
+    ],
+    "size": 2416,
+    "stage": "fragment"
+  },
+  "runtime/three/mesh3_vertex": {
+    "name": "runtime/three/mesh3_vertex",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "vertex"
+  },
+  "runtime/three/mesh3_unlit": {
+    "name": "runtime/three/mesh3_unlit",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "fillType",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "paintOpacity",
+        "offset": 4,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "shapeSize",
+        "offset": 8,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "paintColor",
+        "offset": 16,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "paintCoordinateTransform",
+        "offset": 32,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "topLeft",
+        "offset": 80,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "bottomLeft",
+        "offset": 96,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "topRight",
+        "offset": 112,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "bottomRight",
+        "offset": 128,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "gradientType",
+        "offset": 144,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopCount",
+        "offset": 148,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopColors",
+        "offset": 160,
+        "length": 64,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "stopOffsets",
+        "offset": 1184,
+        "length": 64,
+        "stride": 16,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "gradientAngle",
+        "offset": 2208,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "paintTransform",
+        "offset": 2224,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "gradientColorSpace",
+        "offset": 2272,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "useGradientTransform",
+        "offset": 2276,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "localToTextureTransform",
+        "offset": 2288,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "textureTileFraction",
+        "offset": 2336,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "clipTextureCoordinates",
+        "offset": 2344,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "repeatTexture",
+        "offset": 2348,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "patternTileType",
+        "offset": 2352,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "useImageFilters",
+        "offset": 2356,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "imageFilterPrimary",
+        "offset": 2368,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "imageFilterSecondary",
+        "offset": 2384,
+        "length": 1,
+        "stride": 12,
+        "type": "vec3",
+        "scalar": "float",
+        "components": 3,
+        "matrixRows": 0,
+        "size": 12
+      },
+      {
+        "name": "colorModulator",
+        "offset": 2400,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      }
+    ],
+    "size": 2416,
+    "stage": "fragment"
+  },
+  "runtime/three/mesh3_line_vertex": {
+    "name": "runtime/three/mesh3_line_vertex",
+    "block": "VertexCustomUniforms",
+    "uniforms": [
+      {
+        "name": "ScreenSize",
+        "offset": 0,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      }
+    ],
+    "size": 16,
+    "stage": "vertex"
+  },
+  "runtime/three/mesh3_line": {
+    "name": "runtime/three/mesh3_line",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "fillType",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "paintOpacity",
+        "offset": 4,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "shapeSize",
+        "offset": 8,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "paintColor",
+        "offset": 16,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "paintCoordinateTransform",
+        "offset": 32,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "topLeft",
+        "offset": 80,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "bottomLeft",
+        "offset": 96,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "topRight",
+        "offset": 112,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "bottomRight",
+        "offset": 128,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "gradientType",
+        "offset": 144,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopCount",
+        "offset": 148,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopColors",
+        "offset": 160,
+        "length": 64,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "stopOffsets",
+        "offset": 1184,
+        "length": 64,
+        "stride": 16,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "gradientAngle",
+        "offset": 2208,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "paintTransform",
+        "offset": 2224,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "gradientColorSpace",
+        "offset": 2272,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "useGradientTransform",
+        "offset": 2276,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "localToTextureTransform",
+        "offset": 2288,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "textureTileFraction",
+        "offset": 2336,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "clipTextureCoordinates",
+        "offset": 2344,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "repeatTexture",
+        "offset": 2348,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "patternTileType",
+        "offset": 2352,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "useImageFilters",
+        "offset": 2356,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "imageFilterPrimary",
+        "offset": 2368,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "imageFilterSecondary",
+        "offset": 2384,
+        "length": 1,
+        "stride": 12,
+        "type": "vec3",
+        "scalar": "float",
+        "components": 3,
+        "matrixRows": 0,
+        "size": 12
+      },
+      {
+        "name": "colorModulator",
+        "offset": 2400,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      }
+    ],
+    "size": 2416,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/position_tex_vertex": {
+    "name": "runtime/posteffect/position_tex_vertex",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "vertex"
+  },
+  "runtime/posteffect/texture_copy": {
+    "name": "runtime/posteffect/texture_copy",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/texture_copy_opacity": {
+    "name": "runtime/posteffect/texture_copy_opacity",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "layerOpacity",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 16,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/texture_opaque": {
+    "name": "runtime/posteffect/texture_opaque",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/posteffect_vertex": {
+    "name": "runtime/posteffect/posteffect_vertex",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "vertex"
+  },
+  "runtime/posteffect/mipmap_downsample": {
+    "name": "runtime/posteffect/mipmap_downsample",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/composite": {
+    "name": "runtime/posteffect/composite",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "blendMode",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "hasBackdrop",
+        "offset": 4,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "destinationOpaque",
+        "offset": 8,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "backdropOpaque",
+        "offset": 12,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "sourceMaskMode",
+        "offset": 16,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "layerOpacity",
+        "offset": 20,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 32,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/mask_apply": {
+    "name": "runtime/posteffect/mask_apply",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "maskType",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "inverted",
+        "offset": 4,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "binaryMask",
+        "offset": 8,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "opaqueSource",
+        "offset": 12,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "maskOpacity",
+        "offset": 16,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 32,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/alpha_extract": {
+    "name": "runtime/posteffect/alpha_extract",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/mask_expand": {
+    "name": "runtime/posteffect/mask_expand",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "texelSize",
+        "offset": 0,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "offsetPixels",
+        "offset": 8,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "spreadRadius",
+        "offset": 16,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 32,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/shadow_coverage": {
+    "name": "runtime/posteffect/shadow_coverage",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "innerShadow",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "originalMaskIsAlpha",
+        "offset": 4,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "showShadowBehindNode",
+        "offset": 8,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 16,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/progressive_blur_map": {
+    "name": "runtime/posteffect/progressive_blur_map",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "boundsMinimum",
+        "offset": 0,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "boundsMaximum",
+        "offset": 8,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "startOffset",
+        "offset": 16,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "endOffset",
+        "offset": 24,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "startRadius",
+        "offset": 32,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "endRadius",
+        "offset": 36,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 48,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/progressive_blur": {
+    "name": "runtime/posteffect/progressive_blur",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "textureTexelSize",
+        "offset": 0,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "passDirection",
+        "offset": 8,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      }
+    ],
+    "size": 16,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/noise": {
+    "name": "runtime/posteffect/noise",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "noiseType",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "density",
+        "offset": 4,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "noiseSize",
+        "offset": 8,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "primaryColor",
+        "offset": 16,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "secondaryColor",
+        "offset": 32,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "multitoneOpacity",
+        "offset": 48,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 64,
+    "stage": "fragment"
+  },
+  "runtime/three/features/reveal_vertex": {
+    "name": "runtime/three/features/reveal_vertex",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "vertex"
+  },
+  "runtime/three/features/position_tex_reveal": {
+    "name": "runtime/three/features/position_tex_reveal",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "colorModulator",
+        "offset": 0,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "revealProgress",
+        "offset": 16,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "revealedAlpha",
+        "offset": 20,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "hiddenAlpha",
+        "offset": 24,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "edgeSoftness",
+        "offset": 28,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 32,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/gaussian_blur": {
+    "name": "runtime/posteffect/gaussian_blur",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "texelSize",
+        "offset": 0,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "direction",
+        "offset": 8,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "centerWeight",
+        "offset": 16,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "tapCount",
+        "offset": 20,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "taps",
+        "offset": 32,
+        "length": 64,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      }
+    ],
+    "size": 1056,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/fog_blur": {
+    "name": "runtime/posteffect/fog_blur",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "fogParams",
+        "offset": 0,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "blurStrength",
+        "offset": 16,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "skipSky",
+        "offset": 20,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "zeroToOneDepth",
+        "offset": 24,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 32,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/outlines": {
+    "name": "runtime/posteffect/outlines",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "time",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "firstColor",
+        "offset": 16,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "secondColor",
+        "offset": 32,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "colorMode",
+        "offset": 48,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "glowQuality",
+        "offset": 52,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "glowRadius",
+        "offset": 56,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "glowAlphaMult",
+        "offset": 60,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "glowThinOutline",
+        "offset": 64,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "fillAlphaMult",
+        "offset": 68,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "halfTexelSize",
+        "offset": 72,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "saturation",
+        "offset": 80,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "brightness",
+        "offset": 84,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 96,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/chams_glass": {
+    "name": "runtime/posteffect/chams_glass",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "screenSize",
+        "offset": 0,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "refraction",
+        "offset": 8,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "depth",
+        "offset": 12,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "frost",
+        "offset": 16,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "dispersion",
+        "offset": 20,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "tintColor",
+        "offset": 32,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "colorModulator",
+        "offset": 48,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "lightAngle",
+        "offset": 64,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "lightIntensity",
+        "offset": 68,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "lightColor",
+        "offset": 80,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "splay",
+        "offset": 96,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 112,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/chams_water": {
+    "name": "runtime/posteffect/chams_water",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "surfaceMapped",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "screenSize",
+        "offset": 8,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "time",
+        "offset": 16,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "waterColor",
+        "offset": 32,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "flowSpeed",
+        "offset": 48,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "flowScale",
+        "offset": 52,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "colorModulator",
+        "offset": 64,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "refractionStrength",
+        "offset": 80,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "specularIntensity",
+        "offset": 84,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "waveHeight",
+        "offset": 88,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "choppiness",
+        "offset": 92,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "waveFreq",
+        "offset": 96,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 112,
+    "stage": "fragment"
+  },
+  "runtime/three/surface_coordinates_vertex": {
+    "name": "runtime/three/surface_coordinates_vertex",
+    "block": "VertexCustomUniforms",
+    "uniforms": [
+      {
+        "name": "surfaceTransform",
+        "offset": 0,
+        "length": 1,
+        "stride": 64,
+        "type": "mat4",
+        "scalar": "float",
+        "components": 16,
+        "matrixRows": 4,
+        "size": 64
+      }
+    ],
+    "size": 64,
+    "stage": "vertex"
+  },
+  "runtime/three/surface_coordinates": {
+    "name": "runtime/three/surface_coordinates",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/chams_chrome": {
+    "name": "runtime/posteffect/chams_chrome",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "surfaceMapped",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "screenSize",
+        "offset": 8,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "time",
+        "offset": 16,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "speed",
+        "offset": 20,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "tintColor",
+        "offset": 32,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "rimSharpness",
+        "offset": 48,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "rimIntensity",
+        "offset": 52,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "colorModulator",
+        "offset": 64,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      }
+    ],
+    "size": 80,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/chams_liquidmetal": {
+    "name": "runtime/posteffect/chams_liquidmetal",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "surfaceMapped",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "time",
+        "offset": 4,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "screenSize",
+        "offset": 8,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "colorModulator",
+        "offset": 16,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "scale",
+        "offset": 32,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "noiseFreqX",
+        "offset": 36,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "noiseFreqY",
+        "offset": 40,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "noiseFreqX2",
+        "offset": 44,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "noiseFreqY2",
+        "offset": 48,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "warpIntensityX",
+        "offset": 52,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "warpIntensityY",
+        "offset": 56,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "color1",
+        "offset": 64,
+        "length": 1,
+        "stride": 12,
+        "type": "vec3",
+        "scalar": "float",
+        "components": 3,
+        "matrixRows": 0,
+        "size": 12
+      },
+      {
+        "name": "color2",
+        "offset": 80,
+        "length": 1,
+        "stride": 12,
+        "type": "vec3",
+        "scalar": "float",
+        "components": 3,
+        "matrixRows": 0,
+        "size": 12
+      },
+      {
+        "name": "color3",
+        "offset": 96,
+        "length": 1,
+        "stride": 12,
+        "type": "vec3",
+        "scalar": "float",
+        "components": 3,
+        "matrixRows": 0,
+        "size": 12
+      },
+      {
+        "name": "color4",
+        "offset": 112,
+        "length": 1,
+        "stride": 12,
+        "type": "vec3",
+        "scalar": "float",
+        "components": 3,
+        "matrixRows": 0,
+        "size": 12
+      },
+      {
+        "name": "brightness",
+        "offset": 124,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "speed",
+        "offset": 128,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "shiftRed",
+        "offset": 132,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "shiftBlue",
+        "offset": 136,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "contour",
+        "offset": 140,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "softness",
+        "offset": 144,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 160,
+    "stage": "fragment"
+  },
+  "runtime/three/features/soul_particle": {
+    "name": "runtime/three/features/soul_particle",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "gradientFill",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "gradientType",
+        "offset": 4,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "useGradientTransform",
+        "offset": 8,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopCount",
+        "offset": 12,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopColors",
+        "offset": 16,
+        "length": 64,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "stopOffsets",
+        "offset": 1040,
+        "length": 64,
+        "stride": 16,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "gradientAngle",
+        "offset": 2064,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "paintTransform",
+        "offset": 2080,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      }
+    ],
+    "size": 2128,
+    "stage": "fragment"
+  },
+  "runtime/three/features/trail": {
+    "name": "runtime/three/features/trail",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "gradientFill",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "gradientType",
+        "offset": 4,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "useGradientTransform",
+        "offset": 8,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopCount",
+        "offset": 12,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopColors",
+        "offset": 16,
+        "length": 64,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "stopOffsets",
+        "offset": 1040,
+        "length": 64,
+        "stride": 16,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "gradientAngle",
+        "offset": 2064,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "paintTransform",
+        "offset": 2080,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "bodyOpacity",
+        "offset": 2128,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "edgeOpacity",
+        "offset": 2132,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "fadeCurve",
+        "offset": 2136,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "passMode",
+        "offset": 2140,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 2144,
+    "stage": "fragment"
+  },
+  "runtime/three/features/hat": {
+    "name": "runtime/three/features/hat",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "fragment"
+  },
+  "runtime/three/features/flame": {
+    "name": "runtime/three/features/flame",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "time",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "riseSpeed",
+        "offset": 4,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "turbulence",
+        "offset": 8,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "flameHeight",
+        "offset": 12,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "hazeStrength",
+        "offset": 16,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "flameColor",
+        "offset": 32,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "passMode",
+        "offset": 48,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 64,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/target_scan": {
+    "name": "runtime/posteffect/target_scan",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "inverseViewProjection",
+        "offset": 0,
+        "length": 1,
+        "stride": 64,
+        "type": "mat4",
+        "scalar": "float",
+        "components": 16,
+        "matrixRows": 4,
+        "size": 64
+      },
+      {
+        "name": "targetCenter",
+        "offset": 64,
+        "length": 1,
+        "stride": 12,
+        "type": "vec3",
+        "scalar": "float",
+        "components": 3,
+        "matrixRows": 0,
+        "size": 12
+      },
+      {
+        "name": "bandHeight",
+        "offset": 76,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "bandDirection",
+        "offset": 80,
+        "length": 1,
+        "stride": 8,
+        "type": "vec2",
+        "scalar": "float",
+        "components": 2,
+        "matrixRows": 0,
+        "size": 8
+      },
+      {
+        "name": "waveAmount",
+        "offset": 88,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "time",
+        "offset": 92,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "bandColor",
+        "offset": 96,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "refractionStrength",
+        "offset": 112,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "frostAmount",
+        "offset": 116,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "passMode",
+        "offset": 120,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 128,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/chams_mirror": {
+    "name": "runtime/posteffect/chams_mirror",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "mirrorOpacity",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "mirrorFlip",
+        "offset": 4,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "tintColor",
+        "offset": 16,
+        "length": 1,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      }
+    ],
+    "size": 32,
+    "stage": "fragment"
+  },
+  "runtime/three/features/glass_lens_vertex": {
+    "name": "runtime/three/features/glass_lens_vertex",
+    "block": null,
+    "uniforms": [],
+    "size": 0,
+    "stage": "vertex"
+  },
+  "runtime/three/features/jump_circle": {
+    "name": "runtime/three/features/jump_circle",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "gradientFill",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "gradientType",
+        "offset": 4,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "useGradientTransform",
+        "offset": 8,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopCount",
+        "offset": 12,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopColors",
+        "offset": 16,
+        "length": 64,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "stopOffsets",
+        "offset": 1040,
+        "length": 64,
+        "stride": 16,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "gradientAngle",
+        "offset": 2064,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "paintTransform",
+        "offset": 2080,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "sceneProjection",
+        "offset": 2128,
+        "length": 1,
+        "stride": 64,
+        "type": "mat4",
+        "scalar": "float",
+        "components": 16,
+        "matrixRows": 4,
+        "size": 64
+      },
+      {
+        "name": "refractionStrength",
+        "offset": 2192,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "refractionRadius",
+        "offset": 2196,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "refractionCurve",
+        "offset": 2200,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "dispersionStrength",
+        "offset": 2204,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "radialSplay",
+        "offset": 2208,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "frostAmount",
+        "offset": 2212,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "passMode",
+        "offset": 2216,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 2224,
+    "stage": "fragment"
+  },
+  "runtime/three/features/glass": {
+    "name": "runtime/three/features/glass",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "sceneProjection",
+        "offset": 0,
+        "length": 1,
+        "stride": 64,
+        "type": "mat4",
+        "scalar": "float",
+        "components": 16,
+        "matrixRows": 4,
+        "size": 64
+      },
+      {
+        "name": "refractionStrength",
+        "offset": 64,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "refractionRadius",
+        "offset": 68,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "refractionCurve",
+        "offset": 72,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "dispersionStrength",
+        "offset": 76,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "radialSplay",
+        "offset": 80,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "frostAmount",
+        "offset": 84,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 96,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/bloom_downsample": {
+    "name": "runtime/posteffect/bloom_downsample",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "karisAverage",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 16,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/bloom_upsample": {
+    "name": "runtime/posteffect/bloom_upsample",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "levelWeight",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 16,
+    "stage": "fragment"
+  },
+  "runtime/posteffect/bloom_composite": {
+    "name": "runtime/posteffect/bloom_composite",
+    "block": "FragmentCustomUniforms",
+    "uniforms": [
+      {
+        "name": "gradientFill",
+        "offset": 0,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "gradientType",
+        "offset": 4,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "useGradientTransform",
+        "offset": 8,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopCount",
+        "offset": 12,
+        "length": 1,
+        "stride": 4,
+        "type": "int",
+        "scalar": "int",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "stopColors",
+        "offset": 16,
+        "length": 64,
+        "stride": 16,
+        "type": "vec4",
+        "scalar": "float",
+        "components": 4,
+        "matrixRows": 0,
+        "size": 16
+      },
+      {
+        "name": "stopOffsets",
+        "offset": 1040,
+        "length": 64,
+        "stride": 16,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "gradientAngle",
+        "offset": 2064,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "paintTransform",
+        "offset": 2080,
+        "length": 1,
+        "stride": 48,
+        "type": "mat3",
+        "scalar": "float",
+        "components": 9,
+        "matrixRows": 3,
+        "size": 48
+      },
+      {
+        "name": "bloomIntensity",
+        "offset": 2128,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "glowColor",
+        "offset": 2144,
+        "length": 1,
+        "stride": 12,
+        "type": "vec3",
+        "scalar": "float",
+        "components": 3,
+        "matrixRows": 0,
+        "size": 12
+      },
+      {
+        "name": "chromaticGlow",
+        "offset": 2156,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "sourceAlpha",
+        "offset": 2160,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "contentAmount",
+        "offset": 2164,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "bloomBehindContent",
+        "offset": 2168,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      },
+      {
+        "name": "haloFromCoverage",
+        "offset": 2172,
+        "length": 1,
+        "stride": 4,
+        "type": "float",
+        "scalar": "float",
+        "components": 1,
+        "matrixRows": 0,
+        "size": 4
+      }
+    ],
+    "size": 2176,
+    "stage": "fragment"
+  }
+}

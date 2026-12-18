@@ -1,0 +1,479 @@
+[
+  {
+    "klass": "a/UB",
+    "object": 30401069968,
+    "enabled": true,
+    "id": 1001,
+    "component": "InfoPill",
+    "fields": {
+      "W": [
+        3,
+        "I"
+      ],
+      "U": [
+        1001,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/U4",
+    "object": 30401058360,
+    "enabled": true,
+    "id": 1002,
+    "component": "InfoPill",
+    "fields": {
+      "W": [
+        2,
+        "I"
+      ],
+      "U": [
+        1002,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/UC",
+    "object": 30401049384,
+    "enabled": true,
+    "id": 1003,
+    "component": "InfoPill",
+    "fields": {
+      "W": [
+        2,
+        "I"
+      ],
+      "U": [
+        1003,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/UR",
+    "object": 30400999520,
+    "enabled": true,
+    "id": 1004,
+    "component": "Island",
+    "fields": {
+      "H": [
+        1,
+        "Z"
+      ],
+      "U": [
+        1004,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/Uw",
+    "object": 30400979088,
+    "enabled": true,
+    "id": 1005,
+    "component": "HotbarPanel",
+    "fields": {
+      "b": [
+        1,
+        "Z"
+      ],
+      "U": [
+        1005,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/U5",
+    "object": 30400977736,
+    "enabled": true,
+    "id": 1006,
+    "component": "SidebarPanel",
+    "fields": {
+      "U": [
+        1006,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/US",
+    "object": 30400968760,
+    "enabled": true,
+    "id": 1007,
+    "component": "InfoPill",
+    "fields": {
+      "W": [
+        2,
+        "I"
+      ],
+      "U": [
+        1007,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/Ui",
+    "object": 30400951640,
+    "enabled": true,
+    "id": 1008,
+    "component": "TargetCard",
+    "fields": {
+      "W": [
+        0,
+        "Z"
+      ],
+      "U": [
+        1008,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/Ue",
+    "object": 30400944496,
+    "enabled": true,
+    "id": 1009,
+    "component": "TimerPanel",
+    "fields": {
+      "U": [
+        1009,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/Ub",
+    "object": 30400938072,
+    "enabled": true,
+    "id": 1010,
+    "component": "MusicPlayer",
+    "fields": {
+      "U": [
+        1010,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/UL",
+    "object": 30400922744,
+    "enabled": true,
+    "id": 1011,
+    "component": "NoticeStack",
+    "fields": {
+      "U": [
+        1011,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/U3",
+    "object": 30400922136,
+    "enabled": true,
+    "id": 1012,
+    "component": "ArmorPanel",
+    "fields": {
+      "U": [
+        1012,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/Uz",
+    "object": 30400913248,
+    "enabled": true,
+    "id": 1013,
+    "component": "KeybindPanel",
+    "fields": {
+      "U": [
+        1013,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/Un",
+    "object": 30400906848,
+    "enabled": true,
+    "id": 1014,
+    "component": "TimerPanel",
+    "fields": {
+      "U": [
+        1014,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/Ux",
+    "object": 30400900328,
+    "enabled": true,
+    "id": 1015,
+    "component": "StaffPanel",
+    "fields": {
+      "U": [
+        1015,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/Ua",
+    "object": 30400899680,
+    "enabled": true,
+    "id": 1016,
+    "component": "InventoryPanel",
+    "fields": {
+      "U": [
+        1016,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/U9",
+    "object": 30400882296,
+    "enabled": true,
+    "id": 1017,
+    "component": "FeatureList",
+    "fields": {
+      "P": [
+        193,
+        "I"
+      ],
+      "U": [
+        1017,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/Um",
+    "object": 30400881808,
+    "enabled": true,
+    "id": 1018,
+    "component": "TargetPill",
+    "fields": {
+      "U": [
+        1018,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/UK",
+    "object": 30400881248,
+    "enabled": true,
+    "id": 1019,
+    "component": "BaseFinderPanel",
+    "fields": {
+      "T": [
+        1,
+        "Z"
+      ],
+      "U": [
+        1019,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/UT",
+    "object": 30399226464,
+    "enabled": true,
+    "id": 1020,
+    "component": "RadarPanel",
+    "fields": {
+      "U": [
+        1020,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  },
+  {
+    "klass": "a/Uh",
+    "object": 30399224864,
+    "enabled": true,
+    "id": 1021,
+    "component": "KeystrokesPanel",
+    "fields": {
+      "U": [
+        1021,
+        "I"
+      ],
+      "n": [
+        1,
+        "Z"
+      ],
+      "l": [
+        1,
+        "Z"
+      ]
+    }
+  }
+]

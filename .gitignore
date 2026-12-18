@@ -26,3 +26,14 @@ replay_pid*
 Thumbs.db
 .DS_Store
 desktop.ini
+
+# --- Full-source recovery (RECOVERY_NOTES section 10) ---
+# decompiled/ is the superseded plain-NTFS run: case-shadowed classes were
+# silently overwritten there. decompiled_full/ replaces it.
+decompiled/
+# Packaging duplicate of full_sources/ (76 MB); rebuild with zipfile if needed.
+grim-5.0-full-sources.zip
+# Native DLLs copied out of the payload jar by Vineflower; payload/ is canonical.
+decompiled_full/recovery-bundle/native/*.dll
+full_sources/recovery-bundle/native/*.dll
+tools/probe/build/

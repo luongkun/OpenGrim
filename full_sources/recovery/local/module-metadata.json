@@ -1,0 +1,827 @@
+{
+  "a.Ul": {
+    "id": 140,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.uG": {
+    "id": 89,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.x7": {
+    "id": 144,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.hq": {
+    "id": 6,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.UP": {
+    "id": 94,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.u7": {
+    "id": 137,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.hz": {
+    "id": 121,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.ut": {
+    "id": 52,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.hP": {
+    "id": 4,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.hD": {
+    "id": 136,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.x6": {
+    "id": 8,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.ur": {
+    "id": 26,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.uk": {
+    "id": 143,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.Uv": {
+    "id": 177,
+    "category": "VISUALS",
+    "subgroup": "WORLD"
+  },
+  "a.hM": {
+    "id": 151,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.h9": {
+    "id": 168,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.hA": {
+    "id": 155,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.u4": {
+    "id": 58,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.hK": {
+    "id": 67,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uu": {
+    "id": 37,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.hk": {
+    "id": 27,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.UN": {
+    "id": 131,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.hI": {
+    "id": 33,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.U1": {
+    "id": 147,
+    "category": "VISUALS",
+    "subgroup": "WORLD"
+  },
+  "a.hu": {
+    "id": 5,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.h4": {
+    "id": 118,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.un": {
+    "id": 57,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.us": {
+    "id": 88,
+    "category": "VISUALS",
+    "subgroup": "WORLD"
+  },
+  "a.hJ": {
+    "id": 9,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.U0": {
+    "id": 159,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.hh": {
+    "id": 120,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uX": {
+    "id": 113,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.Uu": {
+    "id": 79,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.ub": {
+    "id": 65,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.hs": {
+    "id": 148,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uq": {
+    "id": 35,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.x_": {
+    "id": 12,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.hW": {
+    "id": 30,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.UX": {
+    "id": 129,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.u2": {
+    "id": 51,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.UE": {
+    "id": 97,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.hC": {
+    "id": 119,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uI": {
+    "id": 74,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.uK": {
+    "id": 71,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.xs": {
+    "id": 139,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.um": {
+    "id": 166,
+    "category": "CLIENT",
+    "subgroup": null
+  },
+  "a.xm": {
+    "id": 78,
+    "category": "CLIENT",
+    "subgroup": null
+  },
+  "a.h2": {
+    "id": 111,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uF": {
+    "id": 36,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.UF": {
+    "id": 162,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.ht": {
+    "id": 145,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uU": {
+    "id": 53,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.uE": {
+    "id": 44,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.hF": {
+    "id": 18,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.hU": {
+    "id": 171,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uQ": {
+    "id": 91,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.hv": {
+    "id": 20,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.UJ": {
+    "id": 125,
+    "category": "VISUALS",
+    "subgroup": "WORLD"
+  },
+  "a.hc": {
+    "id": 24,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uC": {
+    "id": 77,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.hp": {
+    "id": 42,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.h_": {
+    "id": 150,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.ho": {
+    "id": 28,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uV": {
+    "id": 138,
+    "category": "PLAYER",
+    "subgroup": "WORLD"
+  },
+  "a.uZ": {
+    "id": 41,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.h7": {
+    "id": 45,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.uy": {
+    "id": 25,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.UW": {
+    "id": 124,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.uJ": {
+    "id": 182,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.uh": {
+    "id": 157,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.hn": {
+    "id": 16,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uL": {
+    "id": 55,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.ul": {
+    "id": 130,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.hG": {
+    "id": 169,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.h3": {
+    "id": 172,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.up": {
+    "id": 98,
+    "category": "VISUALS",
+    "subgroup": "WORLD"
+  },
+  "a.x4": {
+    "id": 107,
+    "category": "CLIENT",
+    "subgroup": null
+  },
+  "a.hr": {
+    "id": 114,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uf": {
+    "id": 92,
+    "category": "VISUALS",
+    "subgroup": "WORLD"
+  },
+  "a.UD": {
+    "id": 101,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.xS": {
+    "id": 170,
+    "category": "CLIENT",
+    "subgroup": null
+  },
+  "a.ug": {
+    "id": 40,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.uP": {
+    "id": 49,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.he": {
+    "id": 31,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.hL": {
+    "id": 115,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.hd": {
+    "id": 46,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.Uo": {
+    "id": 93,
+    "category": "VISUALS",
+    "subgroup": "WORLD"
+  },
+  "a.hH": {
+    "id": 13,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.hZ": {
+    "id": 17,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.ue": {
+    "id": 62,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.Ug": {
+    "id": 82,
+    "category": "VISUALS",
+    "subgroup": "WORLD"
+  },
+  "a.xi": {
+    "id": 109,
+    "category": "CLIENT",
+    "subgroup": null
+  },
+  "a.u1": {
+    "id": 61,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.uM": {
+    "id": 39,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.hX": {
+    "id": 1,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.u3": {
+    "id": 63,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.xp": {
+    "id": 15,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.xd": {
+    "id": 23,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.hE": {
+    "id": 3,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.hy": {
+    "id": 163,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.h8": {
+    "id": 174,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.hm": {
+    "id": 183,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.xG": {
+    "id": 21,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uW": {
+    "id": 68,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.Ur": {
+    "id": 158,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.UH": {
+    "id": 80,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.hY": {
+    "id": 29,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.xB": {
+    "id": 160,
+    "category": "CLIENT",
+    "subgroup": null
+  },
+  "a.hO": {
+    "id": 181,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.hQ": {
+    "id": 50,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.UA": {
+    "id": 180,
+    "category": "VISUALS",
+    "subgroup": "WORLD"
+  },
+  "a.uA": {
+    "id": 133,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.hl": {
+    "id": 173,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.hi": {
+    "id": 11,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.ui": {
+    "id": 95,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.Uk": {
+    "id": 83,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.h6": {
+    "id": 149,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.Uy": {
+    "id": 126,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.u0": {
+    "id": 47,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.U8": {
+    "id": 85,
+    "category": "VISUALS",
+    "subgroup": "WORLD"
+  },
+  "a.Uq": {
+    "id": 132,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.ua": {
+    "id": 70,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.Ut": {
+    "id": 179,
+    "category": "VISUALS",
+    "subgroup": "WORLD"
+  },
+  "a.h1": {
+    "id": 164,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uD": {
+    "id": 34,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.uO": {
+    "id": 99,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.hT": {
+    "id": 156,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.ux": {
+    "id": 146,
+    "category": "CLIENT",
+    "subgroup": null
+  },
+  "a.uc": {
+    "id": 134,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.u9": {
+    "id": 76,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.hV": {
+    "id": 175,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uj": {
+    "id": 122,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.hg": {
+    "id": 19,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.UZ": {
+    "id": 96,
+    "category": "VISUALS",
+    "subgroup": "WORLD"
+  },
+  "a.UM": {
+    "id": 87,
+    "category": "VISUALS",
+    "subgroup": "WORLD"
+  },
+  "a.uR": {
+    "id": 75,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.ha": {
+    "id": 117,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.u8": {
+    "id": 66,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.uo": {
+    "id": 73,
+    "category": "CLIENT",
+    "subgroup": null
+  },
+  "a.uw": {
+    "id": 59,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.uB": {
+    "id": 64,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.h0": {
+    "id": 135,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.hb": {
+    "id": 152,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uz": {
+    "id": 112,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.xO": {
+    "id": 127,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uH": {
+    "id": 54,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.hf": {
+    "id": 128,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.xf": {
+    "id": 161,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.Uc": {
+    "id": 84,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.hN": {
+    "id": 22,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.u5": {
+    "id": 72,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.hx": {
+    "id": 10,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.uT": {
+    "id": 69,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.u6": {
+    "id": 123,
+    "category": "VISUALS",
+    "subgroup": "WORLD"
+  },
+  "a.U2": {
+    "id": 178,
+    "category": "VISUALS",
+    "subgroup": "WORLD"
+  },
+  "a.uv": {
+    "id": 38,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.uY": {
+    "id": 60,
+    "category": "PLAYER",
+    "subgroup": null
+  },
+  "a.ud": {
+    "id": 86,
+    "category": "VISUALS",
+    "subgroup": "PLAYERS"
+  },
+  "a.xj": {
+    "id": 14,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.xQ": {
+    "id": 2,
+    "category": "COMBAT",
+    "subgroup": null
+  },
+  "a.hj": {
+    "id": 43,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.u_": {
+    "id": 100,
+    "category": "VISUALS",
+    "subgroup": "WORLD"
+  },
+  "a.xx": {
+    "id": 106,
+    "category": "CLIENT",
+    "subgroup": null
+  },
+  "a.uN": {
+    "id": 167,
+    "category": "MOVEMENT",
+    "subgroup": null
+  },
+  "a.hR": {
+    "id": 141,
+    "category": "COMBAT",
+    "subgroup": null
+  }
+}
