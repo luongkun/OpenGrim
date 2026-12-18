@@ -35,70 +35,70 @@ public class Xo extends PC<mG> {
 
    private Xo(long var1, short var3) {
       long var4 = (var1 << 16 | (long)var3 << 48 >>> 48) ^ a;
-      String var10003 = a<"u">(1644, 2834428571810895105L ^ var4);
-      CNr[] var10004 = new CNr[b<"b">(10639, 9174198220624453656L ^ var4)];
-      var10004[0] = new CNr(a<"u">(9755, 2222628345851753854L ^ var4), new lR(d<"b">(-4766095875960460400L, var4), null, false), true);
-      var10004[1] = new CNr(a<"u">(21437, 8633306905763004617L ^ var4), new lR(d<"b">(-4766095875960460400L, var4), null, false), true);
-      var10004[2] = new CNr(a<"u">(7574, 3165682651171589864L ^ var4), new lR(d<"b">(-4766095875960460400L, var4), null, false), true);
-      var10004[3] = new CNr(a<"u">(450, 5334163625895989941L ^ var4), new lR(d<"b">(-4766095875960460400L, var4), null, false), true);
-      var10004[4] = new CNr(a<"u">(25063, 1843350872026837645L ^ var4), new lR(d<"b">(-4766095875960460400L, var4), null, false), true);
-      var10004[5] = new CNr(a<"u">(5695, 3674512012160271697L ^ var4), new lR(d<"b">(-4765976287798737857L, var4), null, false), true);
-      var10004[b<"b">(22471, 750114448178060887L ^ var4)] = new CNr(
-         a<"u">(26677, 8728917594310671194L ^ var4), new lR(d<"b">(-4766095875960460400L, var4), null, false), true
+      String var10003 = "config-details";
+      CNr[] var10004 = new CNr[19];
+      var10004[0] = new CNr("author", new lR(d<"b">(-4766095875960460400L, var4), null, false), true);
+      var10004[1] = new CNr("bound", new lR(d<"b">(-4766095875960460400L, var4), null, false), true);
+      var10004[2] = new CNr("boundNoun", new lR(d<"b">(-4766095875960460400L, var4), null, false), true);
+      var10004[3] = new CNr("created", new lR(d<"b">(-4766095875960460400L, var4), null, false), true);
+      var10004[4] = new CNr("description", new lR(d<"b">(-4766095875960460400L, var4), null, false), true);
+      var10004[5] = new CNr("disliked", new lR(d<"b">(-4765976287798737857L, var4), null, false), true);
+      var10004[6] = new CNr(
+         "dislikes", new lR(d<"b">(-4766095875960460400L, var4), null, false), true
       );
-      var10004[b<"b">(15047, 8558521036208370515L ^ var4)] = new CNr(
-         a<"u">(725, 4111962496600052132L ^ var4), new lR(d<"b">(-4766095875960460400L, var4), null, false), true
+      var10004[7] = new CNr(
+         "downloads", new lR(d<"b">(-4766095875960460400L, var4), null, false), true
       );
-      var10004[b<"b">(4440, 803616820109891787L ^ var4)] = new CNr(
-         a<"u">(24638, 6409811236013273941L ^ var4), new lR(d<"b">(-4765976287798737857L, var4), null, false), true
+      var10004[8] = new CNr(
+         "editing", new lR(d<"b">(-4765976287798737857L, var4), null, false), true
       );
-      var10004[b<"b">(7064, 4818934967214854665L ^ var4)] = new CNr(
-         a<"u">(8355, 5753716568085246927L ^ var4), new lR(d<"b">(-4765740484218552446L, var4), a<"u">(19501, 8306487801693626191L ^ var4), false), false
+      var10004[9] = new CNr(
+         "keys", new lR(d<"b">(-4765740484218552446L, var4), "ConfigKey", false), false
       );
-      var10004[b<"b">(12937, 6391097537534262039L ^ var4)] = new CNr(
-         a<"u">(9512, 6947807396615042651L ^ var4), new lR(d<"b">(-4765976287798737857L, var4), null, false), true
+      var10004[10] = new CNr(
+         "liked", new lR(d<"b">(-4765976287798737857L, var4), null, false), true
       );
-      var10004[b<"b">(10463, 3685598837422842178L ^ var4)] = new CNr(
-         a<"u">(5720, 6959967363788506403L ^ var4), new lR(d<"b">(-4766095875960460400L, var4), null, false), true
+      var10004[11] = new CNr(
+         "likes", new lR(d<"b">(-4766095875960460400L, var4), null, false), true
       );
-      var10004[b<"b">(27838, 8236708512508159266L ^ var4)] = new CNr(
-         a<"u">(20239, 6402232374675463295L ^ var4), new lR(d<"b">(-4766095875960460400L, var4), null, false), true
+      var10004[12] = new CNr(
+         "made", new lR(d<"b">(-4766095875960460400L, var4), null, false), true
       );
-      var10004[b<"b">(8892, 4942139292136860457L ^ var4)] = new CNr(
-         a<"u">(18830, 6388582024559516394L ^ var4), new lR(d<"b">(-4766095875960460400L, var4), null, false), true
+      var10004[13] = new CNr(
+         "name", new lR(d<"b">(-4766095875960460400L, var4), null, false), true
       );
-      var10004[b<"b">(5676, 5016687784882692020L ^ var4)] = new CNr(
-         a<"u">(25552, 3187317277134155941L ^ var4), new lR(d<"b">(-4765594541083246394L, var4), null, false), true
+      var10004[14] = new CNr(
+         "page", new lR(d<"b">(-4765594541083246394L, var4), null, false), true
       );
-      var10004[b<"b">(23811, 3104466755509589137L ^ var4)] = new CNr(
-         a<"u">(49, 8303729439057515340L ^ var4), new lR(d<"b">(-4766095875960460400L, var4), null, false), true
+      var10004[15] = new CNr(
+         "positive", new lR(d<"b">(-4766095875960460400L, var4), null, false), true
       );
-      var10004[b<"b">(31182, 8259511573891756119L ^ var4)] = new CNr(
-         a<"u">(5714, 1387073877833876789L ^ var4), new lR(d<"b">(-4766095875960460400L, var4), null, false), true
+      var10004[16] = new CNr(
+         "reviews", new lR(d<"b">(-4766095875960460400L, var4), null, false), true
       );
-      var10004[b<"b">(9952, 8265170743947128703L ^ var4)] = new CNr(
-         a<"u">(2191, 8037324613666511849L ^ var4), new lR(d<"b">(-4766095875960460400L, var4), null, false), true
+      var10004[17] = new CNr(
+         "share", new lR(d<"b">(-4766095875960460400L, var4), null, false), true
       );
-      var10004[b<"b">(11186, 4982197252181811748L ^ var4)] = new CNr(
-         a<"u">(7349, 3856375171629387727L ^ var4), new lR(d<"b">(-4766095875960460400L, var4), null, false), true
+      var10004[18] = new CNr(
+         "updated", new lR(d<"b">(-4766095875960460400L, var4), null, false), true
       );
       super(
          new ma(
             var10003,
             List.of(var10004),
             List.of(
-               new Fn(a<"u">(28139, 91559366430097027L ^ var4), List.of()),
-               new Fn(a<"u">(16376, 4435525474960682139L ^ var4), List.of()),
-               new Fn(a<"u">(25394, 4231212716460568651L ^ var4), List.of()),
-               new Fn(a<"u">(24105, 4049866256296496448L ^ var4), List.of()),
-               new Fn(a<"u">(29120, 7353575110385689270L ^ var4), List.of()),
-               new Fn(a<"u">(22718, 5875435819028171714L ^ var4), List.of()),
-               new Fn(a<"u">(29934, 2749995385014577046L ^ var4), List.of(new lR(d<"b">(-4765594541083246394L, var4), null, false))),
-               new Fn(a<"u">(30653, 2238152499012297935L ^ var4), List.of())
+               new Fn("close", List.of()),
+               new Fn("copy", List.of()),
+               new Fn("dislike", List.of()),
+               new Fn("like", List.of()),
+               new Fn("load", List.of()),
+               new Fn("remove", List.of()),
+               new Fn("turn", List.of(new lR(d<"b">(-4765594541083246394L, var4), null, false))),
+               new Fn("update", List.of())
             ),
             List.of(
-               new eg(a<"u">(9902, 8236376719088596433L ^ var4), a<"u">(30800, 8301094634865257265L ^ var4)),
-               new eg(a<"u">(637, 6122921026529497373L ^ var4), a<"u">(30800, 8301094634865257265L ^ var4))
+               new eg("describing", "option-list"),
+               new eg("showing", "option-list")
             )
          ),
          mG.class

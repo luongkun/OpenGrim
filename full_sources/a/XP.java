@@ -28,12 +28,12 @@ public class XP extends PC<CNz> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"h">(10933, 3621597233563260487L ^ var1),
+            "island-target",
             List.of(
-               new CNr(a<"h">(30838, 5034012133040391303L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"h">(15731, 1501794891926159744L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"h">(31049, 6031577278383162814L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"h">(20687, 68916629505813567L ^ var1), new lR(f9.q, null, false), true)
+               new CNr("name", new lR(f9.U, null, false), true),
+               new CNr("selected", new lR(f9.q, null, false), true),
+               new CNr("skin", new lR(f9.U, null, false), true),
+               new CNr("small", new lR(f9.q, null, false), true)
             ),
             List.of(),
             List.of()

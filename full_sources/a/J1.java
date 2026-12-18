@@ -39,7 +39,7 @@ public class J1 {
       long var3 = var1 ^ 52256358816023L;
       return IntStream.range(0, var0).mapToObj(var2 -> {
          var3 = a ^ var3;
-         return String.valueOf((char)w.nextInt(a<"k">(10138, 2285863657588068638L ^ var3), a<"k">(1071, 1700796366920889001L ^ var3)));
+         return String.valueOf((char)w.nextInt(97, 123));
       }).collect(Collectors.joining());
    }
 

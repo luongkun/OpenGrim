@@ -35,28 +35,28 @@ public class XA extends PC<cO> {
 
    private XA(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"c">(23085, 3447950171315827060L ^ var1);
+      String var10003 = "music-player";
       CNr[] var10004 = new CNr[11];
-      var10004[0] = new CNr(a<"c">(4543, 3520015087505292008L ^ var1), new lR(f9.g, null, false), true);
-      var10004[1] = new CNr(a<"c">(9769, 4564514643421498746L ^ var1), new lR(f9.g, null, false), true);
-      var10004[2] = new CNr(a<"c">(32300, 7056894837961643383L ^ var1), new lR(f9.K, null, false), true);
-      var10004[3] = new CNr(a<"c">(11999, 2131404547714647433L ^ var1), new lR(f9.q, null, false), true);
-      var10004[4] = new CNr(a<"c">(19047, 5913418713375924531L ^ var1), new lR(f9.B, a<"c">(27476, 2714414316061605899L ^ var1), false), true);
-      var10004[5] = new CNr(a<"c">(25139, 239227564762220902L ^ var1), new lR(f9.q, null, false), true);
-      var10004[6] = new CNr(a<"c">(2657, 8174187842496733489L ^ var1), new lR(f9.q, null, false), true);
-      var10004[7] = new CNr(a<"c">(10031, 8124360113358441585L ^ var1), new lR(f9.K, null, false), true);
-      var10004[8] = new CNr(a<"c">(21869, 8752876144515644988L ^ var1), new lR(f9.g, null, false), true);
-      var10004[9] = new CNr(a<"c">(24539, 7352305490797655169L ^ var1), new lR(f9.q, null, false), true);
-      var10004[10] = new CNr(a<"c">(17064, 7847284171818920419L ^ var1), new lR(f9.q, null, false), true);
+      var10004[0] = new CNr("across", new lR(f9.g, null, false), true);
+      var10004[1] = new CNr("down", new lR(f9.g, null, false), true);
+      var10004[2] = new CNr("id", new lR(f9.K, null, false), true);
+      var10004[3] = new CNr("listening", new lR(f9.q, null, false), true);
+      var10004[4] = new CNr("media", new lR(f9.B, "MediaSource", false), true);
+      var10004[5] = new CNr("on", new lR(f9.q, null, false), true);
+      var10004[6] = new CNr("playing", new lR(f9.q, null, false), true);
+      var10004[7] = new CNr("repeat", new lR(f9.K, null, false), true);
+      var10004[8] = new CNr("scale", new lR(f9.g, null, false), true);
+      var10004[9] = new CNr("shown", new lR(f9.q, null, false), true);
+      var10004[10] = new CNr("synced", new lR(f9.q, null, false), true);
       super(
          new ma(
             var10003,
             List.of(var10004),
             List.of(
-               new Fn(a<"c">(28431, 3346965507168846941L ^ var1), List.of()),
-               new Fn(a<"c">(22915, 7814874051755569886L ^ var1), List.of()),
-               new Fn(a<"c">(4521, 7491391074226649841L ^ var1), List.of()),
-               new Fn(a<"c">(505, 3972596052079815333L ^ var1), List.of())
+               new Fn("cycleRepeat", List.of()),
+               new Fn("next", List.of()),
+               new Fn("playPause", List.of()),
+               new Fn("previous", List.of())
             ),
             List.of()
          ),

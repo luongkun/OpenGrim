@@ -34,25 +34,25 @@ public class Ze extends Z2<IM> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"n">(3076, 3956855524411459318L ^ var1),
+            "config-card",
             List.of(
-               new rr(a<"n">(18726, 9098213309980279763L ^ var1), new lR(b<"i">(4414016616058102071L, var1), null, false), false),
-               new rr(a<"n">(29624, 1195354856217164103L ^ var1), new lR(b<"i">(4414470824522664793L, var1), null, false), false),
-               new rr(a<"n">(19966, 5908379174502106895L ^ var1), new lR(b<"i">(4414470824522664793L, var1), null, false), false),
-               new rr(a<"n">(14753, 7404681337056981841L ^ var1), new lR(b<"i">(4414470824522664793L, var1), null, false), false),
-               new rr(a<"n">(7364, 8346848524911695415L ^ var1), new lR(b<"i">(4414470824522664793L, var1), null, false), false),
-               new rr(a<"n">(32735, 9162939236774688040L ^ var1), new lR(b<"i">(4414016616058102071L, var1), null, false), false)
+               new rr("delay", new lR(b<"i">(4414016616058102071L, var1), null, false), false),
+               new rr("leaving", new lR(b<"i">(4414470824522664793L, var1), null, false), false),
+               new rr("opened", new lR(b<"i">(4414470824522664793L, var1), null, false), false),
+               new rr("rise", new lR(b<"i">(4414470824522664793L, var1), null, false), false),
+               new rr("selected", new lR(b<"i">(4414470824522664793L, var1), null, false), false),
+               new rr("status", new lR(b<"i">(4414016616058102071L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"n">(12656, 8820178997480192904L ^ var1), null),
-               new Bn(a<"n">(11002, 2484364572328812544L ^ var1), null),
-               new Bn(a<"n">(2211, 8457212362602431063L ^ var1), null),
-               new Bn(a<"n">(3577, 5838134180093708047L ^ var1), null),
-               new Bn(a<"n">(7739, 6036605781144261830L ^ var1), null),
-               new Bn(a<"n">(15001, 5008152958521176162L ^ var1), null),
-               new Bn(a<"n">(26808, 3947412665117123140L ^ var1), null),
-               new Bn(a<"n">(188, 2999907816091634245L ^ var1), null),
-               new Bn(a<"n">(20126, 8916796990207820896L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("gone", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          IM.class

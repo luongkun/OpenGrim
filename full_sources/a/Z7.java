@@ -34,22 +34,22 @@ public class Z7 extends Z2<ql> {
       long var4 = ((long)var1 << 48 | (long)var2 << 48 >>> 16 | (long)var3 << 32 >>> 32) ^ a;
       super(
          new C7(
-            a<"a">(14661, 4287273929261646197L ^ var4),
+            "formatted-text",
             List.of(
-               new rr(a<"a">(27774, 8928563664511095879L ^ var4), new lR(b<"É">(5811036363622056211L, var4), null, false), false),
-               new rr(a<"a">(3054, 8302041040967119836L ^ var4), new lR(b<"É">(5811485237782251932L, var4), null, false), false),
-               new rr(a<"a">(12216, 5777464842947139470L ^ var4), new lR(b<"É">(5810652743358770149L, var4), null, false), false),
-               new rr(a<"a">(18853, 7197628921423524244L ^ var4), new lR(b<"É">(5811723592036002962L, var4), null, false), false)
+               new rr("selected", new lR(b<"É">(5811036363622056211L, var4), null, false), false),
+               new rr("size", new lR(b<"É">(5811485237782251932L, var4), null, false), false),
+               new rr("text", new lR(b<"É">(5810652743358770149L, var4), null, false), false),
+               new rr("weight", new lR(b<"É">(5811723592036002962L, var4), null, false), false)
             ),
             List.of(
-               new Bn(a<"a">(28960, 841962687698258204L ^ var4), null),
-               new Bn(a<"a">(5895, 687592754609303354L ^ var4), null),
-               new Bn(a<"a">(6638, 5235597018802758109L ^ var4), null),
-               new Bn(a<"a">(30610, 8520777976935337893L ^ var4), null),
-               new Bn(a<"a">(13358, 5085569504206523419L ^ var4), null),
-               new Bn(a<"a">(4200, 1037975860126459991L ^ var4), null),
-               new Bn(a<"a">(13840, 4226328413761867310L ^ var4), null),
-               new Bn(a<"a">(1502, 1728165682057952746L ^ var4), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          ql.class

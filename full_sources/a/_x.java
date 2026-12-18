@@ -40,14 +40,14 @@ public class _x extends _A<z2> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"p">(23548, 2757222496853571651L ^ var1),
+            "SearchHit",
             List.of(
-               new FC(a<"p">(31758, 5045169503004925878L ^ var1), new lR(b<"l">(5705245722457474588L, var1), null, false)),
-               new FC(a<"p">(28605, 961382674295327750L ^ var1), new lR(b<"l">(5704653290575470394L, var1), null, false)),
-               new FC(a<"p">(5531, 3351752137126409762L ^ var1), new lR(b<"l">(5705844078023543390L, var1), a<"p">(24887, 8416769277312467593L ^ var1), true)),
-               new FC(a<"p">(28906, 3133591081340605264L ^ var1), new lR(b<"l">(5704951514470836489L, var1), null, false)),
-               new FC(a<"p">(14158, 2907136989778597107L ^ var1), new lR(b<"l">(5704653290575470394L, var1), null, false)),
-               new FC(a<"p">(32192, 8907317273385672316L ^ var1), new lR(b<"l">(5704653290575470394L, var1), null, false))
+               new FC("chosen", new lR(b<"l">(5705245722457474588L, var1), null, false)),
+               new FC("extra", new lR(b<"l">(5704653290575470394L, var1), null, false)),
+               new FC("icon", new lR(b<"l">(5705844078023543390L, var1), "Picture", true)),
+               new FC("id", new lR(b<"l">(5704951514470836489L, var1), null, false)),
+               new FC("prefix", new lR(b<"l">(5704653290575470394L, var1), null, false)),
+               new FC("suffix", new lR(b<"l">(5704653290575470394L, var1), null, false))
             ),
             List.of()
          ),

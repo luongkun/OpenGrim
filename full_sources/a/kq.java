@@ -34,26 +34,26 @@ public class kq extends Z2<qL> {
       long var4 = (var1 << 32 | (long)var3 << 32 >>> 32) ^ a;
       super(
          new C7(
-            a<"x">(7940, 6325020818071416412L ^ var4),
+            "range-slider",
             List.of(
-               new rr(a<"x">(2090, 8418862877051746666L ^ var4), new lR(b<"U">(7399433911296194309L, var4), null, false), false),
-               new rr(a<"x">(22844, 1856655628490352765L ^ var4), new lR(b<"U">(7399433911296194309L, var4), null, false), false),
-               new rr(a<"x">(15285, 1668937761918569211L ^ var4), new lR(b<"U">(7399433911296194309L, var4), null, false), false),
-               new rr(a<"x">(24399, 351001810584219146L ^ var4), new lR(b<"U">(7399433911296194309L, var4), null, false), false),
-               new rr(a<"x">(5689, 2731892106030770034L ^ var4), new lR(b<"U">(7400059766827304024L, var4), null, false), false),
-               new rr(a<"x">(29768, 6151129379800745226L ^ var4), new lR(b<"U">(7399433911296194309L, var4), null, false), false)
+               new rr("high", new lR(b<"U">(7399433911296194309L, var4), null, false), false),
+               new rr("low", new lR(b<"U">(7399433911296194309L, var4), null, false), false),
+               new rr("max", new lR(b<"U">(7399433911296194309L, var4), null, false), false),
+               new rr("min", new lR(b<"U">(7399433911296194309L, var4), null, false), false),
+               new rr("selected", new lR(b<"U">(7400059766827304024L, var4), null, false), false),
+               new rr("step", new lR(b<"U">(7399433911296194309L, var4), null, false), false)
             ),
             List.of(
-               new Bn(a<"x">(8895, 4117622377432503286L ^ var4), new lR(b<"U">(7399433911296194309L, var4), null, false)),
-               new Bn(a<"x">(18107, 7694722300228089847L ^ var4), new lR(b<"U">(7399433911296194309L, var4), null, false)),
-               new Bn(a<"x">(13767, 2199837849816188032L ^ var4), null),
-               new Bn(a<"x">(27693, 8766892408844787051L ^ var4), null),
-               new Bn(a<"x">(21596, 7726825753624618259L ^ var4), null),
-               new Bn(a<"x">(29029, 2140710326957834280L ^ var4), null),
-               new Bn(a<"x">(18705, 246447692940359771L ^ var4), null),
-               new Bn(a<"x">(30731, 8378996376327424335L ^ var4), null),
-               new Bn(a<"x">(25012, 2525324823304769788L ^ var4), null),
-               new Bn(a<"x">(5544, 254503548583732459L ^ var4), null)
+               new Bn("change-high", new lR(b<"U">(7399433911296194309L, var4), null, false)),
+               new Bn("change-low", new lR(b<"U">(7399433911296194309L, var4), null, false)),
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qL.class

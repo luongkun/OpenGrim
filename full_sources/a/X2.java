@@ -28,18 +28,18 @@ public class X2 extends PC<cs> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"u">(22978, 4365802110735030823L ^ var1),
+            "keybind-panel",
             List.of(
-               new CNr(a<"u">(14432, 8051507036459465601L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"u">(28598, 8914816126652722268L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"u">(31595, 1357372024242616459L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"u">(15527, 2033988446697226060L ^ var1), new lR(f9.K, null, false), true),
-               new CNr(a<"u">(6220, 4106150682962910127L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"u">(17073, 6824388211387367768L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"u">(15725, 2794428436339588746L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"u">(2729, 4762737778088167757L ^ var1), new lR(f9.c, a<"u">(27266, 4185323841230285156L ^ var1), false), false),
-               new CNr(a<"u">(1634, 5317789586366842250L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"u">(27306, 5986367190344673608L ^ var1), new lR(f9.q, null, false), true)
+               new CNr("across", new lR(f9.g, null, false), true),
+               new CNr("connected", new lR(f9.q, null, false), true),
+               new CNr("down", new lR(f9.g, null, false), true),
+               new CNr("id", new lR(f9.K, null, false), true),
+               new CNr("listing", new lR(f9.q, null, false), true),
+               new CNr("moded", new lR(f9.q, null, false), true),
+               new CNr("on", new lR(f9.q, null, false), true),
+               new CNr("rows", new lR(f9.c, "KeybindRow", false), false),
+               new CNr("scale", new lR(f9.g, null, false), true),
+               new CNr("shown", new lR(f9.q, null, false), true)
             ),
             List.of(),
             List.of()

@@ -656,7 +656,7 @@ public final class Cq {
 
       ih var8 = d<"P">(2769393724120338465L, var1);
       var7 = new l(var3, (byte)var5, d<"S">(d<"S">(var8, 2771444569976097516L, var1), 2768135224841646812L, var1));
-      d<"S">(var8, a<"y">(6052, 1395637939957040532L ^ var1), var7, 2768684425979802104L, var1);
+      d<"S">(var8, "LoadingScreen", var7, 2768684425979802104L, var1);
       k = var7;
       return var7;
    }

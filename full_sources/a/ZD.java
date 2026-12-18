@@ -28,17 +28,17 @@ public class ZD extends Z2<Oi> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"m">(16700, 4186652599596206840L ^ var1),
-            List.of(new rr(a<"m">(30323, 4161536575322947006L ^ var1), new lR(f9.q, null, false), false)),
+            "accent-dot",
+            List.of(new rr("selected", new lR(f9.q, null, false), false)),
             List.of(
-               new Bn(a<"m">(1686, 364014064594226519L ^ var1), null),
-               new Bn(a<"m">(17821, 2803244263408717403L ^ var1), null),
-               new Bn(a<"m">(6895, 8578125461787283757L ^ var1), null),
-               new Bn(a<"m">(17632, 3419380224244207392L ^ var1), null),
-               new Bn(a<"m">(5757, 8825804111025216945L ^ var1), null),
-               new Bn(a<"m">(1028, 7623338837809631169L ^ var1), null),
-               new Bn(a<"m">(1873, 7044769418053684370L ^ var1), null),
-               new Bn(a<"m">(12365, 3895540664520063882L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          Oi.class

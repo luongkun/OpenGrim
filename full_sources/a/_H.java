@@ -36,10 +36,10 @@ public class _H extends _A<l_> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"h">(21399, 2335801938690554101L ^ var1),
+            "NametagLine",
             List.of(
-               new FC(a<"h">(14901, 259727235737637204L ^ var1), new lR(f9.K, null, false)),
-               new FC(a<"h">(27259, 119007317780234523L ^ var1), new lR(f9.U, null, false))
+               new FC("position", new lR(f9.K, null, false)),
+               new FC("text", new lR(f9.U, null, false))
             ),
             List.of()
          ),

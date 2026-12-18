@@ -36,8 +36,8 @@ class WE {
    WE(long var1) {
       var1 = a ^ var1;
       super();
-      this.O = new long[a<"b">(25226, 8898960263552220756L ^ var1)];
-      this.I = new MemorySegment[a<"b">(25226, 8898960263552220756L ^ var1)];
+      this.O = new long[16];
+      this.I = new MemorySegment[16];
    }
 
    MemorySegment K(Object[] param1) {

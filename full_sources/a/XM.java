@@ -28,15 +28,15 @@ public class XM extends PC<c7> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"s">(18125, 8550574119272736662L ^ var1),
+            "armor-panel",
             List.of(
-               new CNr(a<"s">(10747, 7147488088910792865L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"s">(20676, 6499364546857628058L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"s">(14537, 604790814697822612L ^ var1), new lR(f9.K, null, false), true),
-               new CNr(a<"s">(1070, 8029462435187500406L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"s">(19108, 8467864551558474749L ^ var1), new lR(f9.c, a<"s">(3126, 4168680822739512681L ^ var1), false), false),
-               new CNr(a<"s">(25453, 5585866615706665531L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"s">(20944, 2768555455800963212L ^ var1), new lR(f9.q, null, false), true)
+               new CNr("across", new lR(f9.g, null, false), true),
+               new CNr("down", new lR(f9.g, null, false), true),
+               new CNr("id", new lR(f9.K, null, false), true),
+               new CNr("on", new lR(f9.q, null, false), true),
+               new CNr("pieces", new lR(f9.c, "ItemSlot", false), false),
+               new CNr("scale", new lR(f9.g, null, false), true),
+               new CNr("shown", new lR(f9.q, null, false), true)
             ),
             List.of(),
             List.of()

@@ -35,39 +35,39 @@ public class PQ extends PC<cp> {
 
    private PQ(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"f">(9468, 4070400532787938079L ^ var1);
+      String var10003 = "island";
       CNr[] var10004 = new CNr[14];
-      var10004[0] = new CNr(a<"f">(28267, 8194540988652226973L ^ var1), new lR(f9.g, null, false), true);
-      var10004[1] = new CNr(a<"f">(14919, 7614207792817036706L ^ var1), new lR(f9.B, a<"f">(27661, 6967653255415466981L ^ var1), false), true);
-      var10004[2] = new CNr(a<"f">(30048, 8442625983616062112L ^ var1), new lR(f9.q, null, false), true);
-      var10004[3] = new CNr(a<"f">(16988, 8718500938644858291L ^ var1), new lR(f9.g, null, false), true);
-      var10004[4] = new CNr(a<"f">(26981, 3972204847383744157L ^ var1), new lR(f9.q, null, false), true);
-      var10004[5] = new CNr(a<"f">(27719, 5084906033361423271L ^ var1), new lR(f9.q, null, false), true);
-      var10004[6] = new CNr(a<"f">(29749, 7671143807315710918L ^ var1), new lR(f9.K, null, false), true);
-      var10004[7] = new CNr(a<"f">(17898, 7260345604053836288L ^ var1), new lR(f9.q, null, false), true);
-      var10004[8] = new CNr(a<"f">(3627, 723108639852980672L ^ var1), new lR(f9.K, null, false), true);
-      var10004[9] = new CNr(a<"f">(7268, 467421824012581786L ^ var1), new lR(f9.q, null, false), true);
-      var10004[10] = new CNr(a<"f">(5624, 520124490390336025L ^ var1), new lR(f9.g, null, false), true);
+      var10004[0] = new CNr("across", new lR(f9.g, null, false), true);
+      var10004[1] = new CNr("adapt", new lR(f9.B, "Color", false), true);
+      var10004[2] = new CNr("airplane", new lR(f9.q, null, false), true);
+      var10004[3] = new CNr("down", new lR(f9.g, null, false), true);
+      var10004[4] = new CNr("expandable", new lR(f9.q, null, false), true);
+      var10004[5] = new CNr("extended", new lR(f9.q, null, false), true);
+      var10004[6] = new CNr("id", new lR(f9.K, null, false), true);
+      var10004[7] = new CNr("on", new lR(f9.q, null, false), true);
+      var10004[8] = new CNr("ping", new lR(f9.K, null, false), true);
+      var10004[9] = new CNr("player", new lR(f9.q, null, false), true);
+      var10004[10] = new CNr("scale", new lR(f9.g, null, false), true);
       var10004[11] = new CNr(
-         a<"f">(25802, 1676531146159817511L ^ var1), new lR(f9.B, a<"f">(3104, 2761969983667170277L ^ var1), false), true
+         "shape", new lR(f9.B, "IslandShape", false), true
       );
-      var10004[12] = new CNr(a<"f">(7635, 934137657981565463L ^ var1), new lR(f9.q, null, false), true);
-      var10004[13] = new CNr(a<"f">(32494, 4005039239316248841L ^ var1), new lR(f9.U, null, false), true);
+      var10004[12] = new CNr("shown", new lR(f9.q, null, false), true);
+      var10004[13] = new CNr("time", new lR(f9.U, null, false), true);
       List var4 = List.of(var10004);
-      List var10005 = List.of(new Fn(a<"f">(8342, 1955060408560011111L ^ var1), List.of()));
+      List var10005 = List.of(new Fn("extend", List.of()));
       eg[] var10006 = new eg[12];
-      var10006[0] = new eg(a<"f">(13244, 6224585643551151186L ^ var1), a<"f">(32636, 2869586500720171147L ^ var1));
-      var10006[1] = new eg(a<"f">(29692, 650448073164985370L ^ var1), a<"f">(32636, 2869586500720171147L ^ var1));
-      var10006[2] = new eg(a<"f">(2011, 8349453329245364262L ^ var1), a<"f">(32636, 2869586500720171147L ^ var1));
-      var10006[3] = new eg(a<"f">(13578, 11263686387356401L ^ var1), a<"f">(31974, 2866889141834423062L ^ var1));
-      var10006[4] = new eg(a<"f">(9263, 4155343790404748243L ^ var1), a<"f">(22158, 4684912778817515874L ^ var1));
-      var10006[5] = new eg(a<"f">(6126, 1729092846525378600L ^ var1), a<"f">(31974, 2866889141834423062L ^ var1));
-      var10006[6] = new eg(a<"f">(2306, 6391821993573347069L ^ var1), a<"f">(12758, 2377221177690510869L ^ var1));
-      var10006[7] = new eg(a<"f">(20441, 1729427795413903395L ^ var1), a<"f">(10482, 5449596770681507635L ^ var1));
-      var10006[8] = new eg(a<"f">(15253, 6492486814197701729L ^ var1), a<"f">(12338, 3351276860590806983L ^ var1));
-      var10006[9] = new eg(a<"f">(6051, 3351011869790072913L ^ var1), a<"f">(10096, 3793885416776876185L ^ var1));
-      var10006[10] = new eg(a<"f">(5193, 1992970058340332427L ^ var1), a<"f">(5566, 1184738982225998407L ^ var1));
-      var10006[11] = new eg(a<"f">(7366, 6522578442934876962L ^ var1), a<"f">(26219, 8221975398108496265L ^ var1));
+      var10006[0] = new eg("backtrack", "island-timer");
+      var10006[1] = new eg("combat", "island-timer");
+      var10006[2] = new eg("fakeLag", "island-timer");
+      var10006[3] = new eg("finding", "island-direction");
+      var10006[4] = new eg("friend", "island-friend");
+      var10006[5] = new eg("knockback", "island-direction");
+      var10006[6] = new eg("music", "island-playing");
+      var10006[7] = new eg("name", "island-name");
+      var10006[8] = new eg("notice", "island-notice");
+      var10006[9] = new eg("nuker", "island-nuker");
+      var10006[10] = new eg("schematic", "island-schematic");
+      var10006[11] = new eg("target", "island-target");
       super(new ma(var10003, var4, var10005, List.of(var10006)), cp.class);
    }
 

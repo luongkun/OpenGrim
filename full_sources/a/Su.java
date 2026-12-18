@@ -37,11 +37,11 @@ public class Su extends _A<yK> {
       long var4 = ((long)var1 << 48 | (long)var2 << 32 >>> 16 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new QR(
-            a<"s">(28584, 4329925831645988569L ^ var4),
+            "SettingPreset",
             List.of(
-               new FC(a<"s">(9670, 3870858899039112374L ^ var4), new lR(b<"U">(-2947231399874629311L, var4), a<"s">(6960, 4679007087374561859L ^ var4), false)),
-               new FC(a<"s">(16332, 8404730835435083454L ^ var4), new lR(b<"U">(-2947004906831195931L, var4), null, false)),
-               new FC(a<"s">(19197, 8442743108826997642L ^ var4), new lR(b<"U">(-2946324484978205410L, var4), null, false))
+               new FC("color", new lR(b<"U">(-2947231399874629311L, var4), "Color", false)),
+               new FC("id", new lR(b<"U">(-2947004906831195931L, var4), null, false)),
+               new FC("selected", new lR(b<"U">(-2946324484978205410L, var4), null, false))
             ),
             List.of()
          ),

@@ -43,17 +43,17 @@ public class _L extends _A<Cuu> {
       var1 = b ^ var1;
       super(
          new QR(
-            a<"z">(937, 8840934646539683678L ^ var1),
+            "Friend",
             List.of(
-               new FC(a<"z">(27795, 8680805710315350120L ^ var1), new lR(b<"å">(-4106651322253298790L, var1), null, false)),
-               new FC(a<"z">(29969, 2952911889008357865L ^ var1), new lR(b<"å">(-4106102024279474473L, var1), null, false)),
-               new FC(a<"z">(5669, 6326898008881500886L ^ var1), new lR(b<"å">(-4106480614257236488L, var1), null, false)),
-               new FC(a<"z">(26598, 8389325025111237394L ^ var1), new lR(b<"å">(-4106651322253298790L, var1), null, false)),
-               new FC(a<"z">(20140, 6753228346843351646L ^ var1), new lR(b<"å">(-4105075272968505113L, var1), a<"z">(16729, 3854433572137813423L ^ var1), true)),
-               new FC(a<"z">(2801, 6596781827622637057L ^ var1), new lR(b<"å">(-4106480614257236488L, var1), null, false)),
-               new FC(a<"z">(13596, 6717943572361621993L ^ var1), new lR(b<"å">(-4105075272968505113L, var1), a<"z">(16729, 3854433572137813423L ^ var1), true)),
-               new FC(a<"z">(803, 8210601699206793170L ^ var1), new lR(b<"å">(-4106651322253298790L, var1), null, false)),
-               new FC(a<"z">(23341, 1435693889127374807L ^ var1), new lR(b<"å">(-4106480614257236488L, var1), null, false))
+               new FC("detail", new lR(b<"å">(-4106651322253298790L, var1), null, false)),
+               new FC("key", new lR(b<"å">(-4106102024279474473L, var1), null, false)),
+               new FC("loading", new lR(b<"å">(-4106480614257236488L, var1), null, false)),
+               new FC("name", new lR(b<"å">(-4106651322253298790L, var1), null, false)),
+               new FC("picture", new lR(b<"å">(-4105075272968505113L, var1), "Picture", true)),
+               new FC("served", new lR(b<"å">(-4106480614257236488L, var1), null, false)),
+               new FC("server", new lR(b<"å">(-4105075272968505113L, var1), "Picture", true)),
+               new FC("target", new lR(b<"å">(-4106651322253298790L, var1), null, false)),
+               new FC("veiled", new lR(b<"å">(-4106480614257236488L, var1), null, false))
             ),
             List.of()
          ),

@@ -34,25 +34,25 @@ public class ZC extends Z2<qA> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"u">(14960, 7797516693293931222L ^ var1),
+            "swing-curve",
             List.of(
                new rr(
-                  a<"u">(8214, 3154705975844044985L ^ var1),
-                  new lR(b<"d">(5850486165287271982L, var1), a<"u">(10040, 2597740786582292368L ^ var1), false),
+                  "curve",
+                  new lR(b<"d">(5850486165287271982L, var1), "SwingCurve", false),
                   false
                ),
-               new rr(a<"u">(25370, 4533003775308088243L ^ var1), new lR(b<"d">(5854055145184578026L, var1), null, false), false)
+               new rr("selected", new lR(b<"d">(5854055145184578026L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"u">(25537, 321424624024863597L ^ var1), new lR(b<"d">(5850486165287271982L, var1), a<"u">(10040, 2597740786582292368L ^ var1), false)),
-               new Bn(a<"u">(28090, 7439282066747182359L ^ var1), null),
-               new Bn(a<"u">(10308, 8856705956653140202L ^ var1), null),
-               new Bn(a<"u">(9949, 8270436544357041782L ^ var1), null),
-               new Bn(a<"u">(20010, 274821717423681165L ^ var1), null),
-               new Bn(a<"u">(20416, 8087606723567218538L ^ var1), null),
-               new Bn(a<"u">(22850, 402596050662488551L ^ var1), null),
-               new Bn(a<"u">(32537, 948930980561084349L ^ var1), null),
-               new Bn(a<"u">(19189, 2368399871047002709L ^ var1), null)
+               new Bn("change", new lR(b<"d">(5850486165287271982L, var1), "SwingCurve", false)),
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qA.class

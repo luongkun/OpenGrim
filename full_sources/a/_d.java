@@ -57,63 +57,63 @@ public class _d extends _A<Cw> {
 
    private _d(char var1, int var2, int var3) {
       long var4 = ((long)var1 << 48 | (long)var2 << 32 >>> 16 | (long)var3 << 48 >>> 48) ^ a;
-      String var10003 = a<"k">(23902, 5694555227511351881L ^ var4);
+      String var10003 = "MarketRuleCard";
       FC[] var10004 = new FC[22];
-      var10004[0] = new FC(a<"k">(354, 3561832188373350010L ^ var4), new lR(d<"æ">(-7536221819670951859L, var4), null, false));
-      var10004[1] = new FC(a<"k">(17162, 2612526271568081924L ^ var4), new lR(d<"æ">(-7536364503561448332L, var4), null, false));
-      var10004[2] = new FC(a<"k">(19336, 3550817630458084494L ^ var4), new lR(d<"æ">(-7534795176391901370L, var4), null, false));
-      var10004[3] = new FC(a<"k">(3209, 6922537746919308161L ^ var4), new lR(d<"æ">(-7536364503561448332L, var4), null, false));
-      var10004[4] = new FC(a<"k">(10377, 8309755064762638219L ^ var4), new lR(d<"æ">(-7536221819670951859L, var4), null, false));
+      var10004[0] = new FC("active", new lR(d<"æ">(-7536221819670951859L, var4), null, false));
+      var10004[1] = new FC("buy", new lR(d<"æ">(-7536364503561448332L, var4), null, false));
+      var10004[2] = new FC("conditions", new lR(d<"æ">(-7534795176391901370L, var4), null, false));
+      var10004[3] = new FC("days", new lR(d<"æ">(-7536364503561448332L, var4), null, false));
+      var10004[4] = new FC("enchanted", new lR(d<"æ">(-7536221819670951859L, var4), null, false));
       var10004[5] = new FC(
-         a<"k">(26888, 4865137368249392652L ^ var4), new lR(d<"æ">(-7534724904291875535L, var4), a<"k">(9344, 5342511770600575887L ^ var4), false)
+         "enchantments", new lR(d<"æ">(-7534724904291875535L, var4), "MarketChip", false)
       );
       var10004[6] = new FC(
-         a<"k">(14232, 2706845235424264328L ^ var4), new lR(d<"æ">(-7534724904291875535L, var4), a<"k">(9344, 5342511770600575887L ^ var4), false)
+         "forbiddenLore", new lR(d<"æ">(-7534724904291875535L, var4), "MarketChip", false)
       );
       var10004[7] = new FC(
-         a<"k">(28343, 7926024449775753661L ^ var4), new lR(d<"æ">(-7534795176391901370L, var4), null, false)
+         "id", new lR(d<"æ">(-7534795176391901370L, var4), null, false)
       );
       var10004[8] = new FC(
-         a<"k">(26656, 5213779432110907173L ^ var4), new lR(d<"æ">(-7536364503561448332L, var4), null, false)
+         "limit", new lR(d<"æ">(-7536364503561448332L, var4), null, false)
       );
       var10004[9] = new FC(
-         a<"k">(18578, 3699938115972267923L ^ var4), new lR(d<"æ">(-7535244580908831309L, var4), a<"k">(28507, 722231461946742866L ^ var4), true)
+         "look", new lR(d<"æ">(-7535244580908831309L, var4), "ItemLook", true)
       );
       var10004[10] = new FC(
-         a<"k">(32037, 8072171385134697009L ^ var4), new lR(d<"æ">(-7536364503561448332L, var4), null, false)
+         "lore", new lR(d<"æ">(-7536364503561448332L, var4), null, false)
       );
       var10004[11] = new FC(
-         a<"k">(18428, 8439926364738810095L ^ var4), new lR(d<"æ">(-7536221819670951859L, var4), null, false)
+         "loreIgnoresCase", new lR(d<"æ">(-7536221819670951859L, var4), null, false)
       );
       var10004[12] = new FC(
-         a<"k">(9893, 7743455319917695411L ^ var4), new lR(d<"æ">(-7536221819670951859L, var4), null, false)
+         "loreShown", new lR(d<"æ">(-7536221819670951859L, var4), null, false)
       );
       var10004[13] = new FC(
-         a<"k">(12690, 2960602609952032401L ^ var4), new lR(d<"æ">(-7536364503561448332L, var4), null, false)
+         "name", new lR(d<"æ">(-7536364503561448332L, var4), null, false)
       );
       var10004[14] = new FC(
-         a<"k">(6492, 3659669085493603913L ^ var4), new lR(d<"æ">(-7536221819670951859L, var4), null, false)
+         "nameContains", new lR(d<"æ">(-7536221819670951859L, var4), null, false)
       );
       var10004[15] = new FC(
-         a<"k">(20464, 1301516178822101217L ^ var4), new lR(d<"æ">(-7536221819670951859L, var4), null, false)
+         "nameIgnoresCase", new lR(d<"æ">(-7536221819670951859L, var4), null, false)
       );
       var10004[16] = new FC(
-         a<"k">(6255, 5407720270391521122L ^ var4), new lR(d<"æ">(-7536221819670951859L, var4), null, false)
+         "opened", new lR(d<"æ">(-7536221819670951859L, var4), null, false)
       );
       var10004[17] = new FC(
-         a<"k">(18474, 4823231054971895590L ^ var4), new lR(d<"æ">(-7534724904291875535L, var4), a<"k">(9344, 5342511770600575887L ^ var4), false)
+         "refused", new lR(d<"æ">(-7534724904291875535L, var4), "MarketChip", false)
       );
       var10004[18] = new FC(
-         a<"k">(18784, 5093394014405820011L ^ var4), new lR(d<"æ">(-7536221819670951859L, var4), null, false)
+         "refusesEnchantments", new lR(d<"æ">(-7536221819670951859L, var4), null, false)
       );
       var10004[19] = new FC(
-         a<"k">(3626, 1076262541124188458L ^ var4), new lR(d<"æ">(-7536221819670951859L, var4), null, false)
+         "refusesLore", new lR(d<"æ">(-7536221819670951859L, var4), null, false)
       );
       var10004[20] = new FC(
-         a<"k">(32750, 4469153244075280636L ^ var4), new lR(d<"æ">(-7536364503561448332L, var4), null, false)
+         "sell", new lR(d<"æ">(-7536364503561448332L, var4), null, false)
       );
       var10004[21] = new FC(
-         a<"k">(28946, 3375120251091895829L ^ var4), new lR(d<"æ">(-7536364503561448332L, var4), null, false)
+         "title", new lR(d<"æ">(-7536364503561448332L, var4), null, false)
       );
       super(new QR(var10003, List.of(var10004), List.of()), Cw.class);
    }

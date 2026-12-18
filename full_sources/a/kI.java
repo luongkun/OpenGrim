@@ -34,17 +34,17 @@ public class kI extends Z2<qp> {
       long var4 = (var1 << 32 | (long)var3 << 32 >>> 32) ^ a;
       super(
          new C7(
-            a<"d">(25729, 7440491717970221253L ^ var4),
-            List.of(new rr(a<"d">(16272, 7602851820914672593L ^ var4), new lR(b<"Ù">(-7409833607967972162L, var4), null, false), false)),
+            "row",
+            List.of(new rr("selected", new lR(b<"Ù">(-7409833607967972162L, var4), null, false), false)),
             List.of(
-               new Bn(a<"d">(12156, 5640462281612989244L ^ var4), null),
-               new Bn(a<"d">(11316, 3112007958847295610L ^ var4), null),
-               new Bn(a<"d">(25051, 2257542907799068056L ^ var4), null),
-               new Bn(a<"d">(7359, 8414367299735593209L ^ var4), null),
-               new Bn(a<"d">(24493, 1601736277047174127L ^ var4), null),
-               new Bn(a<"d">(12296, 2351134158801177671L ^ var4), null),
-               new Bn(a<"d">(9756, 3015385212526565977L ^ var4), null),
-               new Bn(a<"d">(2383, 39217705324000520L ^ var4), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qp.class

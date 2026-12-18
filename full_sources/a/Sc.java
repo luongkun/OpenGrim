@@ -36,10 +36,10 @@ public class Sc extends _A<KU> {
       long var4 = ((long)var1 << 56 | (long)var2 << 32 >>> 8 | (long)var3 << 40 >>> 40) ^ a;
       super(
          new QR(
-            a<"v">(26497, 6708575657653313283L ^ var4),
+            "Reorder",
             List.of(
-               new FC(a<"v">(133, 1808438791342782469L ^ var4), new lR(b<"ð">(5354047648974910697L, var4), null, false)),
-               new FC(a<"v">(9666, 2214721649069251907L ^ var4), new lR(b<"ð">(5354047648974910697L, var4), null, false))
+               new FC("from", new lR(b<"ð">(5354047648974910697L, var4), null, false)),
+               new FC("to", new lR(b<"ð">(5354047648974910697L, var4), null, false))
             ),
             List.of()
          ),

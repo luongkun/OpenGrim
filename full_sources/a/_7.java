@@ -38,12 +38,12 @@ public class _7 extends _A<FV> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"l">(11097, 8984650473142773790L ^ var1),
+            "MarketPickEntry",
             List.of(
-               new FC(a<"l">(17034, 2311779271202439631L ^ var1), new lR(b<"Ñ">(-430574028306773226L, var1), null, false)),
-               new FC(a<"l">(5413, 4241819457984583271L ^ var1), new lR(b<"Ñ">(-430825253046684272L, var1), a<"l">(10955, 6949245525149575565L ^ var1), false)),
-               new FC(a<"l">(14956, 1671171875995416879L ^ var1), new lR(b<"Ñ">(-432314358938121117L, var1), null, false)),
-               new FC(a<"l">(23947, 9008152637007601359L ^ var1), new lR(b<"Ñ">(-432085626344329194L, var1), null, false))
+               new FC("id", new lR(b<"Ñ">(-430574028306773226L, var1), null, false)),
+               new FC("look", new lR(b<"Ñ">(-430825253046684272L, var1), "ItemLook", false)),
+               new FC("name", new lR(b<"Ñ">(-432314358938121117L, var1), null, false)),
+               new FC("selected", new lR(b<"Ñ">(-432085626344329194L, var1), null, false))
             ),
             List.of()
          ),

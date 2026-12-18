@@ -40,14 +40,14 @@ public class Sv extends _A<Ds> {
       long var4 = ((long)var1 << 56 | (long)var2 << 32 >>> 8 | (long)var3 << 40 >>> 40) ^ a;
       super(
          new QR(
-            a<"n">(2233, 2777897282679757575L ^ var4),
+            "SettingPick",
             List.of(
-               new FC(a<"n">(20155, 2825029876486774017L ^ var4), new lR(b<"t">(3030293762808908959L, var4), null, false)),
-               new FC(a<"n">(131, 2369867653008937784L ^ var4), new lR(b<"t">(3029649821729036380L, var4), null, false)),
-               new FC(a<"n">(5400, 1416317195684497056L ^ var4), new lR(b<"t">(3029649821729036380L, var4), null, false)),
-               new FC(a<"n">(5275, 4737298079569102628L ^ var4), new lR(b<"t">(3029649821729036380L, var4), null, false)),
-               new FC(a<"n">(32185, 961960258605035013L ^ var4), new lR(b<"t">(3030217731899412093L, var4), null, false)),
-               new FC(a<"n">(8039, 5009772318810754270L ^ var4), new lR(b<"t">(3030293762808908959L, var4), null, false))
+               new FC("group", new lR(b<"t">(3030293762808908959L, var4), null, false)),
+               new FC("hotkey", new lR(b<"t">(3029649821729036380L, var4), null, false)),
+               new FC("id", new lR(b<"t">(3029649821729036380L, var4), null, false)),
+               new FC("index", new lR(b<"t">(3029649821729036380L, var4), null, false)),
+               new FC("name", new lR(b<"t">(3030217731899412093L, var4), null, false)),
+               new FC("picked", new lR(b<"t">(3030293762808908959L, var4), null, false))
             ),
             List.of()
          ),

@@ -28,13 +28,13 @@ public class X0 extends PC<CN3> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"s">(4326, 6781576605528056376L ^ var1),
+            "island-nuker",
             List.of(
-               new CNr(a<"s">(20373, 8763867890628705612L ^ var1), new lR(f9.B, a<"s">(8917, 3417337006829195272L ^ var1), false), true),
-               new CNr(a<"s">(1168, 861300024301483596L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"s">(7757, 2365859790764993686L ^ var1), new lR(f9.K, null, false), true),
-               new CNr(a<"s">(20826, 2124402275126551424L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"s">(17825, 343928964593629049L ^ var1), new lR(f9.q, null, false), true)
+               new CNr("item", new lR(f9.B, "ItemLook", false), true),
+               new CNr("name", new lR(f9.U, null, false), true),
+               new CNr("percent", new lR(f9.K, null, false), true),
+               new CNr("selected", new lR(f9.q, null, false), true),
+               new CNr("small", new lR(f9.q, null, false), true)
             ),
             List.of(),
             List.of()

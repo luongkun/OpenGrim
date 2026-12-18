@@ -28,17 +28,17 @@ public class Xg extends PC<d0> {
       var1 = b ^ var1;
       super(
          new ma(
-            a<"z">(8192, 1024814815201756807L ^ var1),
+            "info-pill",
             List.of(
-               new CNr(a<"z">(8587, 3191579038316824334L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"z">(26321, 3978469246030364757L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"z">(14799, 8600936191098003269L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"z">(28682, 6530320045684971138L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"z">(4371, 5089053683616462746L ^ var1), new lR(f9.K, null, false), true),
-               new CNr(a<"z">(18232, 1837565948395053494L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"z">(3782, 1480762884018513994L ^ var1), new lR(f9.c, a<"z">(649, 2239330665325798402L ^ var1), false), false),
-               new CNr(a<"z">(18211, 4151289518074257836L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"z">(25902, 1655155664503456675L ^ var1), new lR(f9.q, null, false), true)
+               new CNr("across", new lR(f9.g, null, false), true),
+               new CNr("down", new lR(f9.g, null, false), true),
+               new CNr("icon", new lR(f9.U, null, false), true),
+               new CNr("iconed", new lR(f9.q, null, false), true),
+               new CNr("id", new lR(f9.K, null, false), true),
+               new CNr("on", new lR(f9.q, null, false), true),
+               new CNr("parts", new lR(f9.c, "InfoPart", false), false),
+               new CNr("scale", new lR(f9.g, null, false), true),
+               new CNr("shown", new lR(f9.q, null, false), true)
             ),
             List.of(),
             List.of()

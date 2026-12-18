@@ -34,17 +34,17 @@ public class kr extends Z2<q6> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"j">(2535, 3484166614910661913L ^ var1),
-            List.of(new rr(a<"j">(17474, 6648509416222374078L ^ var1), new lR(b<"¢">(-6910398634689132200L, var1), null, false), false)),
+            "column",
+            List.of(new rr("selected", new lR(b<"¢">(-6910398634689132200L, var1), null, false), false)),
             List.of(
-               new Bn(a<"j">(28852, 6810171048286063692L ^ var1), null),
-               new Bn(a<"j">(26327, 6555662368897276450L ^ var1), null),
-               new Bn(a<"j">(16399, 2829543790280260850L ^ var1), null),
-               new Bn(a<"j">(13291, 5758232658070949648L ^ var1), null),
-               new Bn(a<"j">(20962, 4709679004401380637L ^ var1), null),
-               new Bn(a<"j">(13110, 828938545765044162L ^ var1), null),
-               new Bn(a<"j">(6028, 5212081822588496758L ^ var1), null),
-               new Bn(a<"j">(6047, 3312966281418599270L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          q6.class

@@ -34,17 +34,17 @@ public class k8 extends Z2<IE> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"i">(27570, 7926155314641392852L ^ var1),
-            List.of(new rr(a<"i">(27848, 2274314419419501482L ^ var1), new lR(b<"õ">(-2233338743668787069L, var1), null, false), false)),
+            "balance",
+            List.of(new rr("selected", new lR(b<"õ">(-2233338743668787069L, var1), null, false), false)),
             List.of(
-               new Bn(a<"i">(1881, 8651286404207228979L ^ var1), null),
-               new Bn(a<"i">(28153, 1330029636118696594L ^ var1), null),
-               new Bn(a<"i">(21309, 2076574245236010074L ^ var1), null),
-               new Bn(a<"i">(10375, 5246624358099818467L ^ var1), null),
-               new Bn(a<"i">(21392, 1149711130988539120L ^ var1), null),
-               new Bn(a<"i">(8426, 6399522381821222799L ^ var1), null),
-               new Bn(a<"i">(16879, 884636255289212558L ^ var1), null),
-               new Bn(a<"i">(27072, 2698424826900108963L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          IE.class

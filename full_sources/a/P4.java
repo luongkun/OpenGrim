@@ -34,11 +34,11 @@ public class P4 extends PC<RY> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"o">(15162, 2085465855011448519L ^ var1),
+            "connection-banner",
             List.of(
-               new CNr(a<"o">(18237, 5753675413999033027L ^ var1), new lR(b<"L">(-9041371144429676170L, var1), null, false), true),
-               new CNr(a<"o">(4838, 8839339954998824730L ^ var1), new lR(b<"L">(-9042853520434135101L, var1), null, false), true),
-               new CNr(a<"o">(1525, 4771985914246158346L ^ var1), new lR(b<"L">(-9042853520434135101L, var1), null, false), true)
+               new CNr("countdown", new lR(b<"L">(-9041371144429676170L, var1), null, false), true),
+               new CNr("restored", new lR(b<"L">(-9042853520434135101L, var1), null, false), true),
+               new CNr("shown", new lR(b<"L">(-9042853520434135101L, var1), null, false), true)
             ),
             List.of(),
             List.of()

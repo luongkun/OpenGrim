@@ -28,26 +28,26 @@ public class Zl extends Z2<OG> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"j">(31104, 3480221754906296813L ^ var1),
+            "timer-badge",
             List.of(
-               new rr(a<"j">(12080, 1105659609212884818L ^ var1), new lR(f9.K, null, false), false),
-               new rr(a<"j">(30967, 3523626468750999703L ^ var1), new lR(f9.U, null, false), false),
-               new rr(a<"j">(1119, 6240708502146202675L ^ var1), new lR(f9.q, null, false), false),
-               new rr(a<"j">(4220, 5687193824918186008L ^ var1), new lR(f9.q, null, false), false),
-               new rr(a<"j">(27081, 5334179224342319521L ^ var1), new lR(f9.q, null, false), false),
-               new rr(a<"j">(27134, 8700421099471851920L ^ var1), new lR(f9.U, null, false), false),
-               new rr(a<"j">(10658, 6188171442921116097L ^ var1), new lR(f9.B, a<"j">(6632, 298987687097934232L ^ var1), false), false),
-               new rr(a<"j">(5981, 6734227658762465083L ^ var1), new lR(f9.K, null, false), false)
+               new rr("digits", new lR(f9.K, null, false), false),
+               new rr("prefix", new lR(f9.U, null, false), false),
+               new rr("rolling", new lR(f9.q, null, false), false),
+               new rr("selected", new lR(f9.q, null, false), false),
+               new rr("small", new lR(f9.q, null, false), false),
+               new rr("suffix", new lR(f9.U, null, false), false),
+               new rr("tint", new lR(f9.B, "Color", false), false),
+               new rr("value", new lR(f9.K, null, false), false)
             ),
             List.of(
-               new Bn(a<"j">(25120, 4370353102406474321L ^ var1), null),
-               new Bn(a<"j">(32352, 7644089001868281351L ^ var1), null),
-               new Bn(a<"j">(28210, 8897707178992522840L ^ var1), null),
-               new Bn(a<"j">(16019, 7179033433706465020L ^ var1), null),
-               new Bn(a<"j">(19568, 4698412916762735641L ^ var1), null),
-               new Bn(a<"j">(29316, 5972043313040313057L ^ var1), null),
-               new Bn(a<"j">(11459, 5050057900206658728L ^ var1), null),
-               new Bn(a<"j">(16268, 5898115901953148909L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          OG.class

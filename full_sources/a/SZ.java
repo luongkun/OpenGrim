@@ -38,12 +38,12 @@ public class SZ extends _A<Vg> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"m">(7744, 4299015004939065701L ^ var1),
+            "SettingCrumb",
             List.of(
-               new FC(a<"m">(22091, 7817513993822654826L ^ var1), new lR(b<"Ò">(243040041205778847L, var1), null, false)),
-               new FC(a<"m">(21867, 290455523807351372L ^ var1), new lR(b<"Ò">(241277164177132992L, var1), null, false)),
-               new FC(a<"m">(4628, 8755892418441123122L ^ var1), new lR(b<"Ò">(241277164177132992L, var1), null, false)),
-               new FC(a<"m">(6848, 7211509670226730468L ^ var1), new lR(b<"Ò">(242942185099979848L, var1), null, false))
+               new FC("first", new lR(b<"Ò">(243040041205778847L, var1), null, false)),
+               new FC("group", new lR(b<"Ò">(241277164177132992L, var1), null, false)),
+               new FC("id", new lR(b<"Ò">(241277164177132992L, var1), null, false)),
+               new FC("name", new lR(b<"Ò">(242942185099979848L, var1), null, false))
             ),
             List.of()
          ),

@@ -34,22 +34,22 @@ public class kR extends Z2<Ik> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"f">(13724, 707087003942885771L ^ var1),
+            "scroll",
             List.of(
-               new rr(a<"f">(24088, 5222353369600389635L ^ var1), new lR(b<"Ü">(-5071278038663018003L, var1), null, false), false),
-               new rr(a<"f">(32519, 3941391433366065939L ^ var1), new lR(b<"Ü">(-5071745450200102324L, var1), null, false), false),
-               new rr(a<"f">(25558, 5587999492669001678L ^ var1), new lR(b<"Ü">(-5071278038663018003L, var1), null, false), false),
-               new rr(a<"f">(14376, 1988786675934008381L ^ var1), new lR(b<"Ü">(-5071795317120998351L, var1), null, false), false)
+               new rr("glide", new lR(b<"Ü">(-5071278038663018003L, var1), null, false), false),
+               new rr("rewind", new lR(b<"Ü">(-5071745450200102324L, var1), null, false), false),
+               new rr("selected", new lR(b<"Ü">(-5071278038663018003L, var1), null, false), false),
+               new rr("tail", new lR(b<"Ü">(-5071795317120998351L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"f">(14613, 7434782370333627658L ^ var1), null),
-               new Bn(a<"f">(4092, 115839215086445542L ^ var1), null),
-               new Bn(a<"f">(31919, 2092874911866998963L ^ var1), null),
-               new Bn(a<"f">(687, 7657380914429865662L ^ var1), null),
-               new Bn(a<"f">(21907, 5714347195804678533L ^ var1), null),
-               new Bn(a<"f">(13609, 7566221852122061104L ^ var1), null),
-               new Bn(a<"f">(2729, 2095268235542275767L ^ var1), null),
-               new Bn(a<"f">(30102, 5843942695959026059L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          Ik.class

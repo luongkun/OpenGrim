@@ -40,14 +40,14 @@ public class S0 extends _A<CEn> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"n">(30766, 4547831861148204077L ^ var1),
+            "SettingEntry",
             List.of(
-               new FC(a<"n">(30265, 229620717524857406L ^ var1), new lR(b<"º">(1586703848974030676L, var1), null, false)),
-               new FC(a<"n">(32650, 6293779824900782984L ^ var1), new lR(b<"º">(1586674301669460438L, var1), null, false)),
-               new FC(a<"n">(1061, 5763412291542499364L ^ var1), new lR(b<"º">(1587434464298107019L, var1), a<"n">(12376, 5494517590756488285L ^ var1), false)),
-               new FC(a<"n">(27269, 6651097225330503297L ^ var1), new lR(b<"º">(1585919918319006666L, var1), null, false)),
-               new FC(a<"n">(21488, 5129813746835855344L ^ var1), new lR(b<"º">(1586703848974030676L, var1), null, false)),
-               new FC(a<"n">(26244, 1221983168404857474L ^ var1), new lR(b<"º">(1586703848974030676L, var1), null, false))
+               new FC("icon", new lR(b<"º">(1586703848974030676L, var1), null, false)),
+               new FC("id", new lR(b<"º">(1586674301669460438L, var1), null, false)),
+               new FC("item", new lR(b<"º">(1587434464298107019L, var1), "ItemLook", false)),
+               new FC("name", new lR(b<"º">(1585919918319006666L, var1), null, false)),
+               new FC("options", new lR(b<"º">(1586703848974030676L, var1), null, false)),
+               new FC("selected", new lR(b<"º">(1586703848974030676L, var1), null, false))
             ),
             List.of()
          ),

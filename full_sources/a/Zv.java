@@ -34,23 +34,23 @@ public class Zv extends Z2<Ox> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"d">(11736, 4256803843558955615L ^ var1),
+            "loading-screen",
             List.of(
-               new rr(a<"d">(7049, 3370361559432424459L ^ var1), new lR(b<"à">(2939820820002364430L, var1), null, false), false),
-               new rr(a<"d">(14773, 7996221403750026814L ^ var1), new lR(b<"à">(2939820820002364430L, var1), null, false), false),
-               new rr(a<"d">(28002, 4594062540710779617L ^ var1), new lR(b<"à">(2940737851173769087L, var1), null, false), false),
-               new rr(a<"d">(12451, 853236724893042471L ^ var1), new lR(b<"à">(2940596288983053909L, var1), null, false), false),
-               new rr(a<"d">(13761, 5613158434791932481L ^ var1), new lR(b<"à">(2939820820002364430L, var1), null, false), false)
+               new rr("content", new lR(b<"à">(2939820820002364430L, var1), null, false), false),
+               new rr("progress", new lR(b<"à">(2939820820002364430L, var1), null, false), false),
+               new rr("selected", new lR(b<"à">(2940737851173769087L, var1), null, false), false),
+               new rr("status", new lR(b<"à">(2940596288983053909L, var1), null, false), false),
+               new rr("visibility", new lR(b<"à">(2939820820002364430L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"d">(11037, 7675573710872108187L ^ var1), null),
-               new Bn(a<"d">(11916, 7029842657392089357L ^ var1), null),
-               new Bn(a<"d">(3555, 5117349281749531244L ^ var1), null),
-               new Bn(a<"d">(17054, 3587443701255583003L ^ var1), null),
-               new Bn(a<"d">(22370, 535259057637728494L ^ var1), null),
-               new Bn(a<"d">(144, 7626876917798827805L ^ var1), null),
-               new Bn(a<"d">(28065, 4407371349011896879L ^ var1), null),
-               new Bn(a<"d">(2708, 4101628481023769886L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          Ox.class

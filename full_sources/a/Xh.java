@@ -34,14 +34,14 @@ public class Xh extends PC<Au> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"q">(15715, 8513796424035939267L ^ var1),
+            "music-screen",
             List.of(
                new CNr(
-                  a<"q">(23179, 951164322388169775L ^ var1), new lR(b<"j">(1715107576583083823L, var1), a<"q">(15750, 373281774032401185L ^ var1), false), true
+                  "media", new lR(b<"j">(1715107576583083823L, var1), "MediaSource", false), true
                ),
-               new CNr(a<"q">(29570, 7833934807755488551L ^ var1), new lR(b<"j">(1714595184140825168L, var1), null, false), true)
+               new CNr("open", new lR(b<"j">(1714595184140825168L, var1), null, false), true)
             ),
-            List.of(new Fn(a<"q">(689, 5232341930017197079L ^ var1), List.of())),
+            List.of(new Fn("close", List.of())),
             List.of()
          ),
          Au.class

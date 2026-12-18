@@ -37,7 +37,7 @@ class ae {
    ae(long var1, CE4 var3) {
       var1 = a ^ var1;
       super();
-      this.B = new ByteArrayOutputStream(a<"m">(24940, 6130112274009753027L ^ var1));
+      this.B = new ByteArrayOutputStream(8192);
       this.y = new HashMap<>();
       this.K = var3;
    }

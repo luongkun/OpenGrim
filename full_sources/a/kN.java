@@ -34,17 +34,17 @@ public class kN extends Z2<qw> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"t">(8275, 3751193996928856529L ^ var1),
-            List.of(new rr(a<"t">(19539, 8888022994115386846L ^ var1), new lR(b<"i">(3219985826713941442L, var1), null, false), false)),
+            "gradient-strip",
+            List.of(new rr("selected", new lR(b<"i">(3219985826713941442L, var1), null, false), false)),
             List.of(
-               new Bn(a<"t">(17734, 3177496516887172295L ^ var1), null),
-               new Bn(a<"t">(9770, 2583880464700159918L ^ var1), null),
-               new Bn(a<"t">(6277, 2304046118801017090L ^ var1), null),
-               new Bn(a<"t">(31121, 8979238323759704081L ^ var1), null),
-               new Bn(a<"t">(23916, 3208876216803314912L ^ var1), null),
-               new Bn(a<"t">(11971, 3066665466586349382L ^ var1), null),
-               new Bn(a<"t">(6575, 3337476046656768044L ^ var1), null),
-               new Bn(a<"t">(19617, 4150218332766264615L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qw.class

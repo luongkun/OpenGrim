@@ -35,97 +35,97 @@ public class Xi extends PC<SW> {
 
    private Xi(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"l">(28632, 6831339392218907852L ^ var1);
+      String var10003 = "solid-palette";
       CNr[] var10004 = new CNr[20];
-      var10004[0] = new CNr(a<"l">(28923, 2395729017354509297L ^ var1), new lR(d<"Þ">(923038842860353512L, var1), null, false), true);
-      var10004[1] = new CNr(a<"l">(6208, 1565401945516192585L ^ var1), new lR(d<"Þ">(923038842860353512L, var1), null, false), true);
-      var10004[2] = new CNr(a<"l">(26159, 2083150745809931565L ^ var1), new lR(d<"Þ">(923135375504589732L, var1), null, false), true);
-      var10004[3] = new CNr(a<"l">(32343, 5555758445107696970L ^ var1), new lR(d<"Þ">(922208754143266324L, var1), null, false), true);
+      var10004[0] = new CNr("alpha", new lR(d<"Þ">(923038842860353512L, var1), null, false), true);
+      var10004[1] = new CNr("brightness", new lR(d<"Þ">(923038842860353512L, var1), null, false), true);
+      var10004[2] = new CNr("channel", new lR(d<"Þ">(923135375504589732L, var1), null, false), true);
+      var10004[3] = new CNr("channelName", new lR(d<"Þ">(922208754143266324L, var1), null, false), true);
       var10004[4] = new CNr(
-         a<"l">(21260, 2259894697067477002L ^ var1), new lR(d<"Þ">(922844784383399240L, var1), a<"l">(30218, 1187337907854073097L ^ var1), false), false
+         "channels", new lR(d<"Þ">(922844784383399240L, var1), "SettingChannel", false), false
       );
-      var10004[5] = new CNr(a<"l">(20993, 5638618629354289408L ^ var1), new lR(d<"Þ">(922378431810376481L, var1), null, false), true);
+      var10004[5] = new CNr("channelsOpen", new lR(d<"Þ">(922378431810376481L, var1), null, false), true);
       var10004[6] = new CNr(
-         a<"l">(30337, 2468989285289352606L ^ var1), new lR(d<"Þ">(922208754143266324L, var1), null, false), true
+         "first", new lR(d<"Þ">(922208754143266324L, var1), null, false), true
       );
       var10004[7] = new CNr(
-         a<"l">(12868, 8456145847964998009L ^ var1), new lR(d<"Þ">(922208754143266324L, var1), null, false), true
+         "hex", new lR(d<"Þ">(922208754143266324L, var1), null, false), true
       );
       var10004[8] = new CNr(
-         a<"l">(8218, 2208968014354844431L ^ var1), new lR(d<"Þ">(923038842860353512L, var1), null, false), true
+         "hue", new lR(d<"Þ">(923038842860353512L, var1), null, false), true
       );
       var10004[9] = new CNr(
-         a<"l">(13464, 7098929041460273048L ^ var1), new lR(d<"Þ">(922378431810376481L, var1), null, false), true
+         "keeps", new lR(d<"Þ">(922378431810376481L, var1), null, false), true
       );
       var10004[10] = new CNr(
-         a<"l">(3291, 7057679135263270855L ^ var1), new lR(d<"Þ">(922208754143266324L, var1), null, false), true
+         "opacity", new lR(d<"Þ">(922208754143266324L, var1), null, false), true
       );
       var10004[11] = new CNr(
-         a<"l">(17217, 2269260907577337936L ^ var1), new lR(d<"Þ">(919109018781025590L, var1), a<"l">(24826, 8680534314575350765L ^ var1), false), true
+         "picked", new lR(d<"Þ">(919109018781025590L, var1), "Color", false), true
       );
       var10004[12] = new CNr(
-         a<"l">(3796, 6917605751528236494L ^ var1), new lR(d<"Þ">(922844784383399240L, var1), a<"l">(20056, 216968660826449238L ^ var1), false), false
+         "presets", new lR(d<"Þ">(922844784383399240L, var1), "SettingPreset", false), false
       );
       var10004[13] = new CNr(
-         a<"l">(24172, 4078776656117101924L ^ var1), new lR(d<"Þ">(919109018781025590L, var1), a<"l">(24826, 8680534314575350765L ^ var1), false), true
+         "sampled", new lR(d<"Þ">(919109018781025590L, var1), "Color", false), true
       );
       var10004[14] = new CNr(
-         a<"l">(21618, 944456673687994208L ^ var1), new lR(d<"Þ">(922208754143266324L, var1), null, false), true
+         "sampledText", new lR(d<"Þ">(922208754143266324L, var1), null, false), true
       );
       var10004[15] = new CNr(
-         a<"l">(14313, 5752943029404867831L ^ var1), new lR(d<"Þ">(922378431810376481L, var1), null, false), true
+         "sampling", new lR(d<"Þ">(922378431810376481L, var1), null, false), true
       );
       var10004[16] = new CNr(
-         a<"l">(30391, 5628556371402349955L ^ var1), new lR(d<"Þ">(923038842860353512L, var1), null, false), true
+         "saturation", new lR(d<"Þ">(923038842860353512L, var1), null, false), true
       );
       var10004[17] = new CNr(
-         a<"l">(24583, 3077202426064849725L ^ var1), new lR(d<"Þ">(922208754143266324L, var1), null, false), true
+         "second", new lR(d<"Þ">(922208754143266324L, var1), null, false), true
       );
       var10004[18] = new CNr(
-         a<"l">(25122, 1698907099847477562L ^ var1), new lR(d<"Þ">(919109018781025590L, var1), a<"l">(24826, 8680534314575350765L ^ var1), false), true
+         "shade", new lR(d<"Þ">(919109018781025590L, var1), "Color", false), true
       );
       var10004[19] = new CNr(
-         a<"l">(7531, 6366500991422674528L ^ var1), new lR(d<"Þ">(922208754143266324L, var1), null, false), true
+         "third", new lR(d<"Þ">(922208754143266324L, var1), null, false), true
       );
       List var4 = List.of(var10004);
       Fn[] var10005 = new Fn[19];
-      var10005[0] = new Fn(a<"l">(29246, 3807021238513817856L ^ var1), List.of(new lR(d<"Þ">(923038842860353512L, var1), null, false)));
-      var10005[1] = new Fn(a<"l">(18220, 3454421066424937505L ^ var1), List.of());
-      var10005[2] = new Fn(a<"l">(31360, 5270247661153636791L ^ var1), List.of(new lR(d<"Þ">(923135375504589732L, var1), null, false)));
-      var10005[3] = new Fn(a<"l">(22777, 5085593906883752901L ^ var1), List.of(new lR(d<"Þ">(923135375504589732L, var1), null, false)));
-      var10005[4] = new Fn(a<"l">(14602, 8118114804452594202L ^ var1), List.of(new lR(d<"Þ">(923038842860353512L, var1), null, false)));
-      var10005[5] = new Fn(a<"l">(6659, 2174904846793388347L ^ var1), List.of());
-      var10005[6] = new Fn(a<"l">(15876, 1359137932713661707L ^ var1), List.of());
+      var10005[0] = new Fn("brighten", List.of(new lR(d<"Þ">(923038842860353512L, var1), null, false)));
+      var10005[1] = new Fn("closeChannels", List.of());
+      var10005[2] = new Fn("copyChannel", List.of(new lR(d<"Þ">(923135375504589732L, var1), null, false)));
+      var10005[3] = new Fn("dropPreset", List.of(new lR(d<"Þ">(923135375504589732L, var1), null, false)));
+      var10005[4] = new Fn("fade", List.of(new lR(d<"Þ">(923038842860353512L, var1), null, false)));
+      var10005[5] = new Fn("ignore", List.of());
+      var10005[6] = new Fn("keepPreset", List.of());
       var10005[7] = new Fn(
-         a<"l">(7882, 1410590990836676083L ^ var1), List.of(new lR(d<"Þ">(919109018781025590L, var1), a<"l">(24826, 8680534314575350765L ^ var1), false))
+         "pickPreset", List.of(new lR(d<"Þ">(919109018781025590L, var1), "Color", false))
       );
       var10005[8] = new Fn(
-         a<"l">(20696, 9101322438901431246L ^ var1), List.of(new lR(d<"Þ">(919109018781025590L, var1), a<"l">(24826, 8680534314575350765L ^ var1), false))
+         "pickSample", List.of(new lR(d<"Þ">(919109018781025590L, var1), "Color", false))
       );
       var10005[9] = new Fn(
-         a<"l">(26868, 8501591603454034919L ^ var1), List.of(new lR(d<"Þ">(919109018781025590L, var1), a<"l">(24826, 8680534314575350765L ^ var1), false))
+         "sampleColour", List.of(new lR(d<"Þ">(919109018781025590L, var1), "Color", false))
       );
       var10005[10] = new Fn(
-         a<"l">(12724, 2529063305344653997L ^ var1), List.of(new lR(d<"Þ">(923038842860353512L, var1), null, false))
+         "saturate", List.of(new lR(d<"Þ">(923038842860353512L, var1), null, false))
       );
       var10005[11] = new Fn(
-         a<"l">(27459, 4336896383487918159L ^ var1), List.of(new lR(d<"Þ">(923135375504589732L, var1), null, false))
+         "selectChannel", List.of(new lR(d<"Þ">(923135375504589732L, var1), null, false))
       );
-      var10005[12] = new Fn(a<"l">(3621, 2753224114862335265L ^ var1), List.of());
-      var10005[13] = new Fn(a<"l">(11108, 1130535136917389409L ^ var1), List.of());
-      var10005[14] = new Fn(a<"l">(19203, 7258572578369691672L ^ var1), List.of());
+      var10005[12] = new Fn("startSampling", List.of());
+      var10005[13] = new Fn("stopSampling", List.of());
+      var10005[14] = new Fn("toggleChannels", List.of());
       var10005[15] = new Fn(
-         a<"l">(4437, 3300202381748255338L ^ var1), List.of(new lR(d<"Þ">(923038842860353512L, var1), null, false))
+         "turnHue", List.of(new lR(d<"Þ">(923038842860353512L, var1), null, false))
       );
       var10005[16] = new Fn(
-         a<"l">(16496, 418417610890242935L ^ var1),
+         "typeChannel",
          List.of(new lR(d<"Þ">(923135375504589732L, var1), null, false), new lR(d<"Þ">(922208754143266324L, var1), null, false))
       );
       var10005[17] = new Fn(
-         a<"l">(32093, 4907917513182205544L ^ var1), List.of(new lR(d<"Þ">(922208754143266324L, var1), null, false))
+         "typeHex", List.of(new lR(d<"Þ">(922208754143266324L, var1), null, false))
       );
       var10005[18] = new Fn(
-         a<"l">(7639, 1785900766328665836L ^ var1), List.of(new lR(d<"Þ">(922208754143266324L, var1), null, false))
+         "typeOpacity", List.of(new lR(d<"Þ">(922208754143266324L, var1), null, false))
       );
       super(new ma(var10003, var4, List.of(var10005), List.of()), SW.class);
    }

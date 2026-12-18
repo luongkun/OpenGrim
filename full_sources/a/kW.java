@@ -34,22 +34,22 @@ public class kW extends Z2<IN> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"j">(10406, 8496363816537590535L ^ var1),
+            "pager",
             List.of(
-               new rr(a<"j">(11426, 1323501139821399810L ^ var1), new lR(b<"ð">(-5233537837050912331L, var1), null, false), false),
-               new rr(a<"j">(27791, 3911232546376273708L ^ var1), new lR(b<"ð">(-5234455122265830762L, var1), null, false), false),
-               new rr(a<"j">(12930, 1311080177992241440L ^ var1), new lR(b<"ð">(-5233537837050912331L, var1), null, false), false)
+               new rr("fromFrame", new lR(b<"ð">(-5233537837050912331L, var1), null, false), false),
+               new rr("page", new lR(b<"ð">(-5234455122265830762L, var1), null, false), false),
+               new rr("selected", new lR(b<"ð">(-5233537837050912331L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"j">(21113, 4365735258208825811L ^ var1), null),
-               new Bn(a<"j">(10911, 6846916142158940465L ^ var1), null),
-               new Bn(a<"j">(3929, 6974586728174038256L ^ var1), null),
-               new Bn(a<"j">(28291, 6904301158240800040L ^ var1), null),
-               new Bn(a<"j">(26656, 2966508033739017093L ^ var1), null),
-               new Bn(a<"j">(12266, 5990426533931191372L ^ var1), null),
-               new Bn(a<"j">(11481, 7340290672445493105L ^ var1), null),
-               new Bn(a<"j">(8373, 6037026908242641682L ^ var1), null),
-               new Bn(a<"j">(2409, 8547157633173727949L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null),
+               new Bn("turned", null)
             )
          ),
          IN.class

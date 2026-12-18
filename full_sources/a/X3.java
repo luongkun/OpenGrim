@@ -35,76 +35,76 @@ public class X3 extends PC<PA> {
 
    private X3(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"c">(29287, 7441874060470163202L ^ var1);
+      String var10003 = "market";
       CNr[] var10004 = new CNr[14];
       var10004[0] = new CNr(
-         a<"c">(30571, 6858398406459396650L ^ var1), new lR(d<"Ç">(3331055144513012129L, var1), a<"c">(28320, 1988429408156191737L ^ var1), false), false
+         "addMenus", new lR(d<"Ç">(3331055144513012129L, var1), "Opening", false), false
       );
       var10004[1] = new CNr(
-         a<"c">(11441, 8239608958402447846L ^ var1), new lR(d<"Ç">(3331484142409571638L, var1), a<"c">(27277, 6585123622401347556L ^ var1), false), true
+         "buyTint", new lR(d<"Ç">(3331484142409571638L, var1), "Color", false), true
       );
       var10004[2] = new CNr(
-         a<"c">(20097, 1968127250383186908L ^ var1), new lR(d<"Ç">(3331055144513012129L, var1), a<"c">(28320, 1988429408156191737L ^ var1), false), false
+         "cardMenus", new lR(d<"Ç">(3331055144513012129L, var1), "Opening", false), false
       );
       var10004[3] = new CNr(
-         a<"c">(31266, 5230127619142950764L ^ var1), new lR(d<"Ç">(3331055144513012129L, var1), a<"c">(24164, 867533627613035314L ^ var1), false), false
+         "cards", new lR(d<"Ç">(3331055144513012129L, var1), "MarketRuleCard", false), false
       );
-      var10004[4] = new CNr(a<"c">(230, 7848011207730783620L ^ var1), new lR(d<"Ç">(3330531551465494655L, var1), null, false), true);
-      var10004[5] = new CNr(a<"c">(28197, 1436628237825084238L ^ var1), new lR(d<"Ç">(3330531551465494655L, var1), null, false), true);
+      var10004[4] = new CNr("empty", new lR(d<"Ç">(3330531551465494655L, var1), null, false), true);
+      var10004[5] = new CNr("importing", new lR(d<"Ç">(3330531551465494655L, var1), null, false), true);
       var10004[6] = new CNr(
-         a<"c">(1853, 835617633960452718L ^ var1), new lR(d<"Ç">(3330531551465494655L, var1), null, false), true
+         "loaded", new lR(d<"Ç">(3330531551465494655L, var1), null, false), true
       );
       var10004[7] = new CNr(
-         a<"c">(5435, 4738424768702214240L ^ var1), new lR(d<"Ç">(3330531551465494655L, var1), null, false), true
+         "open", new lR(d<"Ç">(3330531551465494655L, var1), null, false), true
       );
       var10004[8] = new CNr(
-         a<"c">(7240, 6734687114372348203L ^ var1), new lR(d<"Ç">(3331055144513012129L, var1), a<"c">(28320, 1988429408156191737L ^ var1), false), false
+         "profileMenus", new lR(d<"Ç">(3331055144513012129L, var1), "Opening", false), false
       );
       var10004[9] = new CNr(
-         a<"c">(27986, 3787261544764606470L ^ var1), new lR(d<"Ç">(3331484142409571638L, var1), a<"c">(27277, 6585123622401347556L ^ var1), false), true
+         "sellTint", new lR(d<"Ç">(3331484142409571638L, var1), "Color", false), true
       );
       var10004[10] = new CNr(
-         a<"c">(15822, 1265185388122855555L ^ var1), new lR(d<"Ç">(3330531551465494655L, var1), null, false), true
+         "shifted", new lR(d<"Ç">(3330531551465494655L, var1), null, false), true
       );
       var10004[11] = new CNr(
-         a<"c">(11253, 6761764781781667519L ^ var1), new lR(d<"Ç">(3331186021104545495L, var1), null, false), true
+         "side", new lR(d<"Ç">(3331186021104545495L, var1), null, false), true
       );
       var10004[12] = new CNr(
-         a<"c">(27758, 3864391574722513215L ^ var1), new lR(d<"Ç">(3331186021104545495L, var1), null, false), true
+         "sideDelay", new lR(d<"Ç">(3331186021104545495L, var1), null, false), true
       );
       var10004[13] = new CNr(
-         a<"c">(523, 856849493961205598L ^ var1), new lR(d<"Ç">(3331055144513012129L, var1), a<"c">(27245, 7568606939469745933L ^ var1), false), false
+         "strip", new lR(d<"Ç">(3331055144513012129L, var1), "MarketProfileIcon", false), false
       );
       List var4 = List.of(var10004);
       Fn[] var10005 = new Fn[19];
-      var10005[0] = new Fn(a<"c">(27041, 8374249720118480123L ^ var1), List.of());
-      var10005[1] = new Fn(a<"c">(16454, 4516729042159084800L ^ var1), List.of());
-      var10005[2] = new Fn(a<"c">(14920, 736780638378450695L ^ var1), List.of());
-      var10005[3] = new Fn(a<"c">(9830, 2365493544278344462L ^ var1), List.of());
-      var10005[4] = new Fn(a<"c">(2361, 567312315016277113L ^ var1), List.of());
-      var10005[5] = new Fn(a<"c">(15315, 2716505659700862615L ^ var1), List.of());
-      var10005[6] = new Fn(a<"c">(32131, 1109375295598762215L ^ var1), List.of());
-      var10005[7] = new Fn(a<"c">(5679, 2175746996508521320L ^ var1), List.of());
-      var10005[8] = new Fn(a<"c">(7187, 788621541854804338L ^ var1), List.of());
-      var10005[9] = new Fn(a<"c">(5491, 8735152262088454164L ^ var1), List.of());
-      var10005[10] = new Fn(a<"c">(21095, 1424351166592137013L ^ var1), List.of());
+      var10005[0] = new Fn("addRule", List.of());
+      var10005[1] = new Fn("closeAddMenu", List.of());
+      var10005[2] = new Fn("closeCardMenu", List.of());
+      var10005[3] = new Fn("closeImport", List.of());
+      var10005[4] = new Fn("closeProfileMenu", List.of());
+      var10005[5] = new Fn("confirmImport", List.of());
+      var10005[6] = new Fn("createProfile", List.of());
+      var10005[7] = new Fn("deleteCard", List.of());
+      var10005[8] = new Fn("deleteProfile", List.of());
+      var10005[9] = new Fn("editCard", List.of());
+      var10005[10] = new Fn("editProfile", List.of());
       var10005[11] = new Fn(
-         a<"c">(26064, 7966999495504593038L ^ var1), List.of(new lR(d<"Ç">(3331484142409571638L, var1), a<"c">(27245, 7568606939469745933L ^ var1), false))
+         "loadProfile", List.of(new lR(d<"Ç">(3331484142409571638L, var1), "MarketProfileIcon", false))
       );
-      var10005[12] = new Fn(a<"c">(23615, 1874925714659391847L ^ var1), List.of());
+      var10005[12] = new Fn("openAddMenu", List.of());
       var10005[13] = new Fn(
-         a<"c">(3945, 5908335512667515446L ^ var1), List.of(new lR(d<"Ç">(3331484142409571638L, var1), a<"c">(24164, 867533627613035314L ^ var1), false))
+         "openCardMenu", List.of(new lR(d<"Ç">(3331484142409571638L, var1), "MarketRuleCard", false))
       );
-      var10005[14] = new Fn(a<"c">(24451, 5469029263897279174L ^ var1), List.of());
+      var10005[14] = new Fn("openImport", List.of());
       var10005[15] = new Fn(
-         a<"c">(2093, 7202823238189444477L ^ var1), List.of(new lR(d<"Ç">(3331484142409571638L, var1), a<"c">(27245, 7568606939469745933L ^ var1), false))
+         "openProfileMenu", List.of(new lR(d<"Ç">(3331484142409571638L, var1), "MarketProfileIcon", false))
       );
-      var10005[16] = new Fn(a<"c">(25370, 7676921560868357744L ^ var1), List.of());
+      var10005[16] = new Fn("shareProfile", List.of());
       var10005[17] = new Fn(
-         a<"c">(24335, 5019599754329176647L ^ var1), List.of(new lR(d<"Ç">(3331484142409571638L, var1), a<"c">(24164, 867533627613035314L ^ var1), false))
+         "toggleCard", List.of(new lR(d<"Ç">(3331484142409571638L, var1), "MarketRuleCard", false))
       );
       var10005[18] = new Fn(
-         a<"c">(12015, 2176584236671159219L ^ var1), List.of(new lR(d<"Ç">(3331484142409571638L, var1), a<"c">(24164, 867533627613035314L ^ var1), false))
+         "toggleRule", List.of(new lR(d<"Ç">(3331484142409571638L, var1), "MarketRuleCard", false))
       );
       super(
          new ma(
@@ -112,9 +112,9 @@ public class X3 extends PC<PA> {
             var4,
             List.of(var10005),
             List.of(
-               new eg(a<"c">(11220, 5114513943906930354L ^ var1), a<"c">(26079, 3912487265307820180L ^ var1)),
-               new eg(a<"c">(10566, 2423664173120637956L ^ var1), a<"c">(11001, 7331038079610408885L ^ var1)),
-               new eg(a<"c">(19303, 2326246552221199918L ^ var1), a<"c">(13035, 7396095228862519208L ^ var1))
+               new eg("coding", "option-list"),
+               new eg("profileForm", "market-profile-form"),
+               new eg("ruleForm", "market-rule-form")
             )
          ),
          PA.class

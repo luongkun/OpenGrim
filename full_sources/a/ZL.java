@@ -34,26 +34,26 @@ public class ZL extends Z2<q2> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"n">(14449, 6430736365278668176L ^ var1),
+            "emote-wheel",
             List.of(
-               new rr(a<"n">(24442, 2207141768277639830L ^ var1), new lR(b<"Ï">(-5251842811773565411L, var1), null, false), false),
+               new rr("selected", new lR(b<"Ï">(-5251842811773565411L, var1), null, false), false),
                new rr(
-                  a<"n">(30860, 8668678943356118374L ^ var1),
-                  new lR(b<"Ï">(-5255156027590981459L, var1), a<"n">(11845, 6391748051775533997L ^ var1), false),
+                  "slots",
+                  new lR(b<"Ï">(-5255156027590981459L, var1), "WheelSlots", false),
                   false
                )
             ),
             List.of(
-               new Bn(a<"n">(18347, 1740883412112071244L ^ var1), null),
-               new Bn(a<"n">(19296, 2326617947360908934L ^ var1), null),
-               new Bn(a<"n">(9408, 385259784973531437L ^ var1), null),
-               new Bn(a<"n">(7638, 566273048301043768L ^ var1), null),
-               new Bn(a<"n">(16355, 5191515528593515020L ^ var1), null),
-               new Bn(a<"n">(20794, 7483874750616489171L ^ var1), null),
-               new Bn(a<"n">(475, 3681615730023373883L ^ var1), new lR(b<"Ï">(-5251583881554136997L, var1), null, false)),
-               new Bn(a<"n">(4995, 8975799910180851303L ^ var1), null),
-               new Bn(a<"n">(7324, 8642939046316605815L ^ var1), new lR(b<"Ï">(-5251583881554136997L, var1), null, false)),
-               new Bn(a<"n">(23341, 1671424396322883272L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("hover", new lR(b<"Ï">(-5251583881554136997L, var1), null, false)),
+               new Bn("middle-press", null),
+               new Bn("pick", new lR(b<"Ï">(-5251583881554136997L, var1), null, false)),
+               new Bn("press", null)
             )
          ),
          q2.class

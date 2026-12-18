@@ -34,54 +34,54 @@ public class XL extends PC<C0a> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"n">(9192, 8470674757973044967L ^ var1),
+            "swing-editor",
             List.of(
                new CNr(
-                  a<"n">(32559, 4992842691487412774L ^ var1),
-                  new lR(b<"o">(317403608191279582L, var1), a<"n">(18010, 3528644913986636610L ^ var1), false),
+                  "curve",
+                  new lR(b<"o">(317403608191279582L, var1), "SwingCurve", false),
                   true
                ),
-               new CNr(a<"n">(27944, 3047987944972853283L ^ var1), new lR(b<"o">(316418768372774895L, var1), null, false), true),
+               new CNr("importing", new lR(b<"o">(316418768372774895L, var1), null, false), true),
                new CNr(
-                  a<"n">(17053, 4078395994393612173L ^ var1),
-                  new lR(b<"o">(316937156958594169L, var1), a<"n">(1995, 2853760387826895583L ^ var1), false),
+                  "menus",
+                  new lR(b<"o">(316937156958594169L, var1), "Opening", false),
                   false
                ),
-               new CNr(a<"n">(31978, 5134218563799069172L ^ var1), new lR(b<"o">(316350961462929207L, var1), null, false), true),
-               new CNr(a<"n">(12451, 6519730699798248878L ^ var1), new lR(b<"o">(316418768372774895L, var1), null, false), false),
-               new CNr(a<"n">(18094, 4901138091750853557L ^ var1), new lR(b<"o">(316418768372774895L, var1), null, false), true),
+               new CNr("name", new lR(b<"o">(316350961462929207L, var1), null, false), true),
+               new CNr("named", new lR(b<"o">(316418768372774895L, var1), null, false), false),
+               new CNr("open", new lR(b<"o">(316418768372774895L, var1), null, false), true),
                new CNr(
-                  a<"n">(5838, 4912150205579877340L ^ var1),
-                  new lR(b<"o">(316937156958594169L, var1), a<"n">(19165, 4416298048054921152L ^ var1), false),
+                  "presets",
+                  new lR(b<"o">(316937156958594169L, var1), "SwingPresetRow", false),
                   false
                )
             ),
             List.of(
                new Fn(
-                  a<"n">(9670, 4649011051198048462L ^ var1),
-                  List.of(new lR(b<"o">(317403608191279582L, var1), a<"n">(18010, 3528644913986636610L ^ var1), false))
+                  "bend",
+                  List.of(new lR(b<"o">(317403608191279582L, var1), "SwingCurve", false))
                ),
-               new Fn(a<"n">(21670, 5443608611086277049L ^ var1), List.of()),
-               new Fn(a<"n">(30541, 4110396494472297031L ^ var1), List.of()),
-               new Fn(a<"n">(12846, 6612508162417557303L ^ var1), List.of()),
-               new Fn(a<"n">(327, 908314019998059604L ^ var1), List.of()),
-               new Fn(a<"n">(21003, 1467861154734546711L ^ var1), List.of()),
-               new Fn(a<"n">(14122, 2418286678996744764L ^ var1), List.of()),
+               new Fn("closeImport", List.of()),
+               new Fn("closeMenu", List.of()),
+               new Fn("confirmImport", List.of()),
+               new Fn("create", List.of()),
+               new Fn("delete", List.of()),
+               new Fn("openImport", List.of()),
                new Fn(
-                  a<"n">(9920, 8680546895749278682L ^ var1),
-                  List.of(new lR(b<"o">(317403608191279582L, var1), a<"n">(19165, 4416298048054921152L ^ var1), false))
+                  "openMenu",
+                  List.of(new lR(b<"o">(317403608191279582L, var1), "SwingPresetRow", false))
                ),
                new Fn(
-                  a<"n">(30307, 8924704715237407597L ^ var1),
-                  List.of(new lR(b<"o">(317403608191279582L, var1), a<"n">(19165, 4416298048054921152L ^ var1), false))
+                  "pick",
+                  List.of(new lR(b<"o">(317403608191279582L, var1), "SwingPresetRow", false))
                ),
-               new Fn(a<"n">(23916, 1672530504441368701L ^ var1), List.of())
+               new Fn("share", List.of())
             ),
             List.of(
-               new eg(a<"n">(31128, 3468506972025402511L ^ var1), a<"n">(3369, 1976247621980176425L ^ var1)),
-               new eg(a<"n">(29919, 7990901130506779102L ^ var1), a<"n">(3369, 1976247621980176425L ^ var1)),
-               new eg(a<"n">(25661, 933049790556186920L ^ var1), a<"n">(3369, 1976247621980176425L ^ var1)),
-               new eg(a<"n">(4532, 3169220184158461112L ^ var1), a<"n">(3369, 1976247621980176425L ^ var1))
+               new eg("coding", "option-list"),
+               new eg("from", "option-list"),
+               new eg("shared", "option-list"),
+               new eg("to", "option-list")
             )
          ),
          C0a.class

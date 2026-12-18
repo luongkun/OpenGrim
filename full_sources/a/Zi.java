@@ -34,25 +34,25 @@ public class Zi extends Z2<qX> {
       long var4 = ((long)var1 << 48 | (long)var2 << 32 >>> 16 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new C7(
-            a<"n">(20611, 7210517966374489350L ^ var4),
+            "picture",
             List.of(
-               new rr(a<"n">(9236, 5587047377853725077L ^ var4), new lR(b<"Å">(-7805053944390571376L, var4), null, false), false),
+               new rr("selected", new lR(b<"Å">(-7805053944390571376L, var4), null, false), false),
                new rr(
-                  a<"n">(29889, 197974358797838657L ^ var4),
-                  new lR(b<"Å">(-7805379609299300893L, var4), a<"n">(10217, 2892971807688374895L ^ var4), true),
+                  "source",
+                  new lR(b<"Å">(-7805379609299300893L, var4), "Picture", true),
                   false
                ),
-               new rr(a<"n">(17731, 8653847911322900686L ^ var4), new lR(b<"Å">(-7805053944390571376L, var4), null, false), false)
+               new rr("square", new lR(b<"Å">(-7805053944390571376L, var4), null, false), false)
             ),
             List.of(
-               new Bn(a<"n">(5271, 4654701658488080656L ^ var4), null),
-               new Bn(a<"n">(13218, 4087399979920043561L ^ var4), null),
-               new Bn(a<"n">(25871, 7063976249321158789L ^ var4), null),
-               new Bn(a<"n">(30910, 8222849424764691773L ^ var4), null),
-               new Bn(a<"n">(24990, 5744222713152076823L ^ var4), null),
-               new Bn(a<"n">(8773, 807431707107377089L ^ var4), null),
-               new Bn(a<"n">(28387, 8004556593049170795L ^ var4), null),
-               new Bn(a<"n">(32261, 5534066921603195783L ^ var4), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qX.class

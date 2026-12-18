@@ -37,11 +37,11 @@ public class _m extends _A<P0> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"p">(24238, 5551349214633396501L ^ var1),
+            "ThemeDot",
             List.of(
-               new FC(a<"p">(22260, 6747850269015638346L ^ var1), new lR(b<"F">(-2464288709797096719L, var1), null, false)),
-               new FC(a<"p">(24277, 6066743137525795181L ^ var1), new lR(b<"F">(-2464007178376185215L, var1), a<"p">(24920, 507589342278104802L ^ var1), false)),
-               new FC(a<"p">(815, 3640925824979850390L ^ var1), new lR(b<"F">(-2464539974886585001L, var1), null, false))
+               new FC("id", new lR(b<"F">(-2464288709797096719L, var1), null, false)),
+               new FC("paint", new lR(b<"F">(-2464007178376185215L, var1), "Tint", false)),
+               new FC("worn", new lR(b<"F">(-2464539974886585001L, var1), null, false))
             ),
             List.of()
          ),

@@ -36,8 +36,8 @@ public class CFz<T> {
    private CFz(long var1, String var3) {
       var1 = a ^ var1;
       super();
-      this.G = (boolean)b<"u">(6646, 8931482421097163609L ^ var1);
-      this.m = (boolean)b<"u">(29787, 4106496237377160949L ^ var1);
+      this.G = (boolean)1;
+      this.m = (boolean)0;
       this.W = var3;
    }
 

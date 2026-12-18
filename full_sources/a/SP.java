@@ -38,12 +38,12 @@ public class SP extends _A<v5> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"w">(27397, 1221662262954479605L ^ var1),
+            "SettingChannel",
             List.of(
-               new FC(a<"w">(12514, 1565306940302660630L ^ var1), new lR(b<"z">(-7794878999052621565L, var1), null, false)),
-               new FC(a<"w">(19669, 8325322062060972070L ^ var1), new lR(b<"z">(-7794218244272025081L, var1), null, false)),
-               new FC(a<"w">(7196, 3539854543989127406L ^ var1), new lR(b<"z">(-7794139349575617956L, var1), null, false)),
-               new FC(a<"w">(3242, 5401371621911603291L ^ var1), new lR(b<"z">(-7794218244272025081L, var1), null, false))
+               new FC("id", new lR(b<"z">(-7794878999052621565L, var1), null, false)),
+               new FC("name", new lR(b<"z">(-7794218244272025081L, var1), null, false)),
+               new FC("selected", new lR(b<"z">(-7794139349575617956L, var1), null, false)),
+               new FC("value", new lR(b<"z">(-7794218244272025081L, var1), null, false))
             ),
             List.of()
          ),

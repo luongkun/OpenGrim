@@ -28,10 +28,10 @@ public class Pf extends PC<CEj> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"n">(9272, 5283378499080542071L ^ var1),
+            "fov-circle",
             List.of(
-               new CNr(a<"n">(26974, 3400928924173343248L ^ var1), new lR(f9.B, a<"n">(31697, 4086595440109947036L ^ var1), true), true),
-               new CNr(a<"n">(26066, 7722648093570406046L ^ var1), new lR(f9.g, null, false), true),
+               new CNr("paint", new lR(f9.B, "Tint", true), true),
+               new CNr("size", new lR(f9.g, null, false), true),
                new CNr("x", new lR(f9.g, null, false), true),
                new CNr("y", new lR(f9.g, null, false), true)
             ),

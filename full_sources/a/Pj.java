@@ -34,32 +34,32 @@ public class Pj extends PC<gp> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"e">(27935, 7258840203199615076L ^ var1),
+            "hud-editor",
             List.of(
                new CNr(
-                  a<"e">(16131, 5746111395106013810L ^ var1),
-                  new lR(b<"q">(1109705526106865629L, var1), a<"e">(31824, 7507283647568904485L ^ var1), false),
+                  "addables",
+                  new lR(b<"q">(1109705526106865629L, var1), "HudAddable", false),
                   false
                ),
                new CNr(
-                  a<"e">(16383, 4331904605559636620L ^ var1),
-                  new lR(b<"q">(1109705526106865629L, var1), a<"e">(10687, 5732356315047580879L ^ var1), false),
+                  "adds",
+                  new lR(b<"q">(1109705526106865629L, var1), "Opening", false),
                   false
                ),
                new CNr(
-                  a<"e">(4176, 7744352535551700265L ^ var1),
-                  new lR(b<"q">(1109705526106865629L, var1), a<"e">(10687, 5732356315047580879L ^ var1), false),
+                  "menus",
+                  new lR(b<"q">(1109705526106865629L, var1), "Opening", false),
                   false
                ),
-               new CNr(a<"e">(16362, 1804466570053272221L ^ var1), new lR(b<"q">(1108141713607368507L, var1), null, false), true)
+               new CNr("title", new lR(b<"q">(1108141713607368507L, var1), null, false), true)
             ),
             List.of(
-               new Fn(a<"e">(2641, 2728097141051946796L ^ var1), List.of(new lR(b<"q">(1109842822005495735L, var1), null, false))),
-               new Fn(a<"e">(26360, 6991026875998509962L ^ var1), List.of()),
-               new Fn(a<"e">(3329, 8274947119372398715L ^ var1), List.of()),
-               new Fn(a<"e">(2253, 7732377364151072185L ^ var1), List.of())
+               new Fn("add", List.of(new lR(b<"q">(1109842822005495735L, var1), null, false))),
+               new Fn("closeAdd", List.of()),
+               new Fn("closeMenu", List.of()),
+               new Fn("remove", List.of())
             ),
-            List.of(new eg(a<"e">(26042, 3501852738314377420L ^ var1), a<"e">(5100, 5389942741446422164L ^ var1)))
+            List.of(new eg("options", "option-list"))
          ),
          gp.class
       );

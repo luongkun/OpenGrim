@@ -34,30 +34,30 @@ public class ZK extends Z2<qM> {
       long var4 = ((long)var1 << 32 | (long)var2 << 48 >>> 32 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new C7(
-            a<"z">(3868, 8145935074235364731L ^ var4),
+            "esp-slot",
             List.of(
-               new rr(a<"z">(29723, 5786052984653368945L ^ var4), new lR(b<"$">(-474058321237530747L, var4), null, false), false),
-               new rr(a<"z">(23413, 6929470694183166224L ^ var4), new lR(b<"$">(-475870730282376127L, var4), null, false), false),
+               new rr("anchor", new lR(b<"$">(-474058321237530747L, var4), null, false), false),
+               new rr("bar", new lR(b<"$">(-475870730282376127L, var4), null, false), false),
                new rr(
-                  a<"z">(2148, 1033007478377361933L ^ var4),
-                  new lR(b<"$">(-474499308253299718L, var4), a<"z">(21258, 2831819800933558638L ^ var4), true),
+                  "element",
+                  new lR(b<"$">(-474499308253299718L, var4), "EspPiece", true),
                   false
                ),
-               new rr(a<"z">(996, 5236825030456064399L ^ var4), new lR(b<"$">(-474058321237530747L, var4), null, false), false),
-               new rr(a<"z">(1742, 5128496791386963135L ^ var4), new lR(b<"$">(-475870730282376127L, var4), null, false), false),
-               new rr(a<"z">(21300, 2823932355479234905L ^ var4), new lR(b<"$">(-474058321237530747L, var4), null, false), false),
-               new rr(a<"z">(26471, 864987025229077766L ^ var4), new lR(b<"$">(-474058321237530747L, var4), null, false), false)
+               new rr("piece", new lR(b<"$">(-474058321237530747L, var4), null, false), false),
+               new rr("selected", new lR(b<"$">(-475870730282376127L, var4), null, false), false),
+               new rr("side", new lR(b<"$">(-474058321237530747L, var4), null, false), false),
+               new rr("tick", new lR(b<"$">(-474058321237530747L, var4), null, false), false)
             ),
             List.of(
-               new Bn(a<"z">(11221, 8648722492590526902L ^ var4), null),
-               new Bn(a<"z">(25557, 3650709999136102839L ^ var4), null),
-               new Bn(a<"z">(1249, 8426005505173110417L ^ var4), null),
-               new Bn(a<"z">(22073, 7829877367170362449L ^ var4), null),
-               new Bn(a<"z">(26625, 7927720514948059757L ^ var4), null),
-               new Bn(a<"z">(13042, 4399688172555798676L ^ var4), null),
-               new Bn(a<"z">(13306, 7687342413342149018L ^ var4), null),
-               new Bn(a<"z">(22033, 6858593376399322239L ^ var4), null),
-               new Bn(a<"z">(18883, 1026459854953706412L ^ var4), new lR(b<"$">(-474272583066767039L, var4), null, false))
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null),
+               new Bn("resize", new lR(b<"$">(-474272583066767039L, var4), null, false))
             )
          ),
          qM.class

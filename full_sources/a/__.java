@@ -35,8 +35,8 @@ public class __ extends _A<wr> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"k">(1178, 4368899905168665124L ^ var1),
-            List.of(new FC(a<"k">(29281, 278816033489919198L ^ var1), new lR(b<"û">(3195511174568565634L, var1), null, false))),
+            "ClickActionStepLine",
+            List.of(new FC("label", new lR(b<"û">(3195511174568565634L, var1), null, false))),
             List.of()
          ),
          wr.class

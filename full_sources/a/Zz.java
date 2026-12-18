@@ -34,23 +34,23 @@ public class Zz extends Z2<qt> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"y">(421, 207593730729930584L ^ var1),
+            "theme-dot",
             List.of(
                new rr(
-                  a<"y">(10678, 6370314832470361920L ^ var1), new lR(b<"Ü">(6360859188694387934L, var1), a<"y">(6737, 305924260440405163L ^ var1), true), false
+                  "paint", new lR(b<"Ü">(6360859188694387934L, var1), "Tint", true), false
                ),
-               new rr(a<"y">(24711, 6273321263575404152L ^ var1), new lR(b<"Ü">(6362014052874613739L, var1), null, false), false),
-               new rr(a<"y">(8299, 1644846102847147678L ^ var1), new lR(b<"Ü">(6362014052874613739L, var1), null, false), false)
+               new rr("selected", new lR(b<"Ü">(6362014052874613739L, var1), null, false), false),
+               new rr("worn", new lR(b<"Ü">(6362014052874613739L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"y">(24111, 8142911534009004243L ^ var1), null),
-               new Bn(a<"y">(20222, 4807632839611129869L ^ var1), null),
-               new Bn(a<"y">(28307, 7608865938669076577L ^ var1), null),
-               new Bn(a<"y">(13935, 7516680368054622353L ^ var1), null),
-               new Bn(a<"y">(2208, 4478675244324382289L ^ var1), null),
-               new Bn(a<"y">(32189, 6786675606634763085L ^ var1), null),
-               new Bn(a<"y">(10727, 8865860867974186771L ^ var1), null),
-               new Bn(a<"y">(18356, 6044334545791035715L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qt.class

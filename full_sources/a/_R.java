@@ -43,17 +43,17 @@ public class _R extends _A<MT> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"s">(22693, 2009293076656740715L ^ var1),
+            "FeatureCard",
             List.of(
-               new FC(a<"s">(11859, 8505171746263642010L ^ var1), new lR(b<"I">(-4457422916098247980L, var1), null, false)),
-               new FC(a<"s">(1679, 4361766219966383946L ^ var1), new lR(b<"I">(-4457422916098247980L, var1), null, false)),
-               new FC(a<"s">(19258, 1911684917578386167L ^ var1), new lR(b<"I">(-4457893820526600750L, var1), null, false)),
-               new FC(a<"s">(3227, 1949004421456498001L ^ var1), new lR(b<"I">(-4456889218663447380L, var1), null, false)),
-               new FC(a<"s">(24680, 5012892882126332332L ^ var1), new lR(b<"I">(-4457893820526600750L, var1), null, false)),
-               new FC(a<"s">(11503, 6136394910745636131L ^ var1), new lR(b<"I">(-4457893820526600750L, var1), null, false)),
-               new FC(a<"s">(9932, 2399950672060032775L ^ var1), new lR(b<"I">(-4456889218663447380L, var1), null, false)),
-               new FC(a<"s">(4584, 2278028504706060320L ^ var1), new lR(b<"I">(-4457422916098247980L, var1), null, false)),
-               new FC(a<"s">(289, 3256052956886368494L ^ var1), new lR(b<"I">(-4457422916098247980L, var1), null, false))
+               new FC("active", new lR(b<"I">(-4457422916098247980L, var1), null, false)),
+               new FC("asked", new lR(b<"I">(-4457422916098247980L, var1), null, false)),
+               new FC("delay", new lR(b<"I">(-4457893820526600750L, var1), null, false)),
+               new FC("description", new lR(b<"I">(-4456889218663447380L, var1), null, false)),
+               new FC("id", new lR(b<"I">(-4457893820526600750L, var1), null, false)),
+               new FC("key", new lR(b<"I">(-4457893820526600750L, var1), null, false)),
+               new FC("name", new lR(b<"I">(-4456889218663447380L, var1), null, false)),
+               new FC("opened", new lR(b<"I">(-4457422916098247980L, var1), null, false)),
+               new FC("warned", new lR(b<"I">(-4457422916098247980L, var1), null, false))
             ),
             List.of()
          ),

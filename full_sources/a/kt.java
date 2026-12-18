@@ -34,26 +34,26 @@ public class kt extends Z2<q3> {
       long var4 = ((long)var1 << 56 | var2 << 8 >>> 8) ^ a;
       super(
          new C7(
-            a<"c">(29368, 1266610025361438663L ^ var4),
+            "text",
             List.of(
                new rr(
-                  a<"c">(23952, 2165656681099090146L ^ var4),
-                  new lR(b<"L">(-5591427216706304825L, var4), a<"c">(21519, 411431771921437042L ^ var4), true),
+                  "paint",
+                  new lR(b<"L">(-5591427216706304825L, var4), "Tint", true),
                   false
                ),
-               new rr(a<"c">(30997, 4841564743964523627L ^ var4), new lR(b<"L">(-5590915367593895393L, var4), null, false), false),
-               new rr(a<"c">(4286, 1550976682804909517L ^ var4), new lR(b<"L">(-5590472753147607934L, var4), null, false), false),
-               new rr(a<"c">(29368, 1266610025361438663L ^ var4), new lR(b<"L">(-5590527362123994514L, var4), null, false), false)
+               new rr("reach", new lR(b<"L">(-5590915367593895393L, var4), null, false), false),
+               new rr("selected", new lR(b<"L">(-5590472753147607934L, var4), null, false), false),
+               new rr("text", new lR(b<"L">(-5590527362123994514L, var4), null, false), false)
             ),
             List.of(
-               new Bn(a<"c">(9904, 6978338038447416257L ^ var4), null),
-               new Bn(a<"c">(27544, 409154446137945832L ^ var4), null),
-               new Bn(a<"c">(25106, 4570530976967780202L ^ var4), null),
-               new Bn(a<"c">(31887, 92245628839590387L ^ var4), null),
-               new Bn(a<"c">(16932, 459392897679279967L ^ var4), null),
-               new Bn(a<"c">(25772, 1453817819270570453L ^ var4), null),
-               new Bn(a<"c">(31496, 4854189096575139454L ^ var4), null),
-               new Bn(a<"c">(24453, 1371782244826897151L ^ var4), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          q3.class

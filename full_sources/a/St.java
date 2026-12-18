@@ -35,8 +35,8 @@ public class St extends _A<pq> {
       long var4 = ((long)var1 << 32 | (long)var2 << 48 >>> 32 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new QR(
-            a<"r">(22026, 3508949859996561750L ^ var4),
-            List.of(new FC(a<"r">(17319, 2241480099095405818L ^ var4), new lR(b<"Ñ">(-6482813942354364476L, var4), null, false))),
+            "SettingGroup",
+            List.of(new FC("id", new lR(b<"Ñ">(-6482813942354364476L, var4), null, false))),
             List.of()
          ),
          pq.class

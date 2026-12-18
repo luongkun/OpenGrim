@@ -37,11 +37,11 @@ public class _G extends _A<sd> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"f">(31222, 979505131389630599L ^ var1),
+            "SchematicRow",
             List.of(
-               new FC(a<"f">(23549, 1062710417975253647L ^ var1), new lR(b<"m">(-519766335586718561L, var1), null, false)),
-               new FC(a<"f">(7335, 2342616280754019799L ^ var1), new lR(b<"m">(-519666581692610663L, var1), null, false)),
-               new FC(a<"f">(6496, 3368491960527214611L ^ var1), new lR(b<"m">(-519766335586718561L, var1), null, false))
+               new FC("format", new lR(b<"m">(-519766335586718561L, var1), null, false)),
+               new FC("loaded", new lR(b<"m">(-519666581692610663L, var1), null, false)),
+               new FC("name", new lR(b<"m">(-519766335586718561L, var1), null, false))
             ),
             List.of()
          ),

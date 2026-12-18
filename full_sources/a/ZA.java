@@ -28,20 +28,20 @@ public class ZA extends Z2<Om> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"g">(18787, 1372748564484837227L ^ var1),
+            "classic-list",
             List.of(
-               new rr(a<"g">(27800, 8716703333451491991L ^ var1), new lR(f9.B, a<"g">(16863, 4437352807945291732L ^ var1), true), false),
-               new rr(a<"g">(29650, 678446931060159954L ^ var1), new lR(f9.q, null, false), false)
+               new rr("list", new lR(f9.B, "ClassicArraylist", true), false),
+               new rr("selected", new lR(f9.q, null, false), false)
             ),
             List.of(
-               new Bn(a<"g">(13607, 1433646595260298020L ^ var1), null),
-               new Bn(a<"g">(6980, 6139198740823743813L ^ var1), null),
-               new Bn(a<"g">(30698, 6147563334642692580L ^ var1), null),
-               new Bn(a<"g">(8487, 2763764496488441645L ^ var1), null),
-               new Bn(a<"g">(13150, 5213879350088414547L ^ var1), null),
-               new Bn(a<"g">(26135, 306877745126334491L ^ var1), null),
-               new Bn(a<"g">(2671, 641335671573679206L ^ var1), null),
-               new Bn(a<"g">(16255, 7590182410682448253L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          Om.class

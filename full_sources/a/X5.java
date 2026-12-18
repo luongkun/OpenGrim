@@ -34,43 +34,43 @@ public class X5 extends PC<CEN> {
       long var4 = ((long)var1 << 32 | var2 << 32 >>> 32) ^ a;
       super(
          new ma(
-            a<"o">(805, 1562877647446087488L ^ var4),
+            "profile-settings",
             List.of(
                new CNr(
-                  a<"o">(26354, 454293022375703190L ^ var4),
-                  new lR(b<"Þ">(-1036292285321291401L, var4), a<"o">(26382, 1371478241464677223L ^ var4), false),
+                  "headings",
+                  new lR(b<"Þ">(-1036292285321291401L, var4), "ProfileHeading", false),
                   false
                ),
                new CNr(
-                  a<"o">(13341, 5799761352390320245L ^ var4),
-                  new lR(b<"Þ">(-1036292285321291401L, var4), a<"o">(27904, 4560294783666420070L ^ var4), false),
+                  "keys",
+                  new lR(b<"Þ">(-1036292285321291401L, var4), "ProfileKey", false),
                   false
                ),
-               new CNr(a<"o">(5635, 7078796074489774701L ^ var4), new lR(b<"Þ">(-1036346192844076575L, var4), null, false), true),
+               new CNr("opened", new lR(b<"Þ">(-1036346192844076575L, var4), null, false), true),
                new CNr(
-                  a<"o">(1758, 4553569111778300594L ^ var4),
-                  new lR(b<"Þ">(-1036292285321291401L, var4), a<"o">(26568, 901359862154752937L ^ var4), false),
+                  "others",
+                  new lR(b<"Þ">(-1036292285321291401L, var4), "ProfileChoice", false),
                   false
                ),
                new CNr(
-                  a<"o">(31674, 1885056915123892183L ^ var4),
-                  new lR(b<"Þ">(-1036292285321291401L, var4), a<"o">(26568, 901359862154752937L ^ var4), false),
+                  "own",
+                  new lR(b<"Þ">(-1036292285321291401L, var4), "ProfileChoice", false),
                   false
                )
             ),
             List.of(
                new Fn(
-                  a<"o">(20107, 77502249923992299L ^ var4),
+                  "bindKey",
                   List.of(new lR(b<"Þ">(-1036346192844076575L, var4), null, false), new lR(b<"Þ">(-1036346192844076575L, var4), null, false))
                ),
-               new Fn(a<"o">(30084, 3716937135124406758L ^ var4), List.of()),
-               new Fn(a<"o">(20559, 1405774311704249376L ^ var4), List.of(new lR(b<"Þ">(-1036346192844076575L, var4), null, false))),
-               new Fn(a<"o">(7075, 2484178912212586441L ^ var4), List.of(new lR(b<"Þ">(-1036346192844076575L, var4), null, false))),
+               new Fn("close", List.of()),
+               new Fn("listen", List.of(new lR(b<"Þ">(-1036346192844076575L, var4), null, false))),
+               new Fn("open", List.of(new lR(b<"Þ">(-1036346192844076575L, var4), null, false))),
                new Fn(
-                  a<"o">(27516, 7142833351760543511L ^ var4),
+                  "pick",
                   List.of(new lR(b<"Þ">(-1036346192844076575L, var4), null, false), new lR(b<"Þ">(-1036346192844076575L, var4), null, false))
                ),
-               new Fn(a<"o">(31874, 1765030920469637349L ^ var4), List.of(new lR(b<"Þ">(-1036346192844076575L, var4), null, false)))
+               new Fn("stopListening", List.of(new lR(b<"Þ">(-1036346192844076575L, var4), null, false)))
             ),
             List.of()
          ),

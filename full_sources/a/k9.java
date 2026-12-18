@@ -34,17 +34,17 @@ public class k9 extends Z2<Ir> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"r">(4903, 3891385562748876416L ^ var1),
-            List.of(new rr(a<"r">(1984, 7166480730388587118L ^ var1), new lR(b<"P">(-2740821796891918340L, var1), null, false), false)),
+            "scroll-x",
+            List.of(new rr("selected", new lR(b<"P">(-2740821796891918340L, var1), null, false), false)),
             List.of(
-               new Bn(a<"r">(12789, 7480819321702831199L ^ var1), null),
-               new Bn(a<"r">(9020, 4011051049932441239L ^ var1), null),
-               new Bn(a<"r">(3510, 1109319706672064528L ^ var1), null),
-               new Bn(a<"r">(16665, 670211238850176182L ^ var1), null),
-               new Bn(a<"r">(23233, 8408705633946615657L ^ var1), null),
-               new Bn(a<"r">(14298, 6002361744939373174L ^ var1), null),
-               new Bn(a<"r">(30197, 6730904532920668252L ^ var1), null),
-               new Bn(a<"r">(2944, 366158962991754797L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          Ir.class

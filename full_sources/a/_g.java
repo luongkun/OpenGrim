@@ -38,12 +38,12 @@ public class _g extends _A<Kz> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"z">(29310, 7560026520730879576L ^ var1),
+            "NametagEffect",
             List.of(
-               new FC(a<"z">(1478, 1048234423274156519L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"z">(23043, 7897287388922572323L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"z">(19710, 7318969132714064093L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"z">(25167, 7813029301350585965L ^ var1), new lR(f9.K, null, false))
+               new FC("duration", new lR(f9.U, null, false)),
+               new FC("effect", new lR(f9.U, null, false)),
+               new FC("level", new lR(f9.U, null, false)),
+               new FC("position", new lR(f9.K, null, false))
             ),
             List.of()
          ),

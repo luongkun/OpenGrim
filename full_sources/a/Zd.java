@@ -34,25 +34,25 @@ public class Zd extends Z2<qr> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"c">(26271, 3258758833177030490L ^ var1),
+            "game-lines",
             List.of(
-               new rr(a<"c">(11908, 3590256529194985287L ^ var1), new lR(b<"ê">(-5700389232486138931L, var1), null, false), false),
+               new rr("fontScale", new lR(b<"ê">(-5700389232486138931L, var1), null, false), false),
                new rr(
-                  a<"c">(13484, 2963560365502086497L ^ var1),
-                  new lR(b<"ê">(-5698220449586873996L, var1), a<"c">(20499, 5415173918723332561L ^ var1), false),
+                  "lines",
+                  new lR(b<"ê">(-5698220449586873996L, var1), "GameLines", false),
                   false
                ),
-               new rr(a<"c">(268, 5945912574009018568L ^ var1), new lR(b<"ê">(-5699755888583039634L, var1), null, false), false)
+               new rr("selected", new lR(b<"ê">(-5699755888583039634L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"c">(32009, 8384563804918117573L ^ var1), null),
-               new Bn(a<"c">(26228, 4146581559887523764L ^ var1), null),
-               new Bn(a<"c">(1524, 1572434077090548786L ^ var1), null),
-               new Bn(a<"c">(5635, 5687889779424567236L ^ var1), null),
-               new Bn(a<"c">(26227, 6071779780310462397L ^ var1), null),
-               new Bn(a<"c">(15933, 2239172208676190204L ^ var1), null),
-               new Bn(a<"c">(2419, 7301228358033834172L ^ var1), null),
-               new Bn(a<"c">(2306, 3789921118537941192L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qr.class

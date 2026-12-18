@@ -57,7 +57,7 @@ public class Qu {
          -2439008360075578371L,
          var1
       );
-      double[] var10000 = new double[b<"e">(23533, 5474505062463436084L ^ var1)];
+      double[] var10000 = new double[6];
       var10000[0] = 3.0;
       var10000[1] = c<"þ">(var3, -2439561185949615210L, var1);
       var10000[2] = -6.0;
@@ -65,15 +65,15 @@ public class Qu {
       var10000[4] = 3.0;
       var10000[5] = c<"þ">(var3, -2439110660545819738L, var1);
       double[] var8 = c<"i">(new Object[]{var5, var10000}, -2439008360075578371L, var1);
-      var10000 = new double[b<"e">(20819, 3584277917134225303L ^ var1)];
+      var10000 = new double[8];
       var10000[0] = 1.0;
       var10000[1] = c<"þ">(var3, -2439520230017644912L, var1);
       var10000[2] = -1.0;
       var10000[3] = c<"þ">(var3, -2439110660545819738L, var1);
       var10000[4] = 3.0;
       var10000[5] = c<"þ">(var3, -2439434642778010126L, var1);
-      var10000[b<"e">(23533, 5474505062463436084L ^ var1)] = -3.0;
-      var10000[b<"e">(10796, 4718365482728457455L ^ var1)] = c<"þ">(var3, -2439561185949615210L, var1);
+      var10000[6] = -3.0;
+      var10000[7] = c<"þ">(var3, -2439561185949615210L, var1);
       double[] var9 = c<"i">(new Object[]{var5, var10000}, -2439008360075578371L, var1);
       this.z = var9[0];
       this.C = var9[1];
@@ -86,11 +86,11 @@ public class Qu {
       this.G = c<"þ">(var4, -2439520230017644912L, var1)
          - c<"þ">(var4, -2439110660545819738L, var1)
          + 3.0 * (c<"þ">(var4, -2439434642778010126L, var1) - c<"þ">(var4, -2439561185949615210L, var1));
-      this.M = new double[b<"e">(716, 5393686674064288786L ^ var1)];
+      this.M = new double[11];
       int var10 = 0;
 
       try {
-         while (var10 <= b<"e">(17274, 4046265015729057185L ^ var1)) {
+         while (var10 <= 10) {
             var10000 = this.M;
             double var10002 = var10 / 10.0;
             double var10003 = this.z;

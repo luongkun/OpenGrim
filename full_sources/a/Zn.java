@@ -34,21 +34,21 @@ public class Zn extends Z2<qd> {
       long var4 = ((long)var1 << 32 | (long)var2 << 48 >>> 32 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new C7(
-            a<"z">(14426, 8057229037039309536L ^ var4),
+            "sidebar-item",
             List.of(
-               new rr(a<"z">(18445, 3417915910229172923L ^ var4), new lR(b<"B">(3003477972372581120L, var4), null, false), false),
-               new rr(a<"z">(22157, 7663758198286564413L ^ var4), new lR(b<"B">(3003477972372581120L, var4), null, false), false),
-               new rr(a<"z">(10897, 175059193410502698L ^ var4), new lR(b<"B">(3003477972372581120L, var4), null, false), false)
+               new rr("chosen", new lR(b<"B">(3003477972372581120L, var4), null, false), false),
+               new rr("enabled", new lR(b<"B">(3003477972372581120L, var4), null, false), false),
+               new rr("selected", new lR(b<"B">(3003477972372581120L, var4), null, false), false)
             ),
             List.of(
-               new Bn(a<"z">(14195, 308626702387862977L ^ var4), null),
-               new Bn(a<"z">(31944, 505172862036743792L ^ var4), null),
-               new Bn(a<"z">(13144, 7387877467357534700L ^ var4), null),
-               new Bn(a<"z">(17885, 552808868727205742L ^ var4), null),
-               new Bn(a<"z">(5832, 1213711103734185087L ^ var4), null),
-               new Bn(a<"z">(10064, 2623318216548896225L ^ var4), null),
-               new Bn(a<"z">(27952, 320848702861477769L ^ var4), null),
-               new Bn(a<"z">(17456, 2032823952093195909L ^ var4), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qd.class

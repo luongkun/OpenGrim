@@ -34,29 +34,29 @@ public class XK extends PC<b1> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"b">(15436, 6433689610899685807L ^ var1),
+            "feature-window",
             List.of(
-               new CNr(a<"b">(26076, 5176636415249209394L ^ var1), new lR(b<"ë">(8168725312480876361L, var1), null, false), true),
-               new CNr(a<"b">(3161, 3786421530396438962L ^ var1), new lR(b<"ë">(8168725312480876361L, var1), null, false), true),
+               new CNr("enabled", new lR(b<"ë">(8168725312480876361L, var1), null, false), true),
+               new CNr("featured", new lR(b<"ë">(8168725312480876361L, var1), null, false), true),
                new CNr(
-                  a<"b">(27842, 4863566329890459942L ^ var1),
-                  new lR(b<"ë">(8168620027238972878L, var1), a<"b">(1416, 7216188865107507305L ^ var1), false),
+                  "heads",
+                  new lR(b<"ë">(8168620027238972878L, var1), "WindowHead", false),
                   false
                ),
-               new CNr(a<"b">(29024, 388660402534501514L ^ var1), new lR(b<"ë">(8168725312480876361L, var1), null, false), true),
+               new CNr("shown", new lR(b<"ë">(8168725312480876361L, var1), null, false), true),
                new CNr(
-                  a<"b">(30982, 3389656911476049135L ^ var1), new lR(b<"ë">(8169469101240609705L, var1), a<"b">(22128, 147592176219646869L ^ var1), true), true
+                  "source", new lR(b<"ë">(8169469101240609705L, var1), "Bounds", true), true
                ),
-               new CNr(a<"b">(4114, 4147463976145333744L ^ var1), new lR(b<"ë">(8167989353917528030L, var1), null, false), true)
+               new CNr("title", new lR(b<"ë">(8167989353917528030L, var1), null, false), true)
             ),
             List.of(
-               new Fn(a<"b">(16573, 778051638283304273L ^ var1), List.of()),
-               new Fn(a<"b">(11159, 3920231114713798263L ^ var1), List.of()),
-               new Fn(a<"b">(25041, 8724976042483047478L ^ var1), List.of()),
-               new Fn(a<"b">(12177, 1082161620786975358L ^ var1), List.of()),
-               new Fn(a<"b">(8148, 7140202034110702137L ^ var1), List.of())
+               new Fn("close", List.of()),
+               new Fn("gone", List.of()),
+               new Fn("hold", List.of()),
+               new Fn("openKeybind", List.of()),
+               new Fn("toggleFeature", List.of())
             ),
-            List.of(new eg(a<"b">(6101, 7961485565402622525L ^ var1), a<"b">(15093, 3439394883118237459L ^ var1)))
+            List.of(new eg("options", "option-list"))
          ),
          b1.class
       );

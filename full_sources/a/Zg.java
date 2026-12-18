@@ -28,21 +28,21 @@ public class Zg extends Z2<Op> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"b">(10117, 4453093936908147809L ^ var1),
+            "ping-reading",
             List.of(
-               new rr(a<"b">(2316, 5563725401929233135L ^ var1), new lR(f9.K, null, false), false),
-               new rr(a<"b">(15532, 1425276622815889222L ^ var1), new lR(f9.q, null, false), false),
-               new rr(a<"b">(28040, 7133677236801001059L ^ var1), new lR(f9.B, a<"b">(508, 3778099414125361691L ^ var1), false), false)
+               new rr("ping", new lR(f9.K, null, false), false),
+               new rr("selected", new lR(f9.q, null, false), false),
+               new rr("tint", new lR(f9.B, "Color", false), false)
             ),
             List.of(
-               new Bn(a<"b">(21884, 1805603745741598365L ^ var1), null),
-               new Bn(a<"b">(9293, 5935551119096618912L ^ var1), null),
-               new Bn(a<"b">(15757, 5338195585142687336L ^ var1), null),
-               new Bn(a<"b">(2501, 1747861696664384045L ^ var1), null),
-               new Bn(a<"b">(1567, 8020155846436306429L ^ var1), null),
-               new Bn(a<"b">(30496, 2861750813696609472L ^ var1), null),
-               new Bn(a<"b">(9658, 9006280156218695260L ^ var1), null),
-               new Bn(a<"b">(20879, 7174404869712996966L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          Op.class

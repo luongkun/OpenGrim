@@ -35,76 +35,76 @@ public class X6 extends PC<ta> {
 
    private X6(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"y">(1986, 4543799642348971787L ^ var1);
+      String var10003 = "hotkey-menu";
       List var10004 = List.of(
          new CNr(
-            a<"y">(3679, 5502302678099783320L ^ var1), new lR(d<"Æ">(-2000584828118298104L, var1), a<"y">(21465, 4657195175904621330L ^ var1), false), false
+            "hotkeys", new lR(d<"Æ">(-2000584828118298104L, var1), "SettingHotkey", false), false
          ),
-         new CNr(a<"y">(6888, 7417276681964616237L ^ var1), new lR(d<"Æ">(-2000127843995401318L, var1), null, false), true),
-         new CNr(a<"y">(2842, 2981143159691832264L ^ var1), new lR(d<"Æ">(-2000443447552983955L, var1), null, false), true),
-         new CNr(a<"y">(17073, 2706943558171697747L ^ var1), new lR(d<"Æ">(-2000523702867329045L, var1), null, false), true),
-         new CNr(a<"y">(16244, 4161801838800691106L ^ var1), new lR(d<"Æ">(-2000523702867329045L, var1), null, false), true),
+         new CNr("kind", new lR(d<"Æ">(-2000127843995401318L, var1), null, false), true),
+         new CNr("line", new lR(d<"Æ">(-2000443447552983955L, var1), null, false), true),
+         new CNr("max", new lR(d<"Æ">(-2000523702867329045L, var1), null, false), true),
+         new CNr("min", new lR(d<"Æ">(-2000523702867329045L, var1), null, false), true),
          new CNr(
-            a<"y">(9191, 5436148210890621752L ^ var1), new lR(d<"Æ">(-2000584828118298104L, var1), a<"y">(21104, 8456458411789333152L ^ var1), false), false
+            "picks", new lR(d<"Æ">(-2000584828118298104L, var1), "SettingPick", false), false
          ),
-         new CNr(a<"y">(26661, 2858080051084429565L ^ var1), new lR(d<"Æ">(-2000443447552983955L, var1), null, false), true),
-         new CNr(a<"y">(10537, 4153404675654765033L ^ var1), new lR(d<"Æ">(-2000523702867329045L, var1), null, false), true)
+         new CNr("shownOpen", new lR(d<"Æ">(-2000443447552983955L, var1), null, false), true),
+         new CNr("step", new lR(d<"Æ">(-2000523702867329045L, var1), null, false), true)
       );
       Fn[] var10005 = new Fn[20];
       var10005[0] = new Fn(
-         a<"y">(2982, 4658646180604799850L ^ var1),
+         "bindHotkey",
          List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false), new lR(d<"Æ">(-2000443447552983955L, var1), null, false))
       );
-      var10005[1] = new Fn(a<"y">(1495, 3363892371746514200L ^ var1), List.of());
-      var10005[2] = new Fn(a<"y">(22057, 8085140206950954736L ^ var1), List.of());
-      var10005[3] = new Fn(a<"y">(15286, 8763502541731781499L ^ var1), List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false)));
+      var10005[1] = new Fn("close", List.of());
+      var10005[2] = new Fn("closeShown", List.of());
+      var10005[3] = new Fn("deleteHotkey", List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false)));
       var10005[4] = new Fn(
-         a<"y">(6336, 2197750762889213956L ^ var1),
+         "holdHotkey",
          List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false), new lR(d<"Æ">(-1999953611884310694L, var1), null, false))
       );
-      var10005[5] = new Fn(a<"y">(25014, 3874445946125812071L ^ var1), List.of());
+      var10005[5] = new Fn("ignore", List.of());
       var10005[6] = new Fn(
-         a<"y">(13425, 5752149525703644343L ^ var1), List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false))
+         "listenHotkey", List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false))
       );
-      var10005[7] = new Fn(a<"y">(23129, 2415419924386724487L ^ var1), List.of());
-      var10005[8] = new Fn(a<"y">(7102, 3289818721782954868L ^ var1), List.of());
+      var10005[7] = new Fn("newHotkey", List.of());
+      var10005[8] = new Fn("openAllHotkeys", List.of());
       var10005[9] = new Fn(
-         a<"y">(32502, 3755970792251792958L ^ var1), List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false))
+         "openShown", List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false))
       );
       var10005[10] = new Fn(
-         a<"y">(13205, 1828902115809055579L ^ var1),
+         "pickHotkey",
          List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false), new lR(d<"Æ">(-2000443447552983955L, var1), null, false))
       );
-      var10005[11] = new Fn(a<"y">(29825, 4047994901970392157L ^ var1), List.of());
+      var10005[11] = new Fn("resetHotkeys", List.of());
       var10005[12] = new Fn(
-         a<"y">(30497, 3398791846996645876L ^ var1), List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false))
+         "showArraylist", List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false))
       );
       var10005[13] = new Fn(
-         a<"y">(23321, 6031637314204580804L ^ var1), List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false))
+         "showHotkey", List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false))
       );
       var10005[14] = new Fn(
-         a<"y">(16046, 1319646976421322351L ^ var1), List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false))
+         "showKeybinds", List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false))
       );
       var10005[15] = new Fn(
-         a<"y">(28182, 4093555568516959941L ^ var1),
+         "slideHotkey",
          List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false), new lR(d<"Æ">(-2000523702867329045L, var1), null, false))
       );
       var10005[16] = new Fn(
-         a<"y">(4977, 7935045894094844851L ^ var1),
+         "slideHotkeyHigh",
          List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false), new lR(d<"Æ">(-2000523702867329045L, var1), null, false))
       );
       var10005[17] = new Fn(
-         a<"y">(13241, 104198702173803374L ^ var1),
+         "slideHotkeyLow",
          List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false), new lR(d<"Æ">(-2000523702867329045L, var1), null, false))
       );
       var10005[18] = new Fn(
-         a<"y">(10328, 7270821570150779020L ^ var1), List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false))
+         "stopHotkey", List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false))
       );
       var10005[19] = new Fn(
-         a<"y">(14663, 2186935541468846468L ^ var1), List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false))
+         "switchHotkey", List.of(new lR(d<"Æ">(-2000443447552983955L, var1), null, false))
       );
       super(
-         new ma(var10003, var10004, List.of(var10005), List.of(new eg(a<"y">(11147, 4019723231096130385L ^ var1), a<"y">(3035, 4717593403596958464L ^ var1)))),
+         new ma(var10003, var10004, List.of(var10005), List.of(new eg("window", "hotkey-window"))),
          ta.class
       );
    }

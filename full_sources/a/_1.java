@@ -37,11 +37,11 @@ public class _1 extends _A<CNy> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"c">(12141, 8935517607035967327L ^ var1),
+            "NametagPart",
             List.of(
-               new FC(a<"c">(25391, 896869642298153756L ^ var1), new lR(f9.B, a<"c">(25380, 472103696015973140L ^ var1), false)),
-               new FC(a<"c">(25166, 2013548894745483903L ^ var1), new lR(f9.K, null, false)),
-               new FC(a<"c">(18797, 3052237008473944410L ^ var1), new lR(f9.U, null, false))
+               new FC("paint", new lR(f9.B, "Tint", false)),
+               new FC("position", new lR(f9.K, null, false)),
+               new FC("text", new lR(f9.U, null, false))
             ),
             List.of()
          ),

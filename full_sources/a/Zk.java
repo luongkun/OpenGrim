@@ -28,20 +28,20 @@ public class Zk extends Z2<qE> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"b">(22419, 654717959711980429L ^ var1),
+            "media-progress",
             List.of(
-               new rr(a<"b">(13507, 3652975277249730768L ^ var1), new lR(f9.B, a<"b">(30466, 1741930885008349983L ^ var1), true), false),
-               new rr(a<"b">(18153, 2940358429192579824L ^ var1), new lR(f9.q, null, false), false)
+               new rr("media", new lR(f9.B, "MediaSource", true), false),
+               new rr("selected", new lR(f9.q, null, false), false)
             ),
             List.of(
-               new Bn(a<"b">(12224, 4488344504249844696L ^ var1), null),
-               new Bn(a<"b">(3199, 7586735456809001056L ^ var1), null),
-               new Bn(a<"b">(787, 3593457432519356161L ^ var1), null),
-               new Bn(a<"b">(2928, 3072274633619515243L ^ var1), null),
-               new Bn(a<"b">(24516, 666962156274283477L ^ var1), null),
-               new Bn(a<"b">(28791, 7337079037020658791L ^ var1), null),
-               new Bn(a<"b">(2757, 6370556409651504857L ^ var1), null),
-               new Bn(a<"b">(31133, 6997635506893936007L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qE.class

@@ -28,22 +28,22 @@ public class Zc extends Z2<O7> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"q">(2398, 4614022992167264946L ^ var1),
+            "direction-badge",
             List.of(
-               new rr(a<"q">(8328, 7601471116016601963L ^ var1), new lR(f9.g, null, false), false),
-               new rr(a<"q">(29685, 361515426437535774L ^ var1), new lR(f9.q, null, false), false),
-               new rr(a<"q">(3145, 8469449598537689004L ^ var1), new lR(f9.q, null, false), false),
-               new rr(a<"q">(21460, 1792600906819057721L ^ var1), new lR(f9.B, a<"q">(10184, 5698206584655367201L ^ var1), false), false)
+               new rr("angle", new lR(f9.g, null, false), false),
+               new rr("selected", new lR(f9.q, null, false), false),
+               new rr("small", new lR(f9.q, null, false), false),
+               new rr("tint", new lR(f9.B, "Color", false), false)
             ),
             List.of(
-               new Bn(a<"q">(21245, 144269303821875482L ^ var1), null),
-               new Bn(a<"q">(28698, 8921342027712338940L ^ var1), null),
-               new Bn(a<"q">(13910, 7863975617924423095L ^ var1), null),
-               new Bn(a<"q">(22192, 6904903220960083284L ^ var1), null),
-               new Bn(a<"q">(7398, 8465302617059751684L ^ var1), null),
-               new Bn(a<"q">(17314, 3320740855724681288L ^ var1), null),
-               new Bn(a<"q">(24616, 5000496662695414728L ^ var1), null),
-               new Bn(a<"q">(4060, 6947934775563936820L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          O7.class

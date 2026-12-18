@@ -38,10 +38,10 @@ public class _K extends _A<CPw> {
       long var4 = ((long)var1 << 48 | (long)var2 << 32 >>> 16 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new QR(
-            a<"j">(18253, 8857718799879380536L ^ var4),
+            "Bounds",
             List.of(
-               new FC(a<"j">(16037, 4305026127552931793L ^ var4), new lR(b<"Í">(-7749484724044986338L, var4), null, false)),
-               new FC(a<"j">(20148, 4365482598388963267L ^ var4), new lR(b<"Í">(-7749484724044986338L, var4), null, false)),
+               new FC("height", new lR(b<"Í">(-7749484724044986338L, var4), null, false)),
+               new FC("width", new lR(b<"Í">(-7749484724044986338L, var4), null, false)),
                new FC("x", new lR(b<"Í">(-7749484724044986338L, var4), null, false)),
                new FC("y", new lR(b<"Í">(-7749484724044986338L, var4), null, false))
             ),

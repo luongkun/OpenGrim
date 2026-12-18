@@ -38,7 +38,7 @@ class fe<K, V> {
       var1 = a ^ var1;
       super();
       this.o = new MapMaker().weakKeys().weakValues().makeMap();
-      this.J = new CJK[a<"z">(18913, 7909995969098483231L ^ var1)];
+      this.J = new CJK[512];
       this.U = var3;
    }
 

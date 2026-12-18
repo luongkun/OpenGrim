@@ -43,19 +43,19 @@ public class _h extends _A<nB> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"i">(31784, 305698966397848097L ^ var1),
+            "EspPiece",
             List.of(
-               new FC(a<"i">(9716, 7413783063707636723L ^ var1), new lR(b<"F">(-3113147405484571549L, var1), null, false)),
-               new FC(a<"i">(4194, 8482587853491136104L ^ var1), new lR(b<"F">(-3112769727108624922L, var1), null, false)),
-               new FC(a<"i">(17597, 2957070123507200691L ^ var1), new lR(b<"F">(-3113147405484571549L, var1), null, false)),
-               new FC(a<"i">(29103, 3843375639951738793L ^ var1), new lR(b<"F">(-3112751376835696636L, var1), null, false)),
-               new FC(a<"i">(22274, 3256137534728675591L ^ var1), new lR(b<"F">(-3112769727108624922L, var1), null, false)),
-               new FC(a<"i">(4571, 3725556822751143891L ^ var1), new lR(b<"F">(-3112751376835696636L, var1), null, false)),
-               new FC(a<"i">(32501, 7225776163748579578L ^ var1), new lR(b<"F">(-3113331317167937206L, var1), null, false)),
-               new FC(a<"i">(32483, 8082676998680774894L ^ var1), new lR(b<"F">(-3113147405484571549L, var1), null, false)),
-               new FC(a<"i">(19062, 3913223875568155773L ^ var1), new lR(b<"F">(-3112769727108624922L, var1), null, false))
+               new FC("anchor", new lR(b<"F">(-3113147405484571549L, var1), null, false)),
+               new FC("bar", new lR(b<"F">(-3112769727108624922L, var1), null, false)),
+               new FC("id", new lR(b<"F">(-3113147405484571549L, var1), null, false)),
+               new FC("kind", new lR(b<"F">(-3112751376835696636L, var1), null, false)),
+               new FC("lying", new lR(b<"F">(-3112769727108624922L, var1), null, false)),
+               new FC("name", new lR(b<"F">(-3112751376835696636L, var1), null, false)),
+               new FC("scale", new lR(b<"F">(-3113331317167937206L, var1), null, false)),
+               new FC("side", new lR(b<"F">(-3113147405484571549L, var1), null, false)),
+               new FC("standing", new lR(b<"F">(-3112769727108624922L, var1), null, false))
             ),
-            List.of(a<"i">(20945, 781256144568494045L ^ var1))
+            List.of("esp-piece")
          ),
          nB.class
       );

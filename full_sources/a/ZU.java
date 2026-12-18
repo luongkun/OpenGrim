@@ -28,21 +28,21 @@ public class ZU extends Z2<qP> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"e">(13266, 253385653779113933L ^ var1),
+            "radar-scope",
             List.of(
-               new rr(a<"e">(15386, 7664681096413620224L ^ var1), new lR(f9.g, null, false), false),
-               new rr(a<"e">(20078, 8565972250021845618L ^ var1), new lR(f9.q, null, false), false)
+               new rr("heading", new lR(f9.g, null, false), false),
+               new rr("selected", new lR(f9.q, null, false), false)
             ),
             List.of(
-               new Bn(a<"e">(20232, 2264791208181029661L ^ var1), null),
-               new Bn(a<"e">(30422, 5306038951320150733L ^ var1), null),
-               new Bn(a<"e">(28227, 7230864220216425053L ^ var1), null),
-               new Bn(a<"e">(8944, 3146416130711795437L ^ var1), null),
-               new Bn(a<"e">(21584, 581362158924349513L ^ var1), null),
-               new Bn(a<"e">(28180, 4839354841428261388L ^ var1), null),
-               new Bn(a<"e">(18940, 7885234710686522859L ^ var1), null),
-               new Bn(a<"e">(23460, 2274413920334434224L ^ var1), null),
-               new Bn(a<"e">(19330, 4233322576115359636L ^ var1), new lR(f9.K, null, false))
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null),
+               new Bn("zoom", new lR(f9.K, null, false))
             )
          ),
          qP.class

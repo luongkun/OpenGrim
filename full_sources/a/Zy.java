@@ -28,22 +28,22 @@ public class Zy extends Z2<Od> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"w">(19148, 6758195099624912920L ^ var1),
+            "countdown-ring",
             List.of(
-               new rr(a<"w">(20638, 617293434491085384L ^ var1), new lR(f9.g, null, false), false),
-               new rr(a<"w">(31736, 1647977431030761775L ^ var1), new lR(f9.q, null, false), false),
-               new rr(a<"w">(16095, 6323584274718575626L ^ var1), new lR(f9.g, null, false), false),
-               new rr(a<"w">(8139, 6160622266099199248L ^ var1), new lR(f9.B, a<"w">(27416, 1131274922643855817L ^ var1), false), false)
+               new rr("elapsed", new lR(f9.g, null, false), false),
+               new rr("selected", new lR(f9.q, null, false), false),
+               new rr("shown", new lR(f9.g, null, false), false),
+               new rr("tint", new lR(f9.B, "Color", false), false)
             ),
             List.of(
-               new Bn(a<"w">(13687, 5902441072760801199L ^ var1), null),
-               new Bn(a<"w">(12772, 7313114877515219774L ^ var1), null),
-               new Bn(a<"w">(5676, 4057817965254108402L ^ var1), null),
-               new Bn(a<"w">(18034, 3713508583344485538L ^ var1), null),
-               new Bn(a<"w">(29604, 1120998674602754429L ^ var1), null),
-               new Bn(a<"w">(20918, 3991320177979990889L ^ var1), null),
-               new Bn(a<"w">(16262, 3233987231043669339L ^ var1), null),
-               new Bn(a<"w">(13414, 2290658098770200250L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          Od.class

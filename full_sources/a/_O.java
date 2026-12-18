@@ -38,12 +38,12 @@ public class _O extends _A<ms> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"b">(24745, 4022686853382402497L ^ var1),
+            "SwingCurve",
             List.of(
-               new FC(a<"b">(28763, 7327960191268544823L ^ var1), new lR(b<"ë">(8409808057980242101L, var1), null, false)),
-               new FC(a<"b">(30360, 9108352147252045814L ^ var1), new lR(b<"ë">(8409808057980242101L, var1), null, false)),
-               new FC(a<"b">(12001, 4110759443079839628L ^ var1), new lR(b<"ë">(8409808057980242101L, var1), null, false)),
-               new FC(a<"b">(14693, 5106585722519791626L ^ var1), new lR(b<"ë">(8409808057980242101L, var1), null, false))
+               new FC("endX", new lR(b<"ë">(8409808057980242101L, var1), null, false)),
+               new FC("endY", new lR(b<"ë">(8409808057980242101L, var1), null, false)),
+               new FC("startX", new lR(b<"ë">(8409808057980242101L, var1), null, false)),
+               new FC("startY", new lR(b<"ë">(8409808057980242101L, var1), null, false))
             ),
             List.of()
          ),

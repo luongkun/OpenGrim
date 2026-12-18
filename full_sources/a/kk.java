@@ -34,20 +34,20 @@ public class kk extends Z2<qf> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"p">(9869, 8962869420786660689L ^ var1),
+            "fold",
             List.of(
-               new rr(a<"p">(11610, 3316401927180729989L ^ var1), new lR(b<"µ">(-3657303284517083218L, var1), null, false), false),
-               new rr(a<"p">(28802, 1692547454278984543L ^ var1), new lR(b<"µ">(-3657303284517083218L, var1), null, false), false)
+               new rr("open", new lR(b<"µ">(-3657303284517083218L, var1), null, false), false),
+               new rr("selected", new lR(b<"µ">(-3657303284517083218L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"p">(30106, 1479920444742821443L ^ var1), null),
-               new Bn(a<"p">(19081, 6023111641832708440L ^ var1), null),
-               new Bn(a<"p">(12772, 4542445677105095231L ^ var1), null),
-               new Bn(a<"p">(3449, 2854002123252506273L ^ var1), null),
-               new Bn(a<"p">(23276, 8915520534501542198L ^ var1), null),
-               new Bn(a<"p">(30648, 7547582204197528680L ^ var1), null),
-               new Bn(a<"p">(24560, 2462233563029425198L ^ var1), null),
-               new Bn(a<"p">(18926, 4066318542551865916L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qf.class

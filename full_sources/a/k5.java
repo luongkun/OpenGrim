@@ -34,28 +34,28 @@ public class k5 extends Z2<ID> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"m">(27001, 4919702803196659185L ^ var1),
+            "popup",
             List.of(
-               new rr(a<"m">(25324, 2691710061034622565L ^ var1), new lR(b<"Z">(1881756648775083512L, var1), null, false), false),
-               new rr(a<"m">(31655, 7780625083183126311L ^ var1), new lR(b<"Z">(1881756648775083512L, var1), null, false), false),
-               new rr(a<"m">(32628, 4851457892516123630L ^ var1), new lR(b<"Z">(1881756648775083512L, var1), null, false), false),
-               new rr(a<"m">(21581, 1737838645285320896L ^ var1), new lR(b<"Z">(1881756648775083512L, var1), null, false), false),
-               new rr(a<"m">(17741, 5301651948943174081L ^ var1), new lR(b<"Z">(1881756648775083512L, var1), null, false), false),
-               new rr(a<"m">(1573, 1520754435225922222L ^ var1), new lR(b<"Z">(1881756648775083512L, var1), null, false), false),
-               new rr(a<"m">(17857, 5293833831799023941L ^ var1), new lR(b<"Z">(1881756648775083512L, var1), null, false), false),
-               new rr(a<"m">(21748, 764186114014115957L ^ var1), new lR(b<"Z">(1881756648775083512L, var1), null, false), false),
-               new rr(a<"m">(18676, 2323879348852450413L ^ var1), new lR(b<"Z">(1881756648775083512L, var1), null, false), false)
+               new rr("anchored", new lR(b<"Z">(1881756648775083512L, var1), null, false), false),
+               new rr("clamped", new lR(b<"Z">(1881756648775083512L, var1), null, false), false),
+               new rr("contained", new lR(b<"Z">(1881756648775083512L, var1), null, false), false),
+               new rr("crosses", new lR(b<"Z">(1881756648775083512L, var1), null, false), false),
+               new rr("fromAnchor", new lR(b<"Z">(1881756648775083512L, var1), null, false), false),
+               new rr("modal", new lR(b<"Z">(1881756648775083512L, var1), null, false), false),
+               new rr("movable", new lR(b<"Z">(1881756648775083512L, var1), null, false), false),
+               new rr("selected", new lR(b<"Z">(1881756648775083512L, var1), null, false), false),
+               new rr("stays", new lR(b<"Z">(1881756648775083512L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"m">(13921, 3187783127778237177L ^ var1), null),
-               new Bn(a<"m">(1041, 7779012298076104859L ^ var1), null),
-               new Bn(a<"m">(17111, 6833977959748103760L ^ var1), null),
-               new Bn(a<"m">(20453, 1023091859013624682L ^ var1), null),
-               new Bn(a<"m">(15925, 6345519759936230070L ^ var1), null),
-               new Bn(a<"m">(28325, 1828843078359597600L ^ var1), null),
-               new Bn(a<"m">(4058, 4470918964733453140L ^ var1), null),
-               new Bn(a<"m">(17675, 6417681087165753737L ^ var1), null),
-               new Bn(a<"m">(11236, 3975319118936639330L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("dismiss", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          ID.class

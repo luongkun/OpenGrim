@@ -34,37 +34,37 @@ public class XC extends PC<iW> {
       long var4 = ((long)var1 << 48 | (long)var2 << 32 >>> 16 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new ma(
-            a<"s">(21925, 336502957489728874L ^ var4),
+            "item-list-picker",
             List.of(
-               new CNr(a<"s">(19412, 4375969360735449856L ^ var4), new lR(b<"K">(-4277001266641841411L, var4), null, false), true),
-               new CNr(a<"s">(11506, 3590032247790851131L ^ var4), new lR(b<"K">(-4276710984227655647L, var4), null, false), true),
+               new CNr("editing", new lR(b<"K">(-4277001266641841411L, var4), null, false), true),
+               new CNr("empty", new lR(b<"K">(-4276710984227655647L, var4), null, false), true),
                new CNr(
-                  a<"s">(6558, 152968869371044168L ^ var4),
-                  new lR(b<"K">(-4277213013116262520L, var4), a<"s">(22490, 8632523414117527320L ^ var4), false),
+                  "entries",
+                  new lR(b<"K">(-4277213013116262520L, var4), "SettingEntry", false),
                   false
                ),
-               new CNr(a<"s">(20176, 4472968484477285904L ^ var4), new lR(b<"K">(-4277024897782205636L, var4), null, false), true),
-               new CNr(a<"s">(22313, 5692093475318738940L ^ var4), new lR(b<"K">(-4277001266641841411L, var4), null, false), true),
-               new CNr(a<"s">(6270, 4727916822831521974L ^ var4), new lR(b<"K">(-4277001266641841411L, var4), null, false), true),
-               new CNr(a<"s">(21851, 4836292931515166096L ^ var4), new lR(b<"K">(-4277911575823628279L, var4), null, false), true),
-               new CNr(a<"s">(3103, 9094309335262754014L ^ var4), new lR(b<"K">(-4277024897782205636L, var4), null, false), true),
-               new CNr(a<"s">(25084, 6110365972742281515L ^ var4), new lR(b<"K">(-4276710984227655647L, var4), null, false), true),
-               new CNr(a<"s">(8759, 170204471221345012L ^ var4), new lR(b<"K">(-4277024897782205636L, var4), null, false), true)
+               new CNr("firstWidth", new lR(b<"K">(-4277024897782205636L, var4), null, false), true),
+               new CNr("placement", new lR(b<"K">(-4277001266641841411L, var4), null, false), true),
+               new CNr("rewind", new lR(b<"K">(-4277001266641841411L, var4), null, false), true),
+               new CNr("search", new lR(b<"K">(-4277911575823628279L, var4), null, false), true),
+               new CNr("secondWidth", new lR(b<"K">(-4277024897782205636L, var4), null, false), true),
+               new CNr("sortable", new lR(b<"K">(-4276710984227655647L, var4), null, false), true),
+               new CNr("width", new lR(b<"K">(-4277024897782205636L, var4), null, false), true)
             ),
             List.of(
-               new Fn(a<"s">(15258, 5843766642426331984L ^ var4), List.of()),
-               new Fn(a<"s">(8580, 926787005605108042L ^ var4), List.of()),
-               new Fn(a<"s">(192, 1895341992799041541L ^ var4), List.of(new lR(b<"K">(-4277001266641841411L, var4), null, false))),
-               new Fn(a<"s">(31512, 6545093883666531292L ^ var4), List.of(new lR(b<"K">(-4277001266641841411L, var4), null, false))),
-               new Fn(a<"s">(5896, 1790019135600848837L ^ var4), List.of(new lR(b<"K">(-4277911575823628279L, var4), null, false))),
+               new Fn("addItem", List.of()),
+               new Fn("closeEntry", List.of()),
+               new Fn("openAtPointer", List.of(new lR(b<"K">(-4277001266641841411L, var4), null, false))),
+               new Fn("openEntry", List.of(new lR(b<"K">(-4277001266641841411L, var4), null, false))),
+               new Fn("searchFor", List.of(new lR(b<"K">(-4277911575823628279L, var4), null, false))),
                new Fn(
-                  a<"s">(24969, 8801863914202110286L ^ var4),
-                  List.of(new lR(b<"K">(-4275475457602279123L, var4), a<"s">(32320, 3248556789674968723L ^ var4), false))
+                  "sortItems",
+                  List.of(new lR(b<"K">(-4275475457602279123L, var4), "Reorder", false))
                )
             ),
             List.of(
-               new eg(a<"s">(12729, 5841089312025725301L ^ var4), a<"s">(32695, 5370961800588822385L ^ var4)),
-               new eg(a<"s">(16305, 5318383866898401123L ^ var4), a<"s">(32695, 5370961800588822385L ^ var4))
+               new eg("first", "feature-window"),
+               new eg("second", "feature-window")
             )
          ),
          iW.class

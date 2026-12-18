@@ -34,24 +34,24 @@ public class kl extends Z2<Iv> {
       long var4 = ((long)var1 << 32 | (long)var2 << 48 >>> 32 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new C7(
-            a<"m">(12025, 3785527749010213633L ^ var4),
+            "box",
             List.of(
                new rr(
-                  a<"m">(462, 3656288433662387263L ^ var4),
-                  new lR(b<"ß">(-1088792103819355288L, var4), a<"m">(18180, 6793536767132869363L ^ var4), true),
+                  "paint",
+                  new lR(b<"ß">(-1088792103819355288L, var4), "Tint", true),
                   false
                ),
-               new rr(a<"m">(24988, 6957362196754072678L ^ var4), new lR(b<"ß">(-1089740291567014220L, var4), null, false), false)
+               new rr("selected", new lR(b<"ß">(-1089740291567014220L, var4), null, false), false)
             ),
             List.of(
-               new Bn(a<"m">(25207, 6975718382983284610L ^ var4), null),
-               new Bn(a<"m">(28893, 1946146146393888038L ^ var4), null),
-               new Bn(a<"m">(7963, 4186991795193707247L ^ var4), null),
-               new Bn(a<"m">(22180, 5249390079224099668L ^ var4), null),
-               new Bn(a<"m">(8883, 3136839111023314753L ^ var4), null),
-               new Bn(a<"m">(13498, 9041303998676357443L ^ var4), null),
-               new Bn(a<"m">(22455, 2296804509804573249L ^ var4), null),
-               new Bn(a<"m">(24330, 1534689155351427833L ^ var4), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          Iv.class

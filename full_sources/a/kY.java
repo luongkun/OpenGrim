@@ -34,23 +34,23 @@ public class kY extends Z2<IJ> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"r">(4504, 4019964037228849537L ^ var1),
+            "place",
             List.of(
-               new rr(a<"r">(337, 8456190104786991434L ^ var1), new lR(b<"r">(-8773555376837768553L, var1), null, false), false),
-               new rr(a<"r">(1696, 8774238670897217201L ^ var1), new lR(b<"r">(-8774457478874746254L, var1), null, false), false),
-               new rr(a<"r">(5979, 6176281001690722117L ^ var1), new lR(b<"r">(-8773555376837768553L, var1), null, false), false),
+               new rr("height", new lR(b<"r">(-8773555376837768553L, var1), null, false), false),
+               new rr("selected", new lR(b<"r">(-8774457478874746254L, var1), null, false), false),
+               new rr("width", new lR(b<"r">(-8773555376837768553L, var1), null, false), false),
                new rr("x", new lR(b<"r">(-8773555376837768553L, var1), null, false), false),
                new rr("y", new lR(b<"r">(-8773555376837768553L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"r">(9028, 540810288279313246L ^ var1), null),
-               new Bn(a<"r">(14151, 8381084950878834522L ^ var1), null),
-               new Bn(a<"r">(14430, 2005343166143086657L ^ var1), null),
-               new Bn(a<"r">(26794, 3249062128958705848L ^ var1), null),
-               new Bn(a<"r">(1393, 5455359038213750121L ^ var1), null),
-               new Bn(a<"r">(18364, 8731789887953420204L ^ var1), null),
-               new Bn(a<"r">(6853, 8673705446040822489L ^ var1), null),
-               new Bn(a<"r">(28088, 1032985369737860523L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          IJ.class

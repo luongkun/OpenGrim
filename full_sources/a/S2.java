@@ -58,64 +58,64 @@ public class S2 extends _A<Gs> {
 
    private S2(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"u">(30147, 3488287818807775833L ^ var1);
+      String var10003 = "SettingHotkey";
       FC[] var10004 = new FC[23];
-      var10004[0] = new FC(a<"u">(528, 7615034543547245957L ^ var1), new lR(d<"T">(-3642735620294195423L, var1), null, false));
-      var10004[1] = new FC(a<"u">(5766, 5589027510834065680L ^ var1), new lR(d<"T">(-3642135465294953104L, var1), null, false));
-      var10004[2] = new FC(a<"u">(26654, 4311996163559853977L ^ var1), new lR(d<"T">(-3642135465294953104L, var1), null, false));
-      var10004[3] = new FC(a<"u">(23886, 7395835261976001231L ^ var1), new lR(d<"T">(-3642182797876621225L, var1), null, false));
-      var10004[4] = new FC(a<"u">(2733, 8097278372546014515L ^ var1), new lR(d<"T">(-3642735620294195423L, var1), null, false));
-      var10004[5] = new FC(a<"u">(31298, 1484711294022393298L ^ var1), new lR(d<"T">(-3642135465294953104L, var1), null, false));
+      var10004[0] = new FC("arraylist", new lR(d<"T">(-3642735620294195423L, var1), null, false));
+      var10004[1] = new FC("choice", new lR(d<"T">(-3642135465294953104L, var1), null, false));
+      var10004[2] = new FC("group", new lR(d<"T">(-3642135465294953104L, var1), null, false));
+      var10004[3] = new FC("high", new lR(d<"T">(-3642182797876621225L, var1), null, false));
+      var10004[4] = new FC("hold", new lR(d<"T">(-3642735620294195423L, var1), null, false));
+      var10004[5] = new FC("id", new lR(d<"T">(-3642135465294953104L, var1), null, false));
       var10004[6] = new FC(
-         a<"u">(4140, 726436122789476275L ^ var1), new lR(d<"T">(-3642302360809170855L, var1), null, false)
+         "key", new lR(d<"T">(-3642302360809170855L, var1), null, false)
       );
       var10004[7] = new FC(
-         a<"u">(27871, 6698895769733696347L ^ var1), new lR(d<"T">(-3642735620294195423L, var1), null, false)
+         "keybinds", new lR(d<"T">(-3642735620294195423L, var1), null, false)
       );
       var10004[8] = new FC(
-         a<"u">(14080, 8851772344959389842L ^ var1), new lR(d<"T">(-3642302360809170855L, var1), null, false)
+         "kind", new lR(d<"T">(-3642302360809170855L, var1), null, false)
       );
       var10004[9] = new FC(
-         a<"u">(17009, 4349663536483509734L ^ var1), new lR(d<"T">(-3642302360809170855L, var1), null, false)
+         "label", new lR(d<"T">(-3642302360809170855L, var1), null, false)
       );
       var10004[10] = new FC(
-         a<"u">(24335, 8791664180060928140L ^ var1), new lR(d<"T">(-3642735620294195423L, var1), null, false)
+         "listening", new lR(d<"T">(-3642735620294195423L, var1), null, false)
       );
       var10004[11] = new FC(
-         a<"u">(29530, 6725138590634513603L ^ var1), new lR(d<"T">(-3642182797876621225L, var1), null, false)
+         "low", new lR(d<"T">(-3642182797876621225L, var1), null, false)
       );
       var10004[12] = new FC(
-         a<"u">(5468, 3790469919565148877L ^ var1), new lR(d<"T">(-3642182797876621225L, var1), null, false)
+         "max", new lR(d<"T">(-3642182797876621225L, var1), null, false)
       );
       var10004[13] = new FC(
-         a<"u">(31730, 2440117680688995439L ^ var1), new lR(d<"T">(-3642182797876621225L, var1), null, false)
+         "min", new lR(d<"T">(-3642182797876621225L, var1), null, false)
       );
       var10004[14] = new FC(
-         a<"u">(1952, 9214857244988203045L ^ var1), new lR(d<"T">(-3642302360809170855L, var1), null, false)
+         "modeName", new lR(d<"T">(-3642302360809170855L, var1), null, false)
       );
       var10004[15] = new FC(
-         a<"u">(17483, 6618950825181094867L ^ var1), new lR(d<"T">(-3642302360809170855L, var1), null, false)
+         "name", new lR(d<"T">(-3642302360809170855L, var1), null, false)
       );
       var10004[16] = new FC(
-         a<"u">(29600, 1296606196656215092L ^ var1), new lR(d<"T">(-3642735620294195423L, var1), null, false)
+         "on", new lR(d<"T">(-3642735620294195423L, var1), null, false)
       );
       var10004[17] = new FC(
-         a<"u">(3140, 6543333344027012055L ^ var1), new lR(d<"T">(-3642302360809170855L, var1), null, false)
+         "shown", new lR(d<"T">(-3642302360809170855L, var1), null, false)
       );
       var10004[18] = new FC(
-         a<"u">(25276, 2130745208093213984L ^ var1), new lR(d<"T">(-3642302360809170855L, var1), null, false)
+         "shownName", new lR(d<"T">(-3642302360809170855L, var1), null, false)
       );
       var10004[19] = new FC(
-         a<"u">(25569, 5112707240675968097L ^ var1), new lR(d<"T">(-3642182797876621225L, var1), null, false)
+         "step", new lR(d<"T">(-3642182797876621225L, var1), null, false)
       );
       var10004[20] = new FC(
-         a<"u">(10418, 7134837957622452009L ^ var1), new lR(d<"T">(-3642182797876621225L, var1), null, false)
+         "value", new lR(d<"T">(-3642182797876621225L, var1), null, false)
       );
       var10004[21] = new FC(
-         a<"u">(2656, 1122051015879716326L ^ var1), new lR(d<"T">(-3642302360809170855L, var1), null, false)
+         "valueName", new lR(d<"T">(-3642302360809170855L, var1), null, false)
       );
       var10004[22] = new FC(
-         a<"u">(30006, 1166841388506124980L ^ var1), new lR(d<"T">(-3642735620294195423L, var1), null, false)
+         "visible", new lR(d<"T">(-3642735620294195423L, var1), null, false)
       );
       super(new QR(var10003, List.of(var10004), List.of()), Gs.class);
    }

@@ -28,18 +28,18 @@ public class Pi extends PC<w> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"e">(23600, 665539808104678921L ^ var1),
+            "chunk-card",
             List.of(
-               new CNr(a<"e">(17141, 3686047663006783690L ^ var1), new lR(f9.K, null, false), true),
-               new CNr(a<"e">(23139, 2685162107431813202L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"e">(21451, 5012286545325197811L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"e">(32128, 1689781429230774195L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"e">(21470, 4103512072447855076L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"e">(10006, 970025198407548205L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"e">(30976, 1982815296524428094L ^ var1), new lR(f9.c, a<"e">(30984, 2383988265621332794L ^ var1), false), false),
-               new CNr(a<"e">(14008, 1143674416458493060L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"e">(23417, 3389326027959959881L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"e">(27872, 3615196788814001885L ^ var1), new lR(f9.U, null, false), true)
+               new CNr("confidence", new lR(f9.K, null, false), true),
+               new CNr("depth", new lR(f9.U, null, false), true),
+               new CNr("distance", new lR(f9.U, null, false), true),
+               new CNr("facing", new lR(f9.U, null, false), true),
+               new CNr("icon", new lR(f9.U, null, false), true),
+               new CNr("landed", new lR(f9.q, null, false), true),
+               new CNr("lines", new lR(f9.c, "ChunkLine", false), false),
+               new CNr("more", new lR(f9.U, null, false), true),
+               new CNr("points", new lR(f9.U, null, false), true),
+               new CNr("title", new lR(f9.U, null, false), true)
             ),
             List.of(),
             List.of()

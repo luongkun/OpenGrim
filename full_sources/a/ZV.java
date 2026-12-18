@@ -34,17 +34,17 @@ public class ZV extends Z2<qv> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"d">(2916, 8362295795845849587L ^ var1),
-            List.of(new rr(a<"d">(17433, 852637199924866693L ^ var1), new lR(b<"K">(3778801230487531475L, var1), null, false), false)),
+            "schematic-gizmo",
+            List.of(new rr("selected", new lR(b<"K">(3778801230487531475L, var1), null, false), false)),
             List.of(
-               new Bn(a<"d">(17465, 5250958813925060264L ^ var1), null),
-               new Bn(a<"d">(17277, 605618779241392617L ^ var1), null),
-               new Bn(a<"d">(10732, 5954135060239238009L ^ var1), null),
-               new Bn(a<"d">(31038, 741059569868313516L ^ var1), null),
-               new Bn(a<"d">(20908, 8823982290150341425L ^ var1), null),
-               new Bn(a<"d">(5540, 5189636023105814324L ^ var1), null),
-               new Bn(a<"d">(1171, 5161081222908669440L ^ var1), null),
-               new Bn(a<"d">(14872, 8468219658577825934L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qv.class

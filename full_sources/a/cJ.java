@@ -1869,7 +1869,7 @@ public class cJ {
       }
 
       try {
-         c<"ã">(var8, (boolean)b<"k">(3090, 7405607133231375149L ^ var6), 7930043203893702092L, var6);
+         c<"ã">(var8, (boolean)1, 7930043203893702092L, var6);
          if (var4 < 0) {
             return;
          }

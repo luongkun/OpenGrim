@@ -28,16 +28,16 @@ public class Ps extends PC<Jq> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"e">(8323, 8799822454660558523L ^ var1),
+            "prediction-label",
             List.of(
-               new CNr(a<"e">(7544, 9056730721155896133L ^ var1), new lR(f9.c, a<"e">(364, 8059628056958881631L ^ var1), false), false),
-               new CNr(a<"e">(23282, 1203833674935080139L ^ var1), new lR(f9.B, a<"e">(7318, 1056251843416806057L ^ var1), true), true),
-               new CNr(a<"e">(7739, 2207516220904493061L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"e">(13322, 3532157834557717048L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"e">(19577, 9012693566758289989L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"e">(28212, 8585468757773950990L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"e">(5781, 1765409975068350629L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"e">(9066, 240377787529456977L ^ var1), new lR(f9.q, null, false), true)
+               new CNr("effects", new lR(f9.c, "PredictionEffect", false), false),
+               new CNr("look", new lR(f9.B, "ItemLook", true), true),
+               new CNr("name", new lR(f9.U, null, false), true),
+               new CNr("owned", new lR(f9.q, null, false), true),
+               new CNr("owner", new lR(f9.U, null, false), true),
+               new CNr("seconds", new lR(f9.g, null, false), true),
+               new CNr("thrower", new lR(f9.U, null, false), true),
+               new CNr("timed", new lR(f9.q, null, false), true)
             ),
             List.of(),
             List.of()

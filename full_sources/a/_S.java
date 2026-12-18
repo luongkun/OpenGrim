@@ -39,13 +39,13 @@ public class _S extends _A<f6> {
       var1 = b ^ var1;
       super(
          new QR(
-            a<"p">(24321, 4248478723540263012L ^ var1),
+            "ProfileChoice",
             List.of(
-               new FC(a<"p">(15275, 8430066101688747213L ^ var1), new lR(b<"Ò">(-3821097308349526193L, var1), null, false)),
-               new FC(a<"p">(24377, 3729439207978541149L ^ var1), new lR(b<"Ò">(-3819528799069578156L, var1), null, false)),
-               new FC(a<"p">(9761, 5102292993766283590L ^ var1), new lR(b<"Ò">(-3819528799069578156L, var1), null, false)),
-               new FC(a<"p">(6858, 6050840866667128234L ^ var1), new lR(b<"Ò">(-3821264311354573212L, var1), a<"p">(6486, 111704732820235831L ^ var1), false)),
-               new FC(a<"p">(20291, 627373749958979617L ^ var1), new lR(b<"Ò">(-3819528799069578156L, var1), null, false))
+               new FC("id", new lR(b<"Ò">(-3821097308349526193L, var1), null, false)),
+               new FC("modes", new lR(b<"Ò">(-3819528799069578156L, var1), null, false)),
+               new FC("name", new lR(b<"Ò">(-3819528799069578156L, var1), null, false)),
+               new FC("picks", new lR(b<"Ò">(-3821264311354573212L, var1), "ProfilePick", false)),
+               new FC("value", new lR(b<"Ò">(-3819528799069578156L, var1), null, false))
             ),
             List.of()
          ),

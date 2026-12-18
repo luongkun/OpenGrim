@@ -34,27 +34,27 @@ public class kE extends Z2<qU> {
       long var4 = ((long)var1 << 32 | (long)var2 << 48 >>> 32 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new C7(
-            a<"p">(30293, 1849584887339330056L ^ var4),
+            "gradient-stop",
             List.of(
                new rr(
-                  a<"p">(8475, 515484718621556046L ^ var4),
-                  new lR(b<"B">(-7085448494576893293L, var4), a<"p">(25943, 8440079098359691525L ^ var4), false),
+                  "color",
+                  new lR(b<"B">(-7085448494576893293L, var4), "Color", false),
                   false
                ),
-               new rr(a<"p">(1543, 1688562832259242583L ^ var4), new lR(b<"B">(-7087095759174481937L, var4), null, false), false),
-               new rr(a<"p">(6091, 1166640706770226067L ^ var4), new lR(b<"B">(-7086760500537823770L, var4), null, false), false)
+               new rr("position", new lR(b<"B">(-7087095759174481937L, var4), null, false), false),
+               new rr("selected", new lR(b<"B">(-7086760500537823770L, var4), null, false), false)
             ),
             List.of(
-               new Bn(a<"p">(27544, 797426054136281028L ^ var4), null),
-               new Bn(a<"p">(17965, 6561655715156892281L ^ var4), null),
-               new Bn(a<"p">(8713, 8570811449205784152L ^ var4), null),
-               new Bn(a<"p">(29021, 742990628590726410L ^ var4), null),
-               new Bn(a<"p">(12906, 4244749041461063217L ^ var4), null),
-               new Bn(a<"p">(13430, 3000096059225565224L ^ var4), null),
-               new Bn(a<"p">(9042, 8088232255975587585L ^ var4), null),
-               new Bn(a<"p">(6504, 7056628532847723825L ^ var4), null),
-               new Bn(a<"p">(2278, 5621784476355876028L ^ var4), new lR(b<"B">(-7087095759174481937L, var4), null, false)),
-               new Bn(a<"p">(11066, 330124075442370405L ^ var4), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("grab", null),
+               new Bn("middle-press", null),
+               new Bn("move", new lR(b<"B">(-7087095759174481937L, var4), null, false)),
+               new Bn("press", null)
             )
          ),
          qU.class

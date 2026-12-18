@@ -35,8 +35,8 @@ public class _s extends _A<CFV> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"x">(22858, 3567008838807376425L ^ var1),
-            List.of(new FC(a<"x">(15029, 230823493047693783L ^ var1), new lR(b<"é">(-384413038080982806L, var1), null, false))),
+            "WindowHead",
+            List.of(new FC("id", new lR(b<"é">(-384413038080982806L, var1), null, false))),
             List.of()
          ),
          CFV.class

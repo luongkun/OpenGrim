@@ -34,16 +34,16 @@ public class XE extends PC<CN9> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"o">(6422, 4472050817331447051L ^ var1),
+            "island-friend",
             List.of(
-               new CNr(a<"o">(27148, 3252652851009304094L ^ var1), new lR(f9.B, a<"o">(15671, 8848036859723768110L ^ var1), true), true),
-               new CNr(a<"o">(18552, 4563502766036456548L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"o">(13640, 2006943345987774806L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"o">(29982, 3974902413019752710L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"o">(25033, 2218505775118237146L ^ var1), new lR(f9.B, a<"o">(30271, 143552351408466478L ^ var1), false), true),
-               new CNr(a<"o">(17225, 5060761289702514515L ^ var1), new lR(f9.q, null, false), true)
+               new CNr("account", new lR(f9.B, "WebsiteAccount", true), true),
+               new CNr("extended", new lR(f9.q, null, false), true),
+               new CNr("incoming", new lR(f9.q, null, false), true),
+               new CNr("selected", new lR(f9.q, null, false), true),
+               new CNr("shape", new lR(f9.B, "IslandShape", false), true),
+               new CNr("small", new lR(f9.q, null, false), true)
             ),
-            List.of(new Fn(a<"o">(24695, 2124104234026712168L ^ var1), List.of()), new Fn(a<"o">(676, 2335075039882796735L ^ var1), List.of())),
+            List.of(new Fn("accept", List.of()), new Fn("decline", List.of())),
             List.of()
          ),
          CN9.class

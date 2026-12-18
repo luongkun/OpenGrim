@@ -28,10 +28,10 @@ public class PG extends PC<CNn> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"a">(8451, 4272451537288017291L ^ var1),
+            "island-name",
             List.of(
-               new CNr(a<"a">(339, 529394045245494745L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"a">(2877, 2268891340947955638L ^ var1), new lR(f9.q, null, false), true)
+               new CNr("selected", new lR(f9.q, null, false), true),
+               new CNr("small", new lR(f9.q, null, false), true)
             ),
             List.of(),
             List.of()

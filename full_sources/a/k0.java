@@ -34,25 +34,25 @@ public class k0 extends Z2<q5> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"y">(17318, 8884079125673749693L ^ var1),
+            "swatch",
             List.of(
-               new rr(a<"y">(18323, 6162047861242931335L ^ var1), new lR(b<"K">(7501954981773184445L, var1), null, false), false),
+               new rr("checkered", new lR(b<"K">(7501954981773184445L, var1), null, false), false),
                new rr(
-                  a<"y">(28994, 1196480944865156689L ^ var1),
-                  new lR(b<"K">(7498608130259119149L, var1), a<"y">(25017, 5798260359090769580L ^ var1), false),
+                  "color",
+                  new lR(b<"K">(7498608130259119149L, var1), "Color", false),
                   false
                ),
-               new rr(a<"y">(25266, 6363477258880552362L ^ var1), new lR(b<"K">(7501954981773184445L, var1), null, false), false)
+               new rr("selected", new lR(b<"K">(7501954981773184445L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"y">(30092, 5824142397507213974L ^ var1), null),
-               new Bn(a<"y">(16873, 6816050622334119673L ^ var1), null),
-               new Bn(a<"y">(16536, 8128442243586862986L ^ var1), null),
-               new Bn(a<"y">(356, 8343052177153683061L ^ var1), null),
-               new Bn(a<"y">(27012, 470177841232610963L ^ var1), null),
-               new Bn(a<"y">(15722, 2712571489977815676L ^ var1), null),
-               new Bn(a<"y">(27062, 8047654436512794283L ^ var1), null),
-               new Bn(a<"y">(19117, 221367590556116404L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          q5.class

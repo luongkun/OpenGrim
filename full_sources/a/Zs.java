@@ -34,25 +34,25 @@ public class Zs extends Z2<qH> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"z">(8431, 887487750384034706L ^ var1),
+            "account-picture",
             List.of(
-               new rr(a<"z">(27393, 4132804227038668923L ^ var1), new lR(b<"£">(-2799763267863100144L, var1), null, false), false),
-               new rr(a<"z">(21976, 1214429521449670314L ^ var1), new lR(b<"£">(-2800038556614669433L, var1), null, false), false),
+               new rr("name", new lR(b<"£">(-2799763267863100144L, var1), null, false), false),
+               new rr("selected", new lR(b<"£">(-2800038556614669433L, var1), null, false), false),
                new rr(
-                  a<"z">(11524, 8442304055166316156L ^ var1),
-                  new lR(b<"£">(-2798482027350792574L, var1), a<"z">(21879, 3736851185621849611L ^ var1), true),
+                  "source",
+                  new lR(b<"£">(-2798482027350792574L, var1), "Picture", true),
                   false
                )
             ),
             List.of(
-               new Bn(a<"z">(29242, 315241839446192452L ^ var1), null),
-               new Bn(a<"z">(5278, 1201491684998125547L ^ var1), null),
-               new Bn(a<"z">(15480, 9011583281171742476L ^ var1), null),
-               new Bn(a<"z">(1701, 2894352714449520082L ^ var1), null),
-               new Bn(a<"z">(4669, 9094636498046783814L ^ var1), null),
-               new Bn(a<"z">(31290, 714464287084869955L ^ var1), null),
-               new Bn(a<"z">(10720, 1603650722543708822L ^ var1), null),
-               new Bn(a<"z">(22655, 4899150993357789952L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qH.class

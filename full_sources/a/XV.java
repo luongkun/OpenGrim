@@ -34,22 +34,22 @@ public class XV extends PC<P5> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"i">(8433, 7875522626720704255L ^ var1),
+            "enchantment-field",
             List.of(
-               new CNr(a<"i">(26373, 131205963432059148L ^ var1), new lR(b<"d">(-5773425788784565285L, var1), null, false), true),
-               new CNr(a<"i">(28339, 2137033861594343614L ^ var1), new lR(b<"d">(-5773365550281336355L, var1), null, false), true),
-               new CNr(a<"i">(26233, 4243034148819361910L ^ var1), new lR(b<"d">(-5773425788784565285L, var1), null, false), true),
+               new CNr("enchantment", new lR(b<"d">(-5773425788784565285L, var1), null, false), true),
+               new CNr("suggesting", new lR(b<"d">(-5773365550281336355L, var1), null, false), true),
+               new CNr("suggestion", new lR(b<"d">(-5773425788784565285L, var1), null, false), true),
                new CNr(
-                  a<"i">(699, 4039587962588759227L ^ var1),
-                  new lR(b<"d">(-5771792392999340010L, var1), a<"i">(9157, 8216944706783651279L ^ var1), false),
+                  "suggestions",
+                  new lR(b<"d">(-5771792392999340010L, var1), "EnchantmentEntry", false),
                   false
                )
             ),
             List.of(
-               new Fn(a<"i">(27027, 2354794930104627099L ^ var1), List.of()),
-               new Fn(a<"i">(1099, 5794446602770154048L ^ var1), List.of(new lR(b<"d">(-5773425788784565285L, var1), null, false))),
-               new Fn(a<"i">(18727, 7233380539514179371L ^ var1), List.of()),
-               new Fn(a<"i">(26683, 2049183870768115258L ^ var1), List.of(new lR(b<"d">(-5773425788784565285L, var1), null, false)))
+               new Fn("blur", List.of()),
+               new Fn("choose", List.of(new lR(b<"d">(-5773425788784565285L, var1), null, false))),
+               new Fn("focus", List.of()),
+               new Fn("suggest", List.of(new lR(b<"d">(-5773425788784565285L, var1), null, false)))
             ),
             List.of()
          ),

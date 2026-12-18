@@ -28,17 +28,17 @@ public class X8 extends PC<dP> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"l">(32428, 8303514501289247655L ^ var1),
+            "target-card",
             List.of(
-               new CNr(a<"l">(23448, 4317845188481656465L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"l">(22148, 4517259691431799690L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"l">(16804, 6979757325979532459L ^ var1), new lR(f9.K, null, false), true),
-               new CNr(a<"l">(103, 2227893067339496813L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"l">(22114, 360188078664690529L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"l">(29972, 472846972435400729L ^ var1), new lR(f9.q, null, false), true)
+               new CNr("across", new lR(f9.g, null, false), true),
+               new CNr("down", new lR(f9.g, null, false), true),
+               new CNr("id", new lR(f9.K, null, false), true),
+               new CNr("on", new lR(f9.q, null, false), true),
+               new CNr("scale", new lR(f9.g, null, false), true),
+               new CNr("shown", new lR(f9.q, null, false), true)
             ),
             List.of(),
-            List.of(new eg(a<"l">(8496, 8313637824128539704L ^ var1), a<"l">(29203, 5160362188332666655L ^ var1)))
+            List.of(new eg("body", "target-body"))
          ),
          dP.class
       );

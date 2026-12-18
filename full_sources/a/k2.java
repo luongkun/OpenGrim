@@ -34,23 +34,23 @@ public class k2 extends Z2<qz> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"a">(30733, 6890293027815178165L ^ var1),
+            "text-swap",
             List.of(
-               new rr(a<"a">(8772, 3583801383379592690L ^ var1), new lR(b<"ÿ">(-4684581896645245074L, var1), null, false), false),
-               new rr(a<"a">(4213, 643601132101621708L ^ var1), new lR(b<"ÿ">(-4688026371235549629L, var1), null, false), false),
-               new rr(a<"a">(11485, 4263601216194112364L ^ var1), new lR(b<"ÿ">(-4684581896645245074L, var1), null, false), false),
-               new rr(a<"a">(27193, 7517959970228546954L ^ var1), new lR(b<"ÿ">(-4684474154257797082L, var1), null, false), false),
-               new rr(a<"a">(21216, 5457710216495633744L ^ var1), new lR(b<"ÿ">(-4687742759324508407L, var1), null, false), false)
+               new rr("rise", new lR(b<"ÿ">(-4684581896645245074L, var1), null, false), false),
+               new rr("selected", new lR(b<"ÿ">(-4688026371235549629L, var1), null, false), false),
+               new rr("shrink", new lR(b<"ÿ">(-4684581896645245074L, var1), null, false), false),
+               new rr("swap", new lR(b<"ÿ">(-4684474154257797082L, var1), null, false), false),
+               new rr("text", new lR(b<"ÿ">(-4687742759324508407L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"a">(12525, 4063641198996485969L ^ var1), null),
-               new Bn(a<"a">(26625, 5361701404183113662L ^ var1), null),
-               new Bn(a<"a">(13605, 4243302741213835927L ^ var1), null),
-               new Bn(a<"a">(20717, 326834462547777363L ^ var1), null),
-               new Bn(a<"a">(18518, 4816011988460507105L ^ var1), null),
-               new Bn(a<"a">(20542, 8577923339912583043L ^ var1), null),
-               new Bn(a<"a">(2264, 7585213112473210723L ^ var1), null),
-               new Bn(a<"a">(11412, 1563406708847274798L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qz.class

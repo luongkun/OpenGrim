@@ -34,25 +34,25 @@ public class ku extends Z2<q9> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"a">(32179, 1274710046426566355L ^ var1),
+            "icon",
             List.of(
-               new rr(a<"a">(16133, 9133701718849801314L ^ var1), new lR(b<"W">(-4978490117988587299L, var1), null, false), false),
+               new rr("name", new lR(b<"W">(-4978490117988587299L, var1), null, false), false),
                new rr(
-                  a<"a">(10430, 828289694027045850L ^ var1),
-                  new lR(b<"W">(-4980038731296016485L, var1), a<"a">(12711, 2073040803145892553L ^ var1), true),
+                  "paint",
+                  new lR(b<"W">(-4980038731296016485L, var1), "Tint", true),
                   false
                ),
-               new rr(a<"a">(993, 4340439348781117575L ^ var1), new lR(b<"W">(-4976596922571616349L, var1), null, false), false)
+               new rr("selected", new lR(b<"W">(-4976596922571616349L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"a">(22282, 982332544615621743L ^ var1), null),
-               new Bn(a<"a">(5080, 4461426864801112249L ^ var1), null),
-               new Bn(a<"a">(27295, 8692862900209949171L ^ var1), null),
-               new Bn(a<"a">(26683, 2615887434336410456L ^ var1), null),
-               new Bn(a<"a">(4952, 6092606263249887290L ^ var1), null),
-               new Bn(a<"a">(10221, 1072867774213936261L ^ var1), null),
-               new Bn(a<"a">(27650, 8968308609321672559L ^ var1), null),
-               new Bn(a<"a">(2453, 3143284448721926906L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          q9.class

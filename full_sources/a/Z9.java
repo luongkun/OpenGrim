@@ -34,17 +34,17 @@ public class Z9 extends Z2<IZ> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"f">(12707, 5131812917620685579L ^ var1),
-            List.of(new rr(a<"f">(17690, 1241815351332851637L ^ var1), new lR(b<"D">(5251852174878079533L, var1), null, false), false)),
+            "config-share",
+            List.of(new rr("selected", new lR(b<"D">(5251852174878079533L, var1), null, false), false)),
             List.of(
-               new Bn(a<"f">(26580, 1846956164003720573L ^ var1), null),
-               new Bn(a<"f">(7609, 5579684632026912535L ^ var1), null),
-               new Bn(a<"f">(29218, 875085211745908878L ^ var1), null),
-               new Bn(a<"f">(16559, 3455580005726865935L ^ var1), null),
-               new Bn(a<"f">(9633, 1035925820578770700L ^ var1), null),
-               new Bn(a<"f">(28634, 4654722547111290224L ^ var1), null),
-               new Bn(a<"f">(32764, 2362206640878286167L ^ var1), null),
-               new Bn(a<"f">(5803, 6888240527895895050L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          IZ.class

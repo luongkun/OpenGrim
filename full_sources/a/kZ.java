@@ -34,17 +34,17 @@ public class kZ extends Z2<qR> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"e">(17491, 5815371168572993973L ^ var1),
-            List.of(new rr(a<"e">(21347, 1044443221062477442L ^ var1), new lR(b<"G">(1252191941843986378L, var1), null, false), false)),
+            "skeleton",
+            List.of(new rr("selected", new lR(b<"G">(1252191941843986378L, var1), null, false), false)),
             List.of(
-               new Bn(a<"e">(9759, 802573256755844092L ^ var1), null),
-               new Bn(a<"e">(10883, 551806075875467111L ^ var1), null),
-               new Bn(a<"e">(29741, 4474138692956996036L ^ var1), null),
-               new Bn(a<"e">(19114, 1948609927121993549L ^ var1), null),
-               new Bn(a<"e">(13599, 2488214715022213367L ^ var1), null),
-               new Bn(a<"e">(15962, 1357785774115916728L ^ var1), null),
-               new Bn(a<"e">(7941, 7205761980489444069L ^ var1), null),
-               new Bn(a<"e">(29108, 4637058466037351505L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qR.class

@@ -34,29 +34,29 @@ public class kn extends Z2<I1> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"g">(9542, 1704499055507381122L ^ var1),
+            "submenu",
             List.of(
-               new rr(a<"g">(8668, 5510024113525956367L ^ var1), new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
-               new rr(a<"g">(4420, 2045576103603646339L ^ var1), new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
-               new rr(a<"g">(14683, 8057494907915339658L ^ var1), new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
-               new rr(a<"g">(8762, 1823988098220203249L ^ var1), new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
-               new rr(a<"g">(21606, 2545178954773195430L ^ var1), new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
-               new rr(a<"g">(17359, 4886500295497088269L ^ var1), new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
-               new rr(a<"g">(24116, 1538969120305537252L ^ var1), new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
-               new rr(a<"g">(18, 5722570066270207700L ^ var1), new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
-               new rr(a<"g">(2594, 5353352607809320172L ^ var1), new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
-               new rr(a<"g">(30810, 1755656472932894367L ^ var1), new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false)
+               new rr("anchored", new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
+               new rr("clamped", new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
+               new rr("closeOnPick", new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
+               new rr("contained", new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
+               new rr("crosses", new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
+               new rr("fromAnchor", new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
+               new rr("modal", new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
+               new rr("movable", new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
+               new rr("selected", new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false),
+               new rr("stays", new lR(b<"Ñ">(2546719639140899175L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"g">(18055, 5821383589397067848L ^ var1), null),
-               new Bn(a<"g">(24598, 7808656584815140575L ^ var1), null),
-               new Bn(a<"g">(1878, 1839546575191259548L ^ var1), null),
-               new Bn(a<"g">(7851, 3461015588478984291L ^ var1), null),
-               new Bn(a<"g">(22084, 5174569954256873609L ^ var1), null),
-               new Bn(a<"g">(21948, 7381778055230188413L ^ var1), null),
-               new Bn(a<"g">(27777, 4262252946963681875L ^ var1), null),
-               new Bn(a<"g">(21686, 2264108782037330554L ^ var1), null),
-               new Bn(a<"g">(24926, 2600636236033122205L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("dismiss", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          I1.class

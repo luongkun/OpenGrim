@@ -34,17 +34,17 @@ public class kw extends Z2<IF> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"y">(25327, 5280608810833408302L ^ var1),
-            List.of(new rr(a<"y">(27766, 8915698090556784560L ^ var1), new lR(b<"w">(-8437248256449176205L, var1), null, false), false)),
+            "stack",
+            List.of(new rr("selected", new lR(b<"w">(-8437248256449176205L, var1), null, false), false)),
             List.of(
-               new Bn(a<"y">(29181, 4319883899717182010L ^ var1), null),
-               new Bn(a<"y">(11235, 4481325839230810150L ^ var1), null),
-               new Bn(a<"y">(10187, 5975046304467268617L ^ var1), null),
-               new Bn(a<"y">(22353, 7538062450862310556L ^ var1), null),
-               new Bn(a<"y">(27020, 12845675081235016L ^ var1), null),
-               new Bn(a<"y">(31564, 3781222101553899648L ^ var1), null),
-               new Bn(a<"y">(3391, 1148646382570905343L ^ var1), null),
-               new Bn(a<"y">(2403, 5210515347646356128L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          IF.class

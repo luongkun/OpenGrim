@@ -28,10 +28,10 @@ public class Xy extends PC<GY> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"c">(12579, 3079563362410591162L ^ var1),
+            "target-label",
             List.of(),
             List.of(),
-            List.of(new eg(a<"c">(1640, 3218815271736296691L ^ var1), a<"c">(18075, 5955965747965035523L ^ var1)))
+            List.of(new eg("body", "target-body"))
          ),
          GY.class
       );

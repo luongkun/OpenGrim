@@ -38,12 +38,12 @@ public class _4 extends _A<vj> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"d">(11706, 7667946184933289040L ^ var1),
+            "ProfileKey",
             List.of(
-               new FC(a<"d">(4446, 9138054397743567027L ^ var1), new lR(b<"s">(-4352307246255645408L, var1), null, false)),
-               new FC(a<"d">(5379, 964456248625796335L ^ var1), new lR(b<"s">(-4350653001701065846L, var1), null, false)),
-               new FC(a<"d">(31206, 5194239461049497608L ^ var1), new lR(b<"s">(-4352204348603699501L, var1), null, false)),
-               new FC(a<"d">(1058, 6566261529983288781L ^ var1), new lR(b<"s">(-4352307246255645408L, var1), null, false))
+               new FC("bound", new lR(b<"s">(-4352307246255645408L, var1), null, false)),
+               new FC("id", new lR(b<"s">(-4350653001701065846L, var1), null, false)),
+               new FC("listening", new lR(b<"s">(-4352204348603699501L, var1), null, false)),
+               new FC("name", new lR(b<"s">(-4352307246255645408L, var1), null, false))
             ),
             List.of()
          ),

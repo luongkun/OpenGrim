@@ -34,18 +34,18 @@ public class XR extends PC<jP> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"p">(2303, 1086996952658063934L ^ var1),
+            "emote-wheel",
             List.of(
-               new CNr(a<"p">(22273, 5208380950746328517L ^ var1), new lR(b<"c">(-1490895011599076281L, var1), null, false), true),
+               new CNr("open", new lR(b<"c">(-1490895011599076281L, var1), null, false), true),
                new CNr(
-                  a<"p">(12826, 6375149818566740189L ^ var1),
-                  new lR(b<"c">(-1492495586367407132L, var1), a<"p">(23947, 7065131503512282958L ^ var1), false),
+                  "slots",
+                  new lR(b<"c">(-1492495586367407132L, var1), "WheelSlots", false),
                   true
                )
             ),
             List.of(
-               new Fn(a<"p">(26443, 4900945449459375499L ^ var1), List.of(new lR(b<"c">(-1492387595338189770L, var1), null, false))),
-               new Fn(a<"p">(18451, 8050083841829368533L ^ var1), List.of(new lR(b<"c">(-1492387595338189770L, var1), null, false)))
+               new Fn("hover", List.of(new lR(b<"c">(-1492387595338189770L, var1), null, false))),
+               new Fn("pick", List.of(new lR(b<"c">(-1492387595338189770L, var1), null, false)))
             ),
             List.of()
          ),

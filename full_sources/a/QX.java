@@ -36,7 +36,7 @@ public class QX {
       this.G = "";
       this.N = new ArrayList<>();
       this.R = new ArrayList<>();
-      this.L = (boolean)a<"y">(4128, 3405362498109164883L ^ var1);
+      this.L = (boolean)1;
       this.x.add(var3);
    }
 

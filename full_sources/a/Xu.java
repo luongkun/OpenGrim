@@ -28,16 +28,16 @@ public class Xu extends PC<CNh> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"l">(11781, 4284949459588669653L ^ var1),
+            "island-timer",
             List.of(
-               new CNr(a<"l">(10681, 1666487176719230828L ^ var1), new lR(f9.K, null, false), true),
-               new CNr(a<"l">(25337, 7149263351015484459L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"l">(4583, 4325217692601769788L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"l">(26838, 7472054236742919682L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"l">(9294, 5318777779674409631L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"l">(8222, 30902182896004809L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"l">(14316, 2572405335982242111L ^ var1), new lR(f9.B, a<"l">(8203, 7350140674634641117L ^ var1), false), true),
-               new CNr(a<"l">(25693, 5463634697024350855L ^ var1), new lR(f9.K, null, false), true)
+               new CNr("digits", new lR(f9.K, null, false), true),
+               new CNr("label", new lR(f9.U, null, false), true),
+               new CNr("rolling", new lR(f9.q, null, false), true),
+               new CNr("selected", new lR(f9.q, null, false), true),
+               new CNr("small", new lR(f9.q, null, false), true),
+               new CNr("suffix", new lR(f9.U, null, false), true),
+               new CNr("tint", new lR(f9.B, "Color", false), true),
+               new CNr("value", new lR(f9.K, null, false), true)
             ),
             List.of(),
             List.of()

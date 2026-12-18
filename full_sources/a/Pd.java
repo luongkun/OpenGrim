@@ -35,26 +35,26 @@ public class Pd extends PC<c_> {
 
    private Pd(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"f">(30713, 3075889261778956096L ^ var1);
+      String var10003 = "base-finder-panel";
       CNr[] var10004 = new CNr[11];
-      var10004[0] = new CNr(a<"f">(14608, 6330747092604887463L ^ var1), new lR(f9.g, null, false), true);
-      var10004[1] = new CNr(a<"f">(7726, 3719094365552707228L ^ var1), new lR(f9.q, null, false), true);
-      var10004[2] = new CNr(a<"f">(26361, 246087535294021187L ^ var1), new lR(f9.g, null, false), true);
-      var10004[3] = new CNr(a<"f">(11110, 6848397124027167703L ^ var1), new lR(f9.K, null, false), true);
-      var10004[4] = new CNr(a<"f">(19413, 960331714465157987L ^ var1), new lR(f9.q, null, false), true);
-      var10004[5] = new CNr(a<"f">(11719, 4755014445342471540L ^ var1), new lR(f9.U, null, false), true);
-      var10004[6] = new CNr(a<"f">(275, 4571891057835678119L ^ var1), new lR(f9.q, null, false), true);
-      var10004[7] = new CNr(a<"f">(21249, 3092314423899802558L ^ var1), new lR(f9.K, null, false), true);
+      var10004[0] = new CNr("across", new lR(f9.g, null, false), true);
+      var10004[1] = new CNr("connected", new lR(f9.q, null, false), true);
+      var10004[2] = new CNr("down", new lR(f9.g, null, false), true);
+      var10004[3] = new CNr("id", new lR(f9.K, null, false), true);
+      var10004[4] = new CNr("listing", new lR(f9.q, null, false), true);
+      var10004[5] = new CNr("more", new lR(f9.U, null, false), true);
+      var10004[6] = new CNr("on", new lR(f9.q, null, false), true);
+      var10004[7] = new CNr("rewind", new lR(f9.K, null, false), true);
       var10004[8] = new CNr(
-         a<"f">(31656, 6159688281868362518L ^ var1), new lR(f9.c, a<"f">(31680, 4575321841300202360L ^ var1), false), false
+         "rows", new lR(f9.c, "BaseRow", false), false
       );
-      var10004[9] = new CNr(a<"f">(1883, 3950461600243228651L ^ var1), new lR(f9.g, null, false), true);
-      var10004[10] = new CNr(a<"f">(11450, 1387302819881333775L ^ var1), new lR(f9.q, null, false), true);
+      var10004[9] = new CNr("scale", new lR(f9.g, null, false), true);
+      var10004[10] = new CNr("shown", new lR(f9.q, null, false), true);
       super(
          new ma(
             var10003,
             List.of(var10004),
-            List.of(new Fn(a<"f">(28406, 851787684539135565L ^ var1), List.of(new lR(f9.B, a<"f">(31680, 4575321841300202360L ^ var1), false)))),
+            List.of(new Fn("walk", List.of(new lR(f9.B, "BaseRow", false)))),
             List.of()
          ),
          c_.class

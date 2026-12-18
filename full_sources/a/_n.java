@@ -41,13 +41,13 @@ public class _n extends _A<im> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"p">(8280, 4387988583103538023L ^ var1),
+            "RadarBlip",
             List.of(
-               new FC(a<"p">(17642, 6131629942916925392L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"p">(26534, 2752464964053623960L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"p">(22031, 3659906785329861940L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"p">(27649, 5430336008714121016L ^ var1), new lR(f9.K, null, false)),
-               new FC(a<"p">(28564, 4142515127002852524L ^ var1), new lR(f9.U, null, false)),
+               new FC("distance", new lR(f9.U, null, false)),
+               new FC("head", new lR(f9.U, null, false)),
+               new FC("icon", new lR(f9.U, null, false)),
+               new FC("kind", new lR(f9.K, null, false)),
+               new FC("name", new lR(f9.U, null, false)),
                new FC("x", new lR(f9.g, null, false)),
                new FC("y", new lR(f9.g, null, false))
             ),

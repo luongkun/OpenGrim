@@ -34,22 +34,22 @@ public class kA extends Z2<qm> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"s">(482, 2904434833228017806L ^ var1),
+            "key-capture",
             List.of(
-               new rr(a<"s">(28008, 8621989564144704517L ^ var1), new lR(b<"c">(-2361366563995068339L, var1), null, false), false),
-               new rr(a<"s">(32350, 7745875830246756159L ^ var1), new lR(b<"c">(-2361366563995068339L, var1), null, false), false)
+               new rr("listening", new lR(b<"c">(-2361366563995068339L, var1), null, false), false),
+               new rr("selected", new lR(b<"c">(-2361366563995068339L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"s">(23401, 5718064242374109703L ^ var1), null),
-               new Bn(a<"s">(21474, 4987889711172870784L ^ var1), null),
-               new Bn(a<"s">(1130, 3691244901705299213L ^ var1), null),
-               new Bn(a<"s">(9805, 1418400163831060269L ^ var1), null),
-               new Bn(a<"s">(5806, 7441107898184869837L ^ var1), null),
-               new Bn(a<"s">(5726, 365522444373862200L ^ var1), null),
-               new Bn(a<"s">(10988, 2385708554061880196L ^ var1), null),
-               new Bn(a<"s">(20381, 6109844960382549753L ^ var1), new lR(b<"c">(-2359924100588335212L, var1), null, false)),
-               new Bn(a<"s">(11404, 288298889169280489L ^ var1), null),
-               new Bn(a<"s">(10947, 3052158109846182828L ^ var1), null)
+               new Bn("cancel", null),
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("key", new lR(b<"c">(-2359924100588335212L, var1), null, false)),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qm.class

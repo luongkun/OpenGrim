@@ -37,11 +37,11 @@ public class _Q extends _A<CED> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"w">(10871, 3826206511351419497L ^ var1),
+            "MarketChip",
             List.of(
-               new FC(a<"w">(32464, 4344083522777974476L ^ var1), new lR(b<"S">(-2898078999592354080L, var1), null, false)),
-               new FC(a<"w">(32231, 1772485736171734522L ^ var1), new lR(b<"S">(-2899801115931886369L, var1), null, false)),
-               new FC(a<"w">(19078, 9052845344179761817L ^ var1), new lR(b<"S">(-2899801115931886369L, var1), null, false))
+               new FC("id", new lR(b<"S">(-2898078999592354080L, var1), null, false)),
+               new FC("label", new lR(b<"S">(-2899801115931886369L, var1), null, false)),
+               new FC("tip", new lR(b<"S">(-2899801115931886369L, var1), null, false))
             ),
             List.of()
          ),

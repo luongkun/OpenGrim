@@ -35,74 +35,74 @@ public class Xk extends PC<ru> {
 
    private Xk(short var1, int var2, char var3) {
       long var4 = ((long)var1 << 48 | (long)var2 << 32 >>> 16 | (long)var3 << 48 >>> 48) ^ a;
-      String var10003 = a<"r">(27752, 5401531492170978998L ^ var4);
+      String var10003 = "client-menu";
       CNr[] var10004 = new CNr[15];
       var10004[0] = new CNr(
-         a<"r">(900, 9038684323425073530L ^ var4), new lR(d<"ñ">(582521128760173584L, var4), a<"r">(28771, 8758897117871753878L ^ var4), true), true
+         "avatar", new lR(d<"ñ">(582521128760173584L, var4), "Picture", true), true
       );
       var10004[1] = new CNr(
-         a<"r">(17386, 3896978526499731765L ^ var4), new lR(d<"ñ">(583120599324538623L, var4), a<"r">(8413, 4845869463589067315L ^ var4), false), false
+         "cards", new lR(d<"ñ">(583120599324538623L, var4), "FeatureCard", false), false
       );
-      var10004[2] = new CNr(a<"r">(25727, 4468437576195399308L ^ var4), new lR(d<"ñ">(582142447291411344L, var4), null, false), true);
-      var10004[3] = new CNr(a<"r">(32635, 5117121306407486878L ^ var4), new lR(d<"ñ">(582670060148653021L, var4), null, false), true);
-      var10004[4] = new CNr(a<"r">(15408, 8433822123771463378L ^ var4), new lR(d<"ñ">(581393656237115662L, var4), null, false), true);
-      var10004[5] = new CNr(a<"r">(17352, 7563286874024900913L ^ var4), new lR(d<"ñ">(581393656237115662L, var4), null, false), true);
+      var10004[2] = new CNr("configCount", new lR(d<"ñ">(582142447291411344L, var4), null, false), true);
+      var10004[3] = new CNr("firstOpen", new lR(d<"ñ">(582670060148653021L, var4), null, false), true);
+      var10004[4] = new CNr("hint", new lR(d<"ñ">(581393656237115662L, var4), null, false), true);
+      var10004[5] = new CNr("icon", new lR(d<"ñ">(581393656237115662L, var4), null, false), true);
       var10004[6] = new CNr(
-         a<"r">(28008, 1495226493268875140L ^ var4), new lR(d<"ñ">(582521128760173584L, var4), a<"r">(28771, 8758897117871753878L ^ var4), true), true
+         "logo", new lR(d<"ñ">(582521128760173584L, var4), "Picture", true), true
       );
       var10004[7] = new CNr(
-         a<"r">(17482, 7665948085501558433L ^ var4), new lR(d<"ñ">(582670060148653021L, var4), null, false), true
+         "open", new lR(d<"ñ">(582670060148653021L, var4), null, false), true
       );
       var10004[8] = new CNr(
-         a<"r">(30421, 3087480536730258472L ^ var4), new lR(d<"ñ">(582142447291411344L, var4), null, false), true
+         "rewind", new lR(d<"ñ">(582142447291411344L, var4), null, false), true
       );
       var10004[9] = new CNr(
-         a<"r">(24629, 8557045387066301140L ^ var4), new lR(d<"ñ">(582670060148653021L, var4), null, false), true
+         "secondOpen", new lR(d<"ñ">(582670060148653021L, var4), null, false), true
       );
       var10004[10] = new CNr(
-         a<"r">(31497, 8015365812374389230L ^ var4), new lR(d<"ñ">(582142447291411344L, var4), null, false), true
+         "section", new lR(d<"ñ">(582142447291411344L, var4), null, false), true
       );
       var10004[11] = new CNr(
-         a<"r">(18356, 4905247567500672355L ^ var4), new lR(d<"ñ">(581393656237115662L, var4), null, false), true
+         "title", new lR(d<"ñ">(581393656237115662L, var4), null, false), true
       );
       var10004[12] = new CNr(
-         a<"r">(27223, 7805001748746850483L ^ var4), new lR(d<"ñ">(581393656237115662L, var4), null, false), true
+         "uid", new lR(d<"ñ">(581393656237115662L, var4), null, false), true
       );
       var10004[13] = new CNr(
-         a<"r">(1145, 5097822266214006417L ^ var4), new lR(d<"ñ">(581393656237115662L, var4), null, false), true
+         "user", new lR(d<"ñ">(581393656237115662L, var4), null, false), true
       );
       var10004[14] = new CNr(
-         a<"r">(11692, 4094301818949638004L ^ var4), new lR(d<"ñ">(582670060148653021L, var4), null, false), true
+         "world", new lR(d<"ñ">(582670060148653021L, var4), null, false), true
       );
       super(
          new ma(
             var10003,
             List.of(var10004),
             List.of(
-               new Fn(a<"r">(19947, 5557206148869420848L ^ var4), List.of(new lR(d<"ñ">(582142447291411344L, var4), null, false))),
-               new Fn(a<"r">(15327, 6683513905517101355L ^ var4), List.of(new lR(d<"ñ">(582142447291411344L, var4), null, false))),
-               new Fn(a<"r">(9065, 507384370629056913L ^ var4), List.of(new lR(d<"ñ">(582142447291411344L, var4), null, false))),
-               new Fn(a<"r">(17443, 1162086942963203831L ^ var4), List.of()),
+               new Fn("bind", List.of(new lR(d<"ñ">(582142447291411344L, var4), null, false))),
+               new Fn("choose", List.of(new lR(d<"ñ">(582142447291411344L, var4), null, false))),
+               new Fn("hovered", List.of(new lR(d<"ñ">(582142447291411344L, var4), null, false))),
+               new Fn("openSearch", List.of()),
                new Fn(
-                  a<"r">(8778, 4784482702544083120L ^ var4),
+                  "options",
                   List.of(
                      new lR(d<"ñ">(582142447291411344L, var4), null, false),
-                     new lR(d<"ñ">(582521128760173584L, var4), a<"r">(25911, 6975754296074788843L ^ var4), false)
+                     new lR(d<"ñ">(582521128760173584L, var4), "Bounds", false)
                   )
                ),
-               new Fn(a<"r">(436, 2264349930672765787L ^ var4), List.of(new lR(d<"ñ">(582142447291411344L, var4), null, false)))
+               new Fn("toggle", List.of(new lR(d<"ñ">(582142447291411344L, var4), null, false)))
             ),
             List.of(
-               new eg(a<"r">(5192, 7611819063856115358L ^ var4), a<"r">(17635, 3426252423321615886L ^ var4)),
-               new eg(a<"r">(21278, 7186815284577692099L ^ var4), a<"r">(14416, 3120342106726630049L ^ var4)),
-               new eg(a<"r">(14595, 9221476630080816115L ^ var4), a<"r">(17172, 2902319061605546445L ^ var4)),
-               new eg(a<"r">(24433, 2221712615741679012L ^ var4), a<"r">(7817, 3266948502342542442L ^ var4)),
-               new eg(a<"r">(28462, 4979792614286742984L ^ var4), a<"r">(16016, 4867818876436481135L ^ var4)),
-               new eg(a<"r">(2228, 7662050398860915270L ^ var4), a<"r">(21860, 4573004381305433998L ^ var4)),
-               new eg(a<"r">(23614, 94866258440480484L ^ var4), a<"r">(11736, 4870996457075676974L ^ var4)),
-               new eg(a<"r">(31308, 8658590982920028343L ^ var4), a<"r">(10647, 540614530373620576L ^ var4)),
-               new eg(a<"r">(9877, 8312031930762435701L ^ var4), a<"r">(21860, 4573004381305433998L ^ var4)),
-               new eg(a<"r">(760, 133628570124531729L ^ var4), a<"r">(15534, 8786813123155658322L ^ var4))
+               new eg("binding", "option-list"),
+               new eg("card", "profile-card"),
+               new eg("clickActions", "click-actions"),
+               new eg("configs", "client-configs"),
+               new eg("esp", "esp-editor"),
+               new eg("first", "feature-window"),
+               new eg("friends", "friends-panel"),
+               new eg("search", "menu-search"),
+               new eg("second", "feature-window"),
+               new eg("themes", "theme-editor")
             )
          ),
          ru.class

@@ -28,24 +28,24 @@ public class ZX extends Z2<O_> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"m">(4212, 2379957281902723002L ^ var1),
+            "island",
             List.of(
-               new rr(a<"m">(11641, 1398518253308887732L ^ var1), new lR(f9.B, a<"m">(7032, 7322605708631766206L ^ var1), false), false),
-               new rr(a<"m">(8366, 3366759991411199850L ^ var1), new lR(f9.q, null, false), false),
-               new rr(a<"m">(7349, 4327000141735687039L ^ var1), new lR(f9.q, null, false), false),
-               new rr(a<"m">(27385, 2280298898723996981L ^ var1), new lR(f9.q, null, false), false),
-               new rr(a<"m">(21898, 2620417088100284997L ^ var1), new lR(f9.B, a<"m">(12026, 5699878194441044275L ^ var1), true), false)
+               new rr("adapt", new lR(f9.B, "Color", false), false),
+               new rr("expandable", new lR(f9.q, null, false), false),
+               new rr("extended", new lR(f9.q, null, false), false),
+               new rr("selected", new lR(f9.q, null, false), false),
+               new rr("shape", new lR(f9.B, "IslandShape", true), false)
             ),
             List.of(
-               new Bn(a<"m">(13377, 2295609653744491401L ^ var1), null),
-               new Bn(a<"m">(22666, 4997234198814340929L ^ var1), null),
-               new Bn(a<"m">(2377, 7422308991658780299L ^ var1), null),
-               new Bn(a<"m">(25646, 2648790707512445943L ^ var1), null),
-               new Bn(a<"m">(29507, 2577809614214962307L ^ var1), null),
-               new Bn(a<"m">(8134, 4131967919323836417L ^ var1), null),
-               new Bn(a<"m">(32188, 7202029999154893439L ^ var1), null),
-               new Bn(a<"m">(336, 1992554300137762449L ^ var1), null),
-               new Bn(a<"m">(132, 3335239740842536769L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("extend", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          O_.class

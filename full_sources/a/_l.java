@@ -37,11 +37,11 @@ public class _l extends _A<fl> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"z">(16825, 970138455230994350L ^ var1),
+            "HudAddable",
             List.of(
-               new FC(a<"z">(3161, 9151204758461913676L ^ var1), new lR(b<"J">(-7822393887457750503L, var1), null, false)),
-               new FC(a<"z">(21880, 6738553046223635308L ^ var1), new lR(b<"J">(-7820836304683210085L, var1), null, false)),
-               new FC(a<"z">(31266, 5416349331379743796L ^ var1), new lR(b<"J">(-7822393887457750503L, var1), null, false))
+               new FC("icon", new lR(b<"J">(-7822393887457750503L, var1), null, false)),
+               new FC("id", new lR(b<"J">(-7820836304683210085L, var1), null, false)),
+               new FC("name", new lR(b<"J">(-7822393887457750503L, var1), null, false))
             ),
             List.of()
          ),

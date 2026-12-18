@@ -36,10 +36,10 @@ public class SN extends _A<C0O> {
       long var4 = ((long)var1 << 32 | (long)var2 << 48 >>> 32 | (long)var3 << 48 >>> 48) ^ b;
       super(
          new QR(
-            a<"b">(30008, 1482135645315996551L ^ var4),
+            "EnchantmentEntry",
             List.of(
-               new FC(a<"b">(11997, 6121806932937556067L ^ var4), new lR(b<"q">(-2144069306852801989L, var4), null, false)),
-               new FC(a<"b">(258, 8941354696116858815L ^ var4), new lR(b<"q">(-2144069306852801989L, var4), null, false))
+               new FC("id", new lR(b<"q">(-2144069306852801989L, var4), null, false)),
+               new FC("label", new lR(b<"q">(-2144069306852801989L, var4), null, false))
             ),
             List.of()
          ),

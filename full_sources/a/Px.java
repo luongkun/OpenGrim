@@ -28,11 +28,11 @@ public class Px extends PC<YO> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"q">(15531, 5321146332549259973L ^ var1),
+            "item-nametag",
             List.of(
-               new CNr(a<"q">(1676, 839295068569835745L ^ var1), new lR(f9.B, a<"q">(4533, 697694780244758494L ^ var1), true), true),
-               new CNr(a<"q">(24880, 227962410283564890L ^ var1), new lR(f9.B, a<"q">(4533, 697694780244758494L ^ var1), true), true),
-               new CNr(a<"q">(22935, 3612262796997675000L ^ var1), new lR(f9.c, a<"q">(27720, 2577778264187171364L ^ var1), false), false)
+               new CNr("background", new lR(f9.B, "Tint", true), true),
+               new CNr("color", new lR(f9.B, "Tint", true), true),
+               new CNr("lines", new lR(f9.c, "NametagLine", false), false)
             ),
             List.of(),
             List.of()

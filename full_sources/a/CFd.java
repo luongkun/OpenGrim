@@ -50,7 +50,7 @@ public class CFd {
       long var7 = ((long)var1 << 48 | (long)var2 << 48 >>> 16 | (long)var4 << 32 >>> 32) ^ b;
       long var9 = var7 ^ 80747138036120L;
       super();
-      this.o = (boolean)a<"u">(16001, 7808750258524089573L ^ var7);
+      this.o = (boolean)1;
       this.c = Objects.requireNonNull(var3, null);
       this.a = Objects.requireNonNull(var6, null);
       this.S = new CNw(Objects.requireNonNull(var5, null));

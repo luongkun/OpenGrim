@@ -42,9 +42,9 @@ public class c3 {
    c3(long/* @Nullable */ var1, IntFunction var3) {
       var1 = a ^ var1;
       super();
-      this.N = new AtomicReferenceArray<>(a<"w">(30478, 2194151497277886547L ^ var1));
-      this.G = new AtomicIntegerArray(a<"w">(30478, 2194151497277886547L ^ var1));
-      this.v = a<"w">(2261, 977683351542378377L ^ var1);
+      this.N = new AtomicReferenceArray<>(1024);
+      this.G = new AtomicIntegerArray(1024);
+      this.v = 1;
       this.e = System.nanoTime();
       this.B = var3;
    }

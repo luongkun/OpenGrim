@@ -34,26 +34,26 @@ public class XI extends PC<nz> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"l">(26654, 8004254250472369185L ^ var1),
+            "add-friend",
             List.of(
-               new CNr(a<"l">(15169, 5705083884128583536L ^ var1), new lR(b<"ª">(2778675564531504085L, var1), null, false), true),
-               new CNr(a<"l">(5290, 5430577613840814227L ^ var1), new lR(b<"ª">(2776821444723227731L, var1), null, false), true),
-               new CNr(a<"l">(9935, 378942473755665151L ^ var1), new lR(b<"ª">(2778675564531504085L, var1), null, false), true),
-               new CNr(a<"l">(26829, 3807857126568586490L ^ var1), new lR(b<"ª">(2778518191979716372L, var1), null, false), true),
-               new CNr(a<"l">(5647, 3557860579308278329L ^ var1), new lR(b<"ª">(2778675564531504085L, var1), null, false), true),
-               new CNr(a<"l">(21373, 2214965269766264649L ^ var1), new lR(b<"ª">(2778518191979716372L, var1), null, false), true),
+               new CNr("found", new lR(b<"ª">(2778675564531504085L, var1), null, false), true),
+               new CNr("limit", new lR(b<"ª">(2776821444723227731L, var1), null, false), true),
+               new CNr("minecraft", new lR(b<"ª">(2778675564531504085L, var1), null, false), true),
+               new CNr("name", new lR(b<"ª">(2778518191979716372L, var1), null, false), true),
+               new CNr("open", new lR(b<"ª">(2778675564531504085L, var1), null, false), true),
+               new CNr("ownName", new lR(b<"ª">(2778518191979716372L, var1), null, false), true),
                new CNr(
-                  a<"l">(17770, 702345031933346137L ^ var1), new lR(b<"ª">(2777096613076618340L, var1), a<"l">(31047, 2599107664454286709L ^ var1), true), true
+                  "ownPicture", new lR(b<"ª">(2777096613076618340L, var1), "Picture", true), true
                ),
                new CNr(
-                  a<"l">(11055, 6751419604392554257L ^ var1),
-                  new lR(b<"ª">(2777096613076618340L, var1), a<"l">(31047, 2599107664454286709L ^ var1), true),
+                  "picture",
+                  new lR(b<"ª">(2777096613076618340L, var1), "Picture", true),
                   true
                ),
-               new CNr(a<"l">(22181, 3081836334968394397L ^ var1), new lR(b<"ª">(2778518191979716372L, var1), null, false), true),
-               new CNr(a<"l">(32702, 7201273026576808843L ^ var1), new lR(b<"ª">(2778675564531504085L, var1), null, false), true)
+               new CNr("shown", new lR(b<"ª">(2778518191979716372L, var1), null, false), true),
+               new CNr("typed", new lR(b<"ª">(2778675564531504085L, var1), null, false), true)
             ),
-            List.of(new Fn(a<"l">(3803, 6392761064513899233L ^ var1), List.of()), new Fn(a<"l">(13852, 3485464365469184551L ^ var1), List.of())),
+            List.of(new Fn("close", List.of()), new Fn("submit", List.of())),
             List.of()
          ),
          nz.class

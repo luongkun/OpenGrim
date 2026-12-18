@@ -28,14 +28,14 @@ public class XJ extends PC<CNR> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"x">(4054, 5415540776041677773L ^ var1),
+            "island-notice",
             List.of(
-               new CNr(a<"x">(2709, 4629739334729631373L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"x">(26374, 2440251796525607704L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"x">(15863, 3457639443402011118L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"x">(15021, 7858452125757519538L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"x">(4098, 7937329108803722270L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"x">(7630, 148782727361532371L ^ var1), new lR(f9.B, a<"x">(1223, 9203160143425407197L ^ var1), false), true)
+               new CNr("elapsed", new lR(f9.g, null, false), true),
+               new CNr("selected", new lR(f9.q, null, false), true),
+               new CNr("shown", new lR(f9.g, null, false), true),
+               new CNr("small", new lR(f9.q, null, false), true),
+               new CNr("text", new lR(f9.U, null, false), true),
+               new CNr("tint", new lR(f9.B, "Color", false), true)
             ),
             List.of(),
             List.of()

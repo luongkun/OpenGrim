@@ -37,11 +37,11 @@ public class _3 extends _A<sT> {
       long var4 = ((long)var1 << 32 | (long)var2 << 40 >>> 32 | (long)var3 << 56 >>> 56) ^ a;
       super(
          new QR(
-            a<"o">(9594, 366661567857182423L ^ var4),
+            "ConfigKey",
             List.of(
-               new FC(a<"o">(15866, 6453591056043990613L ^ var4), new lR(b<"Ì">(-6292134913362117289L, var4), null, false)),
-               new FC(a<"o">(18039, 5088521614798530009L ^ var4), new lR(b<"Ì">(-6293115390135411972L, var4), null, false)),
-               new FC(a<"o">(30673, 8878973505567495293L ^ var4), new lR(b<"Ì">(-6293115390135411972L, var4), null, false))
+               new FC("id", new lR(b<"Ì">(-6292134913362117289L, var4), null, false)),
+               new FC("key", new lR(b<"Ì">(-6293115390135411972L, var4), null, false)),
+               new FC("name", new lR(b<"Ì">(-6293115390135411972L, var4), null, false))
             ),
             List.of()
          ),

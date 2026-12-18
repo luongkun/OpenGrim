@@ -34,21 +34,21 @@ public class Zx extends Z2<qD> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"r">(26537, 3351229136766262375L ^ var1),
+            "animated-icon",
             List.of(
-               new rr(a<"r">(1829, 1361172017016192225L ^ var1), new lR(b<"Õ">(8514748024161323630L, var1), null, false), false),
-               new rr(a<"r">(26962, 2196063486911337108L ^ var1), new lR(b<"Õ">(8516020233177102069L, var1), null, false), false),
-               new rr(a<"r">(12747, 3046472158804085257L ^ var1), new lR(b<"Õ">(8514438572280444378L, var1), null, false), false)
+               new rr("cooldown", new lR(b<"Õ">(8514748024161323630L, var1), null, false), false),
+               new rr("name", new lR(b<"Õ">(8516020233177102069L, var1), null, false), false),
+               new rr("selected", new lR(b<"Õ">(8514438572280444378L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"r">(20445, 6503087289564591133L ^ var1), null),
-               new Bn(a<"r">(21423, 4903496477197068396L ^ var1), null),
-               new Bn(a<"r">(8217, 8028447791486835668L ^ var1), null),
-               new Bn(a<"r">(27392, 2018369755377455308L ^ var1), null),
-               new Bn(a<"r">(3035, 8808428746926010396L ^ var1), null),
-               new Bn(a<"r">(16759, 7495961607590017718L ^ var1), null),
-               new Bn(a<"r">(27384, 2094959347625447741L ^ var1), null),
-               new Bn(a<"r">(10860, 1961905681931375011L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qD.class

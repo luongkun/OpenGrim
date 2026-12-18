@@ -34,17 +34,17 @@ public class kU extends Z2<I0> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"g">(3983, 1121467296180399016L ^ var1),
-            List.of(new rr(a<"g">(12157, 5265266274199620447L ^ var1), new lR(b<"Ë">(1797181497417101703L, var1), null, false), false)),
+            "spacer",
+            List.of(new rr("selected", new lR(b<"Ë">(1797181497417101703L, var1), null, false), false)),
             List.of(
-               new Bn(a<"g">(13756, 314955860581994905L ^ var1), null),
-               new Bn(a<"g">(24775, 7950452665326306535L ^ var1), null),
-               new Bn(a<"g">(6430, 3170537414026362170L ^ var1), null),
-               new Bn(a<"g">(30098, 7953914202392269235L ^ var1), null),
-               new Bn(a<"g">(9435, 3791545491740082424L ^ var1), null),
-               new Bn(a<"g">(23270, 6891826760757165760L ^ var1), null),
-               new Bn(a<"g">(18102, 3126167476891886237L ^ var1), null),
-               new Bn(a<"g">(18324, 8341401030486467518L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          I0.class

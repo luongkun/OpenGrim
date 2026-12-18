@@ -393,7 +393,7 @@ public class tq {
          }
       }
 
-      this.I = a<"n">(17198, 1890039765292853177L ^ var2);
+      this.I = 0;
    }
 
    private boolean r(Object[] param1) {

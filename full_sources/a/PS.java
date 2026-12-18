@@ -34,12 +34,12 @@ public class PS extends PC<l> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"p">(10663, 9081340327910553801L ^ var1),
+            "loading-screen",
             List.of(
-               new CNr(a<"p">(9565, 8289081693250696247L ^ var1), new lR(b<"g">(-3984019034574440043L, var1), null, false), true),
-               new CNr(a<"p">(27700, 5875215016574811484L ^ var1), new lR(b<"g">(-3984019034574440043L, var1), null, false), true),
-               new CNr(a<"p">(3308, 1359657291274755463L ^ var1), new lR(b<"g">(-3985007280100482527L, var1), null, false), true),
-               new CNr(a<"p">(29144, 2865896118457884849L ^ var1), new lR(b<"g">(-3984019034574440043L, var1), null, false), true)
+               new CNr("content", new lR(b<"g">(-3984019034574440043L, var1), null, false), true),
+               new CNr("progress", new lR(b<"g">(-3984019034574440043L, var1), null, false), true),
+               new CNr("status", new lR(b<"g">(-3985007280100482527L, var1), null, false), true),
+               new CNr("visibility", new lR(b<"g">(-3984019034574440043L, var1), null, false), true)
             ),
             List.of(),
             List.of()

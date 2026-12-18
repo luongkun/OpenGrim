@@ -37,11 +37,11 @@ public class SE extends _A<mQ> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"t">(10311, 3904993124890434L ^ var1),
+            "SwingPresetRow",
             List.of(
-               new FC(a<"t">(32082, 5480876339254813268L ^ var1), new lR(b<"ý">(6251879026352938358L, var1), null, false)),
-               new FC(a<"t">(17839, 2585301043263068843L ^ var1), new lR(b<"ý">(6251960944632292058L, var1), null, false)),
-               new FC(a<"t">(8424, 3338050782930354159L ^ var1), new lR(b<"ý">(6251879026352938358L, var1), null, false))
+               new FC("active", new lR(b<"ý">(6251879026352938358L, var1), null, false)),
+               new FC("name", new lR(b<"ý">(6251960944632292058L, var1), null, false)),
+               new FC("own", new lR(b<"ý">(6251879026352938358L, var1), null, false))
             ),
             List.of()
          ),

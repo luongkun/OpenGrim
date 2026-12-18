@@ -34,26 +34,26 @@ public class ZG extends Z2<qY> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"e">(21156, 4314112450411956103L ^ var1),
+            "alpha-bar",
             List.of(
                new rr(
-                  a<"e">(26500, 7362892852492677804L ^ var1),
-                  new lR(b<"D">(3308817825754238559L, var1), a<"e">(4928, 4570903431401883247L ^ var1), false),
+                  "color",
+                  new lR(b<"D">(3308817825754238559L, var1), "Color", false),
                   false
                ),
-               new rr(a<"e">(2951, 4181441076831674023L ^ var1), new lR(b<"D">(3307540314919838346L, var1), null, false), false),
-               new rr(a<"e">(14371, 3260976556213824777L ^ var1), new lR(b<"D">(3307314880503841422L, var1), null, false), false)
+               new rr("selected", new lR(b<"D">(3307540314919838346L, var1), null, false), false),
+               new rr("value", new lR(b<"D">(3307314880503841422L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"e">(32190, 3559425133981804695L ^ var1), new lR(b<"D">(3307314880503841422L, var1), null, false)),
-               new Bn(a<"e">(19993, 6558876672045390652L ^ var1), null),
-               new Bn(a<"e">(4376, 557633285820892222L ^ var1), null),
-               new Bn(a<"e">(25763, 9161802005706977666L ^ var1), null),
-               new Bn(a<"e">(5485, 5668031667142606922L ^ var1), null),
-               new Bn(a<"e">(29217, 1297362396000495365L ^ var1), null),
-               new Bn(a<"e">(27315, 2445909160468856728L ^ var1), null),
-               new Bn(a<"e">(12032, 298500708404099618L ^ var1), null),
-               new Bn(a<"e">(4495, 1282157858948138145L ^ var1), null)
+               new Bn("change", new lR(b<"D">(3307314880503841422L, var1), null, false)),
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qY.class

@@ -48,34 +48,34 @@ public class _V extends _A<I3> {
 
    private _V(long var1) {
       var1 = b ^ var1;
-      String var10003 = a<"q">(18648, 7961946331085151831L ^ var1);
+      String var10003 = "ProfileRow";
       FC[] var10004 = new FC[13];
-      var10004[0] = new FC(a<"q">(7049, 2523006426565397772L ^ var1), new lR(d<"Ó">(8112479137675067136L, var1), null, false));
-      var10004[1] = new FC(a<"q">(25996, 1671839065034142475L ^ var1), new lR(d<"Ó">(8111036255598908143L, var1), null, false));
-      var10004[2] = new FC(a<"q">(16173, 486450076164516270L ^ var1), new lR(d<"Ó">(8112479137675067136L, var1), null, false));
-      var10004[3] = new FC(a<"q">(25562, 5413476481264465236L ^ var1), new lR(d<"Ó">(8112668072232664207L, var1), null, false));
-      var10004[4] = new FC(a<"q">(22523, 1548895266440577395L ^ var1), new lR(d<"Ó">(8112070809373341173L, var1), null, false));
-      var10004[5] = new FC(a<"q">(9246, 1989068019834253971L ^ var1), new lR(d<"Ó">(8112070809373341173L, var1), null, false));
+      var10004[0] = new FC("icon", new lR(d<"Ó">(8112479137675067136L, var1), null, false));
+      var10004[1] = new FC("id", new lR(d<"Ó">(8111036255598908143L, var1), null, false));
+      var10004[2] = new FC("kind", new lR(d<"Ó">(8112479137675067136L, var1), null, false));
+      var10004[3] = new FC("listening", new lR(d<"Ó">(8112668072232664207L, var1), null, false));
+      var10004[4] = new FC("max", new lR(d<"Ó">(8112070809373341173L, var1), null, false));
+      var10004[5] = new FC("min", new lR(d<"Ó">(8112070809373341173L, var1), null, false));
       var10004[6] = new FC(
-         a<"q">(30497, 4247065131497824682L ^ var1), new lR(d<"Ó">(8112479137675067136L, var1), null, false)
+         "modes", new lR(d<"Ó">(8112479137675067136L, var1), null, false)
       );
       var10004[7] = new FC(
-         a<"q">(22513, 8279406148795564400L ^ var1), new lR(d<"Ó">(8112479137675067136L, var1), null, false)
+         "name", new lR(d<"Ó">(8112479137675067136L, var1), null, false)
       );
       var10004[8] = new FC(
-         a<"q">(27407, 5553407096564956549L ^ var1), new lR(d<"Ó">(8112070809373341173L, var1), null, false)
+         "number", new lR(d<"Ó">(8112070809373341173L, var1), null, false)
       );
       var10004[9] = new FC(
-         a<"q">(15569, 2892787169763420755L ^ var1), new lR(d<"Ó">(8112668072232664207L, var1), null, false)
+         "on", new lR(d<"Ó">(8112668072232664207L, var1), null, false)
       );
       var10004[10] = new FC(
-         a<"q">(892, 2490174283125478904L ^ var1), new lR(d<"Ó">(8111968845902112169L, var1), a<"q">(28112, 4939767087187704656L ^ var1), false)
+         "picks", new lR(d<"Ó">(8111968845902112169L, var1), "ProfileModePick", false)
       );
       var10004[11] = new FC(
-         a<"q">(11383, 5814070578175867633L ^ var1), new lR(d<"Ó">(8112070809373341173L, var1), null, false)
+         "step", new lR(d<"Ó">(8112070809373341173L, var1), null, false)
       );
       var10004[12] = new FC(
-         a<"q">(29722, 2716333934254793363L ^ var1), new lR(d<"Ó">(8112479137675067136L, var1), null, false)
+         "value", new lR(d<"Ó">(8112479137675067136L, var1), null, false)
       );
       super(new QR(var10003, List.of(var10004), List.of()), I3.class);
    }

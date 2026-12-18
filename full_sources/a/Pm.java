@@ -28,15 +28,15 @@ public class Pm extends PC<AX> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"u">(18556, 3305167239955327496L ^ var1),
+            "nametag",
             List.of(
-               new CNr(a<"u">(17403, 7117014425194013067L ^ var1), new lR(f9.c, a<"u">(21269, 4084419026089128300L ^ var1), false), false),
-               new CNr(a<"u">(22809, 2945800911409527662L ^ var1), new lR(f9.c, a<"u">(21269, 4084419026089128300L ^ var1), false), false),
-               new CNr(a<"u">(4706, 1940945399970033688L ^ var1), new lR(f9.B, a<"u">(2750, 6818416025951791304L ^ var1), true), true),
-               new CNr(a<"u">(8978, 2563339449624838497L ^ var1), new lR(f9.c, a<"u">(15667, 2823186915824852806L ^ var1), false), false),
-               new CNr(a<"u">(25917, 5344568643006203724L ^ var1), new lR(f9.c, a<"u">(15722, 7037180424490016536L ^ var1), false), false),
-               new CNr(a<"u">(14709, 5630123657012435726L ^ var1), new lR(f9.B, a<"u">(2750, 6818416025951791304L ^ var1), true), true),
-               new CNr(a<"u">(51, 3476887959537738315L ^ var1), new lR(f9.c, a<"u">(21269, 4084419026089128300L ^ var1), false), false)
+               new CNr("after", new lR(f9.c, "NametagPart", false), false),
+               new CNr("before", new lR(f9.c, "NametagPart", false), false),
+               new CNr("box", new lR(f9.B, "Tint", true), true),
+               new CNr("effects", new lR(f9.c, "NametagEffect", false), false),
+               new CNr("items", new lR(f9.c, "NametagItem", false), false),
+               new CNr("joined", new lR(f9.B, "Tint", true), true),
+               new CNr("middle", new lR(f9.c, "NametagPart", false), false)
             ),
             List.of(),
             List.of()

@@ -35,29 +35,29 @@ public class kH extends Z2<q4> {
 
    private kH(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"j">(1490, 1696140942456640410L ^ var1);
+      String var10003 = "text-input";
       List var10004 = List.of(
-         new rr(a<"j">(29607, 4961613375027160546L ^ var1), new lR(d<"Ö">(1387203513407831131L, var1), null, false), false),
-         new rr(a<"j">(21727, 5103574656831062663L ^ var1), new lR(d<"Ö">(1387203513407831131L, var1), null, false), false),
-         new rr(a<"j">(25533, 7033032764050454006L ^ var1), new lR(d<"Ö">(1391076980658139637L, var1), null, false), false),
-         new rr(a<"j">(15299, 7872452657101630849L ^ var1), new lR(d<"Ö">(1391587508324842163L, var1), null, false), false),
-         new rr(a<"j">(6282, 3431357442304134860L ^ var1), new lR(d<"Ö">(1390853572079756119L, var1), null, false), false),
-         new rr(a<"j">(27824, 5339527219238091513L ^ var1), new lR(d<"Ö">(1387203513407831131L, var1), null, false), false),
-         new rr(a<"j">(6211, 3737513984288673304L ^ var1), new lR(d<"Ö">(1390853572079756119L, var1), null, false), false),
-         new rr(a<"j">(5811, 6941242142444863742L ^ var1), new lR(d<"Ö">(1390853572079756119L, var1), null, false), true)
+         new rr("autofocus", new lR(d<"Ö">(1387203513407831131L, var1), null, false), false),
+         new rr("keepSelection", new lR(d<"Ö">(1387203513407831131L, var1), null, false), false),
+         new rr("limit", new lR(d<"Ö">(1391076980658139637L, var1), null, false), false),
+         new rr("overhang", new lR(d<"Ö">(1391587508324842163L, var1), null, false), false),
+         new rr("placeholder", new lR(d<"Ö">(1390853572079756119L, var1), null, false), false),
+         new rr("selected", new lR(d<"Ö">(1387203513407831131L, var1), null, false), false),
+         new rr("suggestion", new lR(d<"Ö">(1390853572079756119L, var1), null, false), false),
+         new rr("value", new lR(d<"Ö">(1390853572079756119L, var1), null, false), true)
       );
       Bn[] var10005 = new Bn[11];
-      var10005[0] = new Bn(a<"j">(25533, 4052851480551175677L ^ var1), null);
-      var10005[1] = new Bn(a<"j">(19499, 4923690269000833640L ^ var1), new lR(d<"Ö">(1390853572079756119L, var1), null, false));
-      var10005[2] = new Bn(a<"j">(26662, 6211846302440210025L ^ var1), null);
-      var10005[3] = new Bn(a<"j">(16182, 4598779644635277679L ^ var1), null);
-      var10005[4] = new Bn(a<"j">(10078, 5180814645053911327L ^ var1), null);
-      var10005[5] = new Bn(a<"j">(9802, 4372946966866096142L ^ var1), null);
-      var10005[6] = new Bn(a<"j">(10744, 2672987420119957430L ^ var1), null);
-      var10005[7] = new Bn(a<"j">(12771, 9085548740031440809L ^ var1), null);
-      var10005[8] = new Bn(a<"j">(20628, 8227295747403384531L ^ var1), null);
-      var10005[9] = new Bn(a<"j">(14091, 350711971920175441L ^ var1), null);
-      var10005[10] = new Bn(a<"j">(28428, 3884665849797654848L ^ var1), null);
+      var10005[0] = new Bn("blur", null);
+      var10005[1] = new Bn("change", new lR(d<"Ö">(1390853572079756119L, var1), null, false));
+      var10005[2] = new Bn("click", null);
+      var10005[3] = new Bn("context-menu", null);
+      var10005[4] = new Bn("context-press", null);
+      var10005[5] = new Bn("double-click", null);
+      var10005[6] = new Bn("drag-cancel", null);
+      var10005[7] = new Bn("drag-start", null);
+      var10005[8] = new Bn("middle-press", null);
+      var10005[9] = new Bn("press", null);
+      var10005[10] = new Bn("submit", null);
       super(new C7(var10003, var10004, List.of(var10005)), q4.class);
    }
 

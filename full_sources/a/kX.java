@@ -34,24 +34,24 @@ public class kX extends Z2<qT> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"t">(26165, 3934597622348166540L ^ var1),
+            "slider",
             List.of(
-               new rr(a<"t">(7540, 874148110914277071L ^ var1), new lR(b<"k">(-962967282980854286L, var1), null, false), false),
-               new rr(a<"t">(16751, 7881492397709791967L ^ var1), new lR(b<"k">(-962967282980854286L, var1), null, false), false),
-               new rr(a<"t">(14828, 3861471918453484112L ^ var1), new lR(b<"k">(-963437189431931171L, var1), null, false), false),
-               new rr(a<"t">(2247, 3956846223438830452L ^ var1), new lR(b<"k">(-962967282980854286L, var1), null, false), false),
-               new rr(a<"t">(8608, 7368638880885862934L ^ var1), new lR(b<"k">(-962967282980854286L, var1), null, false), false)
+               new rr("max", new lR(b<"k">(-962967282980854286L, var1), null, false), false),
+               new rr("min", new lR(b<"k">(-962967282980854286L, var1), null, false), false),
+               new rr("selected", new lR(b<"k">(-963437189431931171L, var1), null, false), false),
+               new rr("step", new lR(b<"k">(-962967282980854286L, var1), null, false), false),
+               new rr("value", new lR(b<"k">(-962967282980854286L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"t">(11452, 1452381327649603330L ^ var1), new lR(b<"k">(-962967282980854286L, var1), null, false)),
-               new Bn(a<"t">(4003, 33958592643259409L ^ var1), null),
-               new Bn(a<"t">(17149, 6505106264390832458L ^ var1), null),
-               new Bn(a<"t">(14245, 5752898258035074077L ^ var1), null),
-               new Bn(a<"t">(2404, 106559513453845200L ^ var1), null),
-               new Bn(a<"t">(21837, 1957657469540140792L ^ var1), null),
-               new Bn(a<"t">(7433, 2310339522623524534L ^ var1), null),
-               new Bn(a<"t">(20849, 2553023589219369664L ^ var1), null),
-               new Bn(a<"t">(12681, 7697952814014292531L ^ var1), null)
+               new Bn("change", new lR(b<"k">(-962967282980854286L, var1), null, false)),
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qT.class

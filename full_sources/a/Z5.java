@@ -34,25 +34,25 @@ public class Z5 extends Z2<Iu> {
       long var4 = ((long)var1 << 48 | (long)var2 << 48 >>> 16 | (long)var3 << 32 >>> 32) ^ a;
       super(
          new C7(
-            a<"e">(32472, 7021192309359813807L ^ var4),
+            "feature-card",
             List.of(
-               new rr(a<"e">(8768, 3232234570318575678L ^ var4), new lR(b<"ì">(-4881911020058593217L, var4), null, false), false),
-               new rr(a<"e">(26862, 3477275762672382610L ^ var4), new lR(b<"ì">(-4881911020058593217L, var4), null, false), false),
-               new rr(a<"e">(710, 6924407496466356406L ^ var4), new lR(b<"ì">(-4881911020058593217L, var4), null, false), false),
-               new rr(a<"e">(10685, 3633634823273706438L ^ var4), new lR(b<"ì">(-4881911020058593217L, var4), null, false), false),
-               new rr(a<"e">(17025, 7919020725630114040L ^ var4), new lR(b<"ì">(-4881911020058593217L, var4), null, false), false)
+               new rr("active", new lR(b<"ì">(-4881911020058593217L, var4), null, false), false),
+               new rr("asked", new lR(b<"ì">(-4881911020058593217L, var4), null, false), false),
+               new rr("opened", new lR(b<"ì">(-4881911020058593217L, var4), null, false), false),
+               new rr("selected", new lR(b<"ì">(-4881911020058593217L, var4), null, false), false),
+               new rr("warned", new lR(b<"ì">(-4881911020058593217L, var4), null, false), false)
             ),
             List.of(
-               new Bn(a<"e">(15515, 4761196455219619567L ^ var4), null),
-               new Bn(a<"e">(27720, 1182706417847187005L ^ var4), null),
-               new Bn(a<"e">(24317, 3451943545000592512L ^ var4), null),
-               new Bn(a<"e">(8426, 4985177446732593808L ^ var4), null),
-               new Bn(a<"e">(31188, 1669757883933074347L ^ var4), null),
-               new Bn(a<"e">(29141, 6433445131307363235L ^ var4), null),
-               new Bn(a<"e">(31025, 2183370279107044160L ^ var4), null),
-               new Bn(a<"e">(22777, 5945257097741861515L ^ var4), null),
-               new Bn(a<"e">(537, 1774712025801250922L ^ var4), new lR(b<"ì">(-4885730724411090093L, var4), a<"e">(21348, 6195747682359281920L ^ var4), false)),
-               new Bn(a<"e">(15359, 4019182169253962119L ^ var4), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("hover", null),
+               new Bn("middle-press", null),
+               new Bn("open", new lR(b<"ì">(-4885730724411090093L, var4), "Bounds", false)),
+               new Bn("press", null)
             )
          ),
          Iu.class

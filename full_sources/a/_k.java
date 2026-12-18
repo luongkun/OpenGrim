@@ -40,14 +40,14 @@ public class _k extends _A<C0d> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"u">(19241, 2255571340410159132L ^ var1),
+            "FeatureRow",
             List.of(
-               new FC(a<"u">(8104, 515816437678888089L ^ var1), new lR(f9.B, a<"u">(11474, 6216120516637157349L ^ var1), false)),
-               new FC(a<"u">(6170, 1120114956329341736L ^ var1), new lR(f9.q, null, false)),
-               new FC(a<"u">(28430, 5162938171650057274L ^ var1), new lR(f9.K, null, false)),
-               new FC(a<"u">(29188, 8560108411454372146L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"u">(7608, 6005329995833104008L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"u">(6127, 6350990511605046492L ^ var1), new lR(f9.B, a<"u">(11474, 6216120516637157349L ^ var1), false))
+               new FC("dim", new lR(f9.B, "Tint", false)),
+               new FC("held", new lR(f9.q, null, false)),
+               new FC("id", new lR(f9.K, null, false)),
+               new FC("key", new lR(f9.U, null, false)),
+               new FC("name", new lR(f9.U, null, false)),
+               new FC("paint", new lR(f9.B, "Tint", false))
             ),
             List.of()
          ),

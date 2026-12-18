@@ -35,77 +35,77 @@ public class Xz extends PC<bp> {
 
    private Xz(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"w">(8477, 2232298468186267052L ^ var1);
+      String var10003 = "market-rule-form";
       CNr[] var10004 = new CNr[13];
-      var10004[0] = new CNr(a<"w">(19304, 4325691781324011471L ^ var1), new lR(d<"$">(968132510323245448L, var1), null, false), true);
+      var10004[0] = new CNr("button", new lR(d<"$">(968132510323245448L, var1), null, false), true);
       var10004[1] = new CNr(
-         a<"w">(4963, 305634675036499921L ^ var1), new lR(d<"$">(967195363969316892L, var1), a<"w">(17386, 1872884087195926347L ^ var1), false), false
+         "enchantments", new lR(d<"$">(967195363969316892L, var1), "MarketListRow", false), false
       );
       var10004[2] = new CNr(
-         a<"w">(14353, 1223732382437967035L ^ var1), new lR(d<"$">(967195363969316892L, var1), a<"w">(7778, 6207889984933733074L ^ var1), false), false
+         "entries", new lR(d<"$">(967195363969316892L, var1), "MarketPickEntry", false), false
       );
       var10004[3] = new CNr(
-         a<"w">(9736, 6594503825039465142L ^ var1), new lR(d<"$">(967195363969316892L, var1), a<"w">(17386, 1872884087195926347L ^ var1), false), false
+         "forbidden", new lR(d<"$">(967195363969316892L, var1), "MarketListRow", false), false
       );
-      var10004[4] = new CNr(a<"w">(31349, 3585436929703790272L ^ var1), new lR(d<"$">(968132510323245448L, var1), null, false), true);
+      var10004[4] = new CNr("itemName", new lR(d<"$">(968132510323245448L, var1), null, false), true);
       var10004[5] = new CNr(
-         a<"w">(13457, 9190483405981386808L ^ var1), new lR(d<"$">(964663028404044831L, var1), a<"w">(18040, 2140408005208472280L ^ var1), true), true
+         "itemTint", new lR(d<"$">(964663028404044831L, var1), "Color", true), true
       );
       var10004[6] = new CNr(
-         a<"w">(1109, 6243211942873184494L ^ var1), new lR(d<"$">(964663028404044831L, var1), a<"w">(3252, 2787696623161290806L ^ var1), true), true
+         "look", new lR(d<"$">(964663028404044831L, var1), "ItemLook", true), true
       );
       var10004[7] = new CNr(
-         a<"w">(31308, 2686014166899050211L ^ var1), new lR(d<"$">(968056222110081762L, var1), null, false), true
+         "picking", new lR(d<"$">(968056222110081762L, var1), null, false), true
       );
       var10004[8] = new CNr(
-         a<"w">(17888, 8528866645567076711L ^ var1), new lR(d<"$">(967305534609396680L, var1), null, false), true
+         "popup", new lR(d<"$">(967305534609396680L, var1), null, false), true
       );
       var10004[9] = new CNr(
-         a<"w">(24288, 2682226657528767054L ^ var1), new lR(d<"$">(967195363969316892L, var1), a<"w">(7549, 5150717046139134414L ^ var1), false), false
+         "rowMenus", new lR(d<"$">(967195363969316892L, var1), "Opening", false), false
       );
       var10004[10] = new CNr(
-         a<"w">(27039, 3200021689317512474L ^ var1), new lR(d<"$">(968132510323245448L, var1), null, false), true
+         "search", new lR(d<"$">(968132510323245448L, var1), null, false), true
       );
       var10004[11] = new CNr(
-         a<"w">(30797, 5314426508609307878L ^ var1), new lR(d<"$">(967305534609396680L, var1), null, false), true
+         "shown", new lR(d<"$">(967305534609396680L, var1), null, false), true
       );
       var10004[12] = new CNr(
-         a<"w">(7664, 4971895543494353224L ^ var1), new lR(d<"$">(968132510323245448L, var1), null, false), true
+         "title", new lR(d<"$">(968132510323245448L, var1), null, false), true
       );
       List var4 = List.of(var10004);
       Fn[] var10005 = new Fn[17];
-      var10005[0] = new Fn(a<"w">(6996, 8558653637818361837L ^ var1), List.of());
-      var10005[1] = new Fn(a<"w">(21827, 165819299467684340L ^ var1), List.of());
-      var10005[2] = new Fn(a<"w">(25664, 5424279288197437635L ^ var1), List.of());
-      var10005[3] = new Fn(a<"w">(2633, 1302381790501353189L ^ var1), List.of());
-      var10005[4] = new Fn(a<"w">(31152, 166737332248462621L ^ var1), List.of());
-      var10005[5] = new Fn(a<"w">(9967, 7941189080005352016L ^ var1), List.of());
-      var10005[6] = new Fn(a<"w">(16335, 6573851843144975211L ^ var1), List.of());
-      var10005[7] = new Fn(a<"w">(13752, 1980402972927002884L ^ var1), List.of());
-      var10005[8] = new Fn(a<"w">(26013, 5858182036662311207L ^ var1), List.of());
+      var10005[0] = new Fn("addEnchantment", List.of());
+      var10005[1] = new Fn("addForbidden", List.of());
+      var10005[2] = new Fn("close", List.of());
+      var10005[3] = new Fn("closePicker", List.of());
+      var10005[4] = new Fn("closePopup", List.of());
+      var10005[5] = new Fn("closeRowMenu", List.of());
+      var10005[6] = new Fn("confirmPopup", List.of());
+      var10005[7] = new Fn("deleteRow", List.of());
+      var10005[8] = new Fn("editRow", List.of());
       var10005[9] = new Fn(
-         a<"w">(1039, 5427345709130856587L ^ var1), List.of(new lR(d<"$">(964663028404044831L, var1), a<"w">(17386, 1872884087195926347L ^ var1), false))
+         "openEnchantmentMenu", List.of(new lR(d<"$">(964663028404044831L, var1), "MarketListRow", false))
       );
       var10005[10] = new Fn(
-         a<"w">(16329, 6415857586221810538L ^ var1), List.of(new lR(d<"$">(964663028404044831L, var1), a<"w">(17386, 1872884087195926347L ^ var1), false))
+         "openForbiddenMenu", List.of(new lR(d<"$">(964663028404044831L, var1), "MarketListRow", false))
       );
-      var10005[11] = new Fn(a<"w">(8731, 4906684755283254969L ^ var1), List.of());
-      var10005[12] = new Fn(a<"w">(18086, 7130925807521561104L ^ var1), List.of());
-      var10005[13] = new Fn(a<"w">(27294, 2134701909809780255L ^ var1), List.of());
+      var10005[11] = new Fn("openLore", List.of());
+      var10005[12] = new Fn("openName", List.of());
+      var10005[13] = new Fn("openPicker", List.of());
       var10005[14] = new Fn(
-         a<"w">(6772, 2322475473188955857L ^ var1), List.of(new lR(d<"$">(967305534609396680L, var1), null, false))
+         "pickItem", List.of(new lR(d<"$">(967305534609396680L, var1), null, false))
       );
-      var10005[15] = new Fn(a<"w">(22998, 2124213852478399842L ^ var1), List.of());
-      var10005[16] = new Fn(a<"w">(28182, 2708672423979995802L ^ var1), List.of());
+      var10005[15] = new Fn("save", List.of());
+      var10005[16] = new Fn("searchItems", List.of());
       super(
          new ma(
             var10003,
             var4,
             List.of(var10005),
             List.of(
-               new eg(a<"w">(28220, 6257942199436989116L ^ var1), a<"w">(6759, 691355614397146831L ^ var1)),
-               new eg(a<"w">(23487, 2437855624879433529L ^ var1), a<"w">(21586, 6719620969027528948L ^ var1)),
-               new eg(a<"w">(23149, 9112323042377787088L ^ var1), a<"w">(21586, 6719620969027528948L ^ var1))
+               new eg("field", "enchantment-field"),
+               new eg("popupOptions", "option-list"),
+               new eg("prices", "option-list")
             )
          ),
          bp.class

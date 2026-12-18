@@ -35,121 +35,121 @@ public class XU extends PC<nn> {
 
    private XU(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"p">(23287, 5136638746447212610L ^ var1);
+      String var10003 = "friends-panel";
       CNr[] var10004 = new CNr[30];
-      var10004[0] = new CNr(a<"p">(16717, 5141941546431835125L ^ var1), new lR(d<"ñ">(-7277490509582204655L, var1), null, false), true);
-      var10004[1] = new CNr(a<"p">(24693, 5960883060180699903L ^ var1), new lR(d<"ñ">(-7277441983800109066L, var1), null, false), true);
-      var10004[2] = new CNr(a<"p">(25314, 8337586210753005675L ^ var1), new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true);
+      var10004[0] = new CNr("activity", new lR(d<"ñ">(-7277490509582204655L, var1), null, false), true);
+      var10004[1] = new CNr("expanded", new lR(d<"ñ">(-7277441983800109066L, var1), null, false), true);
+      var10004[2] = new CNr("friendsRewind", new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true);
       var10004[3] = new CNr(
-         a<"p">(4811, 1550278353850054729L ^ var1), new lR(d<"ñ">(-7276857227567135848L, var1), a<"p">(15477, 2826636968115574485L ^ var1), false), false
+         "incoming", new lR(d<"ñ">(-7276857227567135848L, var1), "Friend", false), false
       );
-      var10004[4] = new CNr(a<"p">(13418, 5089036085252202195L ^ var1), new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true);
-      var10004[5] = new CNr(a<"p">(32235, 4102984625917056854L ^ var1), new lR(d<"ñ">(-7277441983800109066L, var1), null, false), true);
+      var10004[4] = new CNr("incomingCount", new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true);
+      var10004[5] = new CNr("incomingOpen", new lR(d<"ñ">(-7277441983800109066L, var1), null, false), true);
       var10004[6] = new CNr(
-         a<"p">(6363, 4152166229910205048L ^ var1), new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
+         "limit", new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
       );
       var10004[7] = new CNr(
-         a<"p">(2112, 6489135342042096378L ^ var1), new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
+         "menu", new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
       );
       var10004[8] = new CNr(
-         a<"p">(17990, 1936381571040898248L ^ var1), new lR(d<"ñ">(-7276857227567135848L, var1), a<"p">(15477, 2826636968115574485L ^ var1), false), false
+         "minecraft", new lR(d<"ñ">(-7276857227567135848L, var1), "Friend", false), false
       );
       var10004[9] = new CNr(
-         a<"p">(25679, 6242196326078762740L ^ var1), new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
+         "minecraftCount", new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
       );
       var10004[10] = new CNr(
-         a<"p">(3736, 5265296991882847275L ^ var1), new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
+         "minecraftRewind", new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
       );
       var10004[11] = new CNr(
-         a<"p">(21284, 8622581674372921742L ^ var1), new lR(d<"ñ">(-7277490509582204655L, var1), null, false), true
+         "name", new lR(d<"ñ">(-7277490509582204655L, var1), null, false), true
       );
       var10004[12] = new CNr(
-         a<"p">(12198, 6970877615524316418L ^ var1), new lR(d<"ñ">(-7276857227567135848L, var1), a<"p">(15477, 2826636968115574485L ^ var1), false), false
+         "offline", new lR(d<"ñ">(-7276857227567135848L, var1), "Friend", false), false
       );
       var10004[13] = new CNr(
-         a<"p">(4180, 8794834586018527959L ^ var1), new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
+         "offlineCount", new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
       );
       var10004[14] = new CNr(
-         a<"p">(3556, 3707979268322371439L ^ var1), new lR(d<"ñ">(-7277441983800109066L, var1), null, false), true
+         "offlineOpen", new lR(d<"ñ">(-7277441983800109066L, var1), null, false), true
       );
       var10004[15] = new CNr(
-         a<"p">(5817, 5066492976397663240L ^ var1), new lR(d<"ñ">(-7276857227567135848L, var1), a<"p">(15477, 2826636968115574485L ^ var1), false), false
+         "online", new lR(d<"ñ">(-7276857227567135848L, var1), "Friend", false), false
       );
       var10004[16] = new CNr(
-         a<"p">(12483, 3698969732820245068L ^ var1), new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
+         "onlineCount", new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
       );
       var10004[17] = new CNr(
-         a<"p">(9207, 18496113766762865L ^ var1), new lR(d<"ñ">(-7277441983800109066L, var1), null, false), true
+         "onlineOpen", new lR(d<"ñ">(-7277441983800109066L, var1), null, false), true
       );
       var10004[18] = new CNr(
-         a<"p">(18562, 6775150833177518598L ^ var1), new lR(d<"ñ">(-7276857227567135848L, var1), a<"p">(15477, 2826636968115574485L ^ var1), false), false
+         "outgoing", new lR(d<"ñ">(-7276857227567135848L, var1), "Friend", false), false
       );
       var10004[19] = new CNr(
-         a<"p">(23475, 7811115814180122909L ^ var1), new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
+         "outgoingCount", new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
       );
       var10004[20] = new CNr(
-         a<"p">(20760, 7451929226379459508L ^ var1), new lR(d<"ñ">(-7277441983800109066L, var1), null, false), true
+         "outgoingOpen", new lR(d<"ñ">(-7277441983800109066L, var1), null, false), true
       );
       var10004[21] = new CNr(
-         a<"p">(32037, 2599045902231721860L ^ var1), new lR(d<"ñ">(-7277100846273342453L, var1), a<"p">(25766, 1055158534940053010L ^ var1), true), true
+         "picture", new lR(d<"ñ">(-7277100846273342453L, var1), "Picture", true), true
       );
       var10004[22] = new CNr(
-         a<"p">(32105, 1147309827803830219L ^ var1), new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
+         "requestsRewind", new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
       );
       var10004[23] = new CNr(
-         a<"p">(8659, 831380990127704949L ^ var1), new lR(d<"ñ">(-7277490509582204655L, var1), null, false), true
+         "search", new lR(d<"ñ">(-7277490509582204655L, var1), null, false), true
       );
       var10004[24] = new CNr(
-         a<"p">(8887, 1517522493511927826L ^ var1), new lR(d<"ñ">(-7277441983800109066L, var1), null, false), true
+         "served", new lR(d<"ñ">(-7277441983800109066L, var1), null, false), true
       );
       var10004[25] = new CNr(
-         a<"p">(22411, 5752835408131194115L ^ var1), new lR(d<"ñ">(-7277100846273342453L, var1), a<"p">(25766, 1055158534940053010L ^ var1), true), true
+         "server", new lR(d<"ñ">(-7277100846273342453L, var1), "Picture", true), true
       );
       var10004[26] = new CNr(
-         a<"p">(21567, 8769877017248464528L ^ var1), new lR(d<"ñ">(-7277441983800109066L, var1), null, false), true
+         "settings", new lR(d<"ñ">(-7277441983800109066L, var1), null, false), true
       );
       var10004[27] = new CNr(
-         a<"p">(26199, 4098910237612133595L ^ var1), new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
+         "tab", new lR(d<"ñ">(-7277121237269494978L, var1), null, false), true
       );
       var10004[28] = new CNr(
-         a<"p">(12010, 7431053074556126319L ^ var1), new lR(d<"ñ">(-7277210823707692279L, var1), null, false), true
+         "tall", new lR(d<"ñ">(-7277210823707692279L, var1), null, false), true
       );
       var10004[29] = new CNr(
-         a<"p">(5115, 1355922761485924730L ^ var1), new lR(d<"ñ">(-7277490509582204655L, var1), null, false), true
+         "target", new lR(d<"ñ">(-7277490509582204655L, var1), null, false), true
       );
       List var4 = List.of(var10004);
       Fn[] var10005 = new Fn[13];
-      var10005[0] = new Fn(a<"p">(21867, 3705725636908417003L ^ var1), List.of(new lR(d<"ñ">(-7277121237269494978L, var1), null, false)));
-      var10005[1] = new Fn(a<"p">(21348, 6733079885766162906L ^ var1), List.of());
-      var10005[2] = new Fn(a<"p">(14964, 5245520858550931676L ^ var1), List.of(new lR(d<"ñ">(-7277121237269494978L, var1), null, false)));
-      var10005[3] = new Fn(a<"p">(20109, 5293793705590023204L ^ var1), List.of());
-      var10005[4] = new Fn(a<"p">(11860, 4462823052255888610L ^ var1), List.of());
-      var10005[5] = new Fn(a<"p">(9679, 2573062790146822000L ^ var1), List.of(new lR(d<"ñ">(-7277121237269494978L, var1), null, false)));
+      var10005[0] = new Fn("accept", List.of(new lR(d<"ñ">(-7277121237269494978L, var1), null, false)));
+      var10005[1] = new Fn("add", List.of());
+      var10005[2] = new Fn("cancel", List.of(new lR(d<"ñ">(-7277121237269494978L, var1), null, false)));
+      var10005[3] = new Fn("closeMenu", List.of());
+      var10005[4] = new Fn("closeSettings", List.of());
+      var10005[5] = new Fn("copy", List.of(new lR(d<"ñ">(-7277121237269494978L, var1), null, false)));
       var10005[6] = new Fn(
-         a<"p">(11940, 5976808706692940824L ^ var1), List.of(new lR(d<"ñ">(-7277121237269494978L, var1), null, false))
+         "decline", List.of(new lR(d<"ñ">(-7277121237269494978L, var1), null, false))
       );
       var10005[7] = new Fn(
-         a<"p">(2067, 1732900180859167380L ^ var1), List.of(new lR(d<"ñ">(-7277121237269494978L, var1), null, false))
+         "fold", List.of(new lR(d<"ñ">(-7277121237269494978L, var1), null, false))
       );
       var10005[8] = new Fn(
-         a<"p">(15631, 6605069935559710594L ^ var1), List.of(new lR(d<"ñ">(-7277121237269494978L, var1), null, false))
+         "openMenu", List.of(new lR(d<"ñ">(-7277121237269494978L, var1), null, false))
       );
-      var10005[9] = new Fn(a<"p">(27041, 5375684846060192534L ^ var1), List.of());
+      var10005[9] = new Fn("openSettings", List.of());
       var10005[10] = new Fn(
-         a<"p">(9346, 7714427261897117201L ^ var1), List.of(new lR(d<"ñ">(-7277121237269494978L, var1), null, false))
+         "pick", List.of(new lR(d<"ñ">(-7277121237269494978L, var1), null, false))
       );
       var10005[11] = new Fn(
-         a<"p">(10191, 9220275475804753252L ^ var1), List.of(new lR(d<"ñ">(-7277121237269494978L, var1), null, false))
+         "remove", List.of(new lR(d<"ñ">(-7277121237269494978L, var1), null, false))
       );
-      var10005[12] = new Fn(a<"p">(19044, 5388900327634297044L ^ var1), List.of());
+      var10005[12] = new Fn("toggle", List.of());
       super(
          new ma(
             var10003,
             var4,
             List.of(var10005),
             List.of(
-               new eg(a<"p">(14815, 7878829043418796914L ^ var1), a<"p">(18726, 6509359864957625268L ^ var1)),
-               new eg(a<"p">(27260, 6414792670696358094L ^ var1), a<"p">(14531, 422263190720123492L ^ var1))
+               new eg("adding", "add-friend"),
+               new eg("profile", "profile-settings")
             )
          ),
          nn.class

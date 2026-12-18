@@ -39,13 +39,13 @@ public class _b extends _A<Sn> {
       var1 = c ^ var1;
       super(
          new QR(
-            a<"w">(13583, 1793396998801148967L ^ var1),
+            "EspPlacement",
             List.of(
-               new FC(a<"w">(19580, 3501595687587165520L ^ var1), new lR(b<"t">(-356188569236900768L, var1), null, false)),
-               new FC(a<"w">(11708, 4190444227086505105L ^ var1), new lR(b<"t">(-356188569236900768L, var1), null, false)),
-               new FC(a<"w">(17808, 1679328582287965369L ^ var1), new lR(b<"t">(-356188569236900768L, var1), null, false)),
-               new FC(a<"w">(14404, 4690067857647714666L ^ var1), new lR(b<"t">(-357681506421497369L, var1), null, false)),
-               new FC(a<"w">(26631, 8454220543122182440L ^ var1), new lR(b<"t">(-356188569236900768L, var1), null, false))
+               new FC("anchor", new lR(b<"t">(-356188569236900768L, var1), null, false)),
+               new FC("index", new lR(b<"t">(-356188569236900768L, var1), null, false)),
+               new FC("piece", new lR(b<"t">(-356188569236900768L, var1), null, false)),
+               new FC("removing", new lR(b<"t">(-357681506421497369L, var1), null, false)),
+               new FC("side", new lR(b<"t">(-356188569236900768L, var1), null, false))
             ),
             List.of()
          ),

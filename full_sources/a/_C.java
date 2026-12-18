@@ -36,10 +36,10 @@ public class _C extends _A<dU> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"a">(2287, 6891818566498805108L ^ var1),
+            "ProfileHeading",
             List.of(
-               new FC(a<"a">(21758, 6304963267495737702L ^ var1), new lR(b<"$">(6858115050442275347L, var1), null, false)),
-               new FC(a<"a">(3944, 3607851183308301041L ^ var1), new lR(b<"$">(6857549068339192224L, var1), null, false))
+               new FC("id", new lR(b<"$">(6858115050442275347L, var1), null, false)),
+               new FC("name", new lR(b<"$">(6857549068339192224L, var1), null, false))
             ),
             List.of()
          ),

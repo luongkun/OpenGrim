@@ -35,52 +35,52 @@ public class Xw extends PC<CES> {
 
    private Xw(long var1, int var3) {
       long var4 = (var1 << 32 | (long)var3 << 32 >>> 32) ^ a;
-      String var10003 = a<"g">(7476, 5133603409781601316L ^ var4);
+      String var10003 = "profile-card";
       List var10004 = List.of(
-         new CNr(a<"g">(31965, 936376109632116187L ^ var4), new lR(d<"J">(3131159399947879571L, var4), a<"g">(18748, 3459809929957072942L ^ var4), true), true),
+         new CNr("avatar", new lR(d<"J">(3131159399947879571L, var4), "Picture", true), true),
          new CNr(
-            a<"g">(14848, 1774416041343587093L ^ var4), new lR(d<"J">(3132973732542539503L, var4), a<"g">(21972, 2966084612369972418L ^ var4), false), false
+            "first", new lR(d<"J">(3132973732542539503L, var4), "ProfileRow", false), false
          ),
          new CNr(
-            a<"g">(13350, 5034194522841193771L ^ var4), new lR(d<"J">(3132973732542539503L, var4), a<"g">(21972, 2966084612369972418L ^ var4), false), false
+            "inner", new lR(d<"J">(3132973732542539503L, var4), "ProfileRow", false), false
          ),
-         new CNr(a<"g">(24111, 5996919034164803367L ^ var4), new lR(d<"J">(3132317814315591692L, var4), null, false), true),
-         new CNr(a<"g">(28695, 6468375225241721104L ^ var4), new lR(d<"J">(3132317814315591692L, var4), null, false), true),
-         new CNr(a<"g">(26068, 1904747735244688576L ^ var4), new lR(d<"J">(3132404942533458404L, var4), null, false), true),
-         new CNr(a<"g">(29034, 6400770166862764136L ^ var4), new lR(d<"J">(3133169733807320765L, var4), null, false), true),
+         new CNr("innerTitle", new lR(d<"J">(3132317814315591692L, var4), null, false), true),
+         new CNr("name", new lR(d<"J">(3132317814315591692L, var4), null, false), true),
+         new CNr("open", new lR(d<"J">(3132404942533458404L, var4), null, false), true),
+         new CNr("opened", new lR(d<"J">(3133169733807320765L, var4), null, false), true),
          new CNr(
-            a<"g">(21054, 101128786696469295L ^ var4), new lR(d<"J">(3132973732542539503L, var4), a<"g">(21972, 2966084612369972418L ^ var4), false), false
+            "second", new lR(d<"J">(3132973732542539503L, var4), "ProfileRow", false), false
          ),
-         new CNr(a<"g">(25264, 9011188693583449018L ^ var4), new lR(d<"J">(3132317814315591692L, var4), null, false), true)
+         new CNr("uid", new lR(d<"J">(3132317814315591692L, var4), null, false), true)
       );
-      Fn[] var10005 = new Fn[b<"e">(11539, 3064161810422258166L ^ var4)];
+      Fn[] var10005 = new Fn[12];
       var10005[0] = new Fn(
-         a<"g">(3680, 6293992625137493861L ^ var4),
+         "bindKey",
          List.of(new lR(d<"J">(3133169733807320765L, var4), null, false), new lR(d<"J">(3133169733807320765L, var4), null, false))
       );
-      var10005[1] = new Fn(a<"g">(22451, 2286289662790663859L ^ var4), List.of());
-      var10005[2] = new Fn(a<"g">(27364, 1303333559565796335L ^ var4), List.of());
-      var10005[3] = new Fn(a<"g">(2393, 2274767694865834069L ^ var4), List.of());
-      var10005[4] = new Fn(a<"g">(17814, 5581963424250031233L ^ var4), List.of());
-      var10005[5] = new Fn(a<"g">(19867, 1476858021672838298L ^ var4), List.of(new lR(d<"J">(3133169733807320765L, var4), null, false)));
-      var10005[b<"e">(25096, 5494999178780546796L ^ var4)] = new Fn(
-         a<"g">(19885, 8985821877343904931L ^ var4), List.of(new lR(d<"J">(3133169733807320765L, var4), null, false))
+      var10005[1] = new Fn("closeCategory", List.of());
+      var10005[2] = new Fn("destruct", List.of());
+      var10005[3] = new Fn("dismiss", List.of());
+      var10005[4] = new Fn("editTheme", List.of());
+      var10005[5] = new Fn("listen", List.of(new lR(d<"J">(3133169733807320765L, var4), null, false)));
+      var10005[6] = new Fn(
+         "openCategory", List.of(new lR(d<"J">(3133169733807320765L, var4), null, false))
       );
-      var10005[b<"e">(16984, 4487280367091300030L ^ var4)] = new Fn(
-         a<"g">(15154, 7942423211404759613L ^ var4),
+      var10005[7] = new Fn(
+         "pick",
          List.of(new lR(d<"J">(3133169733807320765L, var4), null, false), new lR(d<"J">(3133169733807320765L, var4), null, false))
       );
-      var10005[b<"e">(21283, 7880577604508690370L ^ var4)] = new Fn(
-         a<"g">(16129, 879814823453267458L ^ var4),
+      var10005[8] = new Fn(
+         "slide",
          List.of(new lR(d<"J">(3133169733807320765L, var4), null, false), new lR(d<"J">(3133162081192666231L, var4), null, false))
       );
-      var10005[b<"e">(6887, 3434980366994632192L ^ var4)] = new Fn(
-         a<"g">(9042, 7563701079664953942L ^ var4), List.of(new lR(d<"J">(3133169733807320765L, var4), null, false))
+      var10005[9] = new Fn(
+         "stopListening", List.of(new lR(d<"J">(3133169733807320765L, var4), null, false))
       );
-      var10005[b<"e">(6296, 1054810482084342906L ^ var4)] = new Fn(
-         a<"g">(17206, 3286991755401292351L ^ var4), List.of(new lR(d<"J">(3133169733807320765L, var4), null, false))
+      var10005[10] = new Fn(
+         "toggle", List.of(new lR(d<"J">(3133169733807320765L, var4), null, false))
       );
-      var10005[b<"e">(2433, 4912228451663641953L ^ var4)] = new Fn(a<"g">(3645, 6592363898524411694L ^ var4), List.of());
+      var10005[11] = new Fn("toggleOpen", List.of());
       super(new ma(var10003, var10004, List.of(var10005), List.of()), CES.class);
    }
 

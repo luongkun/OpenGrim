@@ -34,24 +34,24 @@ public class ZO extends Z2<qo> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"b">(18216, 5356108694223921509L ^ var1),
+            "color-area",
             List.of(
-               new rr(a<"b">(16136, 3166235241736952129L ^ var1), new lR(b<"Ó">(9074023808785150003L, var1), null, false), false),
-               new rr(a<"b">(3947, 5692756560441239853L ^ var1), new lR(b<"Ó">(9074023808785150003L, var1), null, false), false),
-               new rr(a<"b">(24224, 5360300979728529643L ^ var1), new lR(b<"Ó">(9074023808785150003L, var1), null, false), false),
-               new rr(a<"b">(15396, 3568330301113686636L ^ var1), new lR(b<"Ó">(9074393769239136830L, var1), null, false), false)
+               new rr("brightness", new lR(b<"Ó">(9074023808785150003L, var1), null, false), false),
+               new rr("hue", new lR(b<"Ó">(9074023808785150003L, var1), null, false), false),
+               new rr("saturation", new lR(b<"Ó">(9074023808785150003L, var1), null, false), false),
+               new rr("selected", new lR(b<"Ó">(9074393769239136830L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"b">(26667, 7970217245881601636L ^ var1), null),
-               new Bn(a<"b">(18578, 8649071493984956119L ^ var1), null),
-               new Bn(a<"b">(7908, 6788672046366455968L ^ var1), null),
-               new Bn(a<"b">(23433, 8172173967234579909L ^ var1), null),
-               new Bn(a<"b">(27891, 1797265190604245693L ^ var1), null),
-               new Bn(a<"b">(31719, 8195164657081884069L ^ var1), null),
-               new Bn(a<"b">(29164, 149025684604950445L ^ var1), null),
-               new Bn(a<"b">(27367, 3976687432403586208L ^ var1), new lR(b<"Ó">(9074023808785150003L, var1), null, false)),
-               new Bn(a<"b">(924, 2432964814329931228L ^ var1), new lR(b<"Ó">(9074023808785150003L, var1), null, false)),
-               new Bn(a<"b">(9917, 7016602663380599038L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("pick-brightness", new lR(b<"Ó">(9074023808785150003L, var1), null, false)),
+               new Bn("pick-saturation", new lR(b<"Ó">(9074023808785150003L, var1), null, false)),
+               new Bn("press", null)
             )
          ),
          qo.class

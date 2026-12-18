@@ -35,69 +35,69 @@ public class XY extends PC<C06> {
 
    private XY(char var1, long var2) {
       long var4 = ((long)var1 << 48 | var2 << 16 >>> 16) ^ a;
-      String var10003 = a<"z">(18067, 3167331601764316952L ^ var4);
-      CNr[] var10004 = new CNr[b<"b">(30445, 2427011532133833569L ^ var4)];
-      var10004[0] = new CNr(a<"z">(12583, 1682795381381071036L ^ var4), new lR(d<"u">(-2540805725985304227L, var4), null, false), true);
-      var10004[1] = new CNr(a<"z">(30355, 9005257901409355547L ^ var4), new lR(d<"u">(-2540514979164234046L, var4), null, false), true);
+      String var10003 = "esp-editor";
+      CNr[] var10004 = new CNr[13];
+      var10004[0] = new CNr("dragging", new lR(d<"u">(-2540805725985304227L, var4), null, false), true);
+      var10004[1] = new CNr("editing", new lR(d<"u">(-2540514979164234046L, var4), null, false), true);
       var10004[2] = new CNr(
-         a<"z">(23083, 6519413542337571770L ^ var4), new lR(d<"u">(-2540030330710257667L, var4), a<"z">(4743, 4755728313119712001L ^ var4), false), false
+         "frames", new lR(d<"u">(-2540030330710257667L, var4), "EspPiece", false), false
       );
       var10004[3] = new CNr(
-         a<"z">(28910, 912051166734631273L ^ var4), new lR(d<"u">(-2540030330710257667L, var4), a<"z">(4743, 4755728313119712001L ^ var4), false), false
+         "palette", new lR(d<"u">(-2540030330710257667L, var4), "EspPiece", false), false
       );
-      var10004[4] = new CNr(a<"z">(30522, 2745586038044608180L ^ var4), new lR(d<"u">(-2540514979164234046L, var4), null, false), true);
-      var10004[5] = new CNr(a<"z">(20837, 6243413686185713910L ^ var4), new lR(d<"u">(-2540805725985304227L, var4), null, false), true);
-      var10004[b<"b">(327, 3225983530651675854L ^ var4)] = new CNr(
-         a<"z">(8099, 4934337832464657967L ^ var4), new lR(d<"u">(-2540030330710257667L, var4), a<"z">(4743, 4755728313119712001L ^ var4), false), false
+      var10004[4] = new CNr("picked", new lR(d<"u">(-2540514979164234046L, var4), null, false), true);
+      var10004[5] = new CNr("picking", new lR(d<"u">(-2540805725985304227L, var4), null, false), true);
+      var10004[6] = new CNr(
+         "pieces", new lR(d<"u">(-2540030330710257667L, var4), "EspPiece", false), false
       );
-      var10004[b<"b">(24337, 1019525487943201429L ^ var4)] = new CNr(
-         a<"z">(25176, 3488399922944594898L ^ var4), new lR(d<"u">(-2540794296822449860L, var4), null, false), true
+      var10004[7] = new CNr(
+         "player", new lR(d<"u">(-2540794296822449860L, var4), null, false), true
       );
-      var10004[b<"b">(3248, 1100222703580602685L ^ var4)] = new CNr(
-         a<"z">(30781, 9091562245100423614L ^ var4), new lR(d<"u">(-2540514979164234046L, var4), null, false), true
+      var10004[8] = new CNr(
+         "profile", new lR(d<"u">(-2540514979164234046L, var4), null, false), true
       );
-      var10004[b<"b">(27138, 5788752152049682312L ^ var4)] = new CNr(
-         a<"z">(5967, 1525072709080819416L ^ var4), new lR(d<"u">(-2540805725985304227L, var4), null, false), true
+      var10004[9] = new CNr(
+         "removing", new lR(d<"u">(-2540805725985304227L, var4), null, false), true
       );
-      var10004[b<"b">(3179, 7846766187687895524L ^ var4)] = new CNr(
-         a<"z">(24882, 4383933840504115374L ^ var4), new lR(d<"u">(-2540805725985304227L, var4), null, false), true
+      var10004[10] = new CNr(
+         "shown", new lR(d<"u">(-2540805725985304227L, var4), null, false), true
       );
-      var10004[b<"b">(3244, 3180120073796313383L ^ var4)] = new CNr(
-         a<"z">(2632, 5545098953726409694L ^ var4), new lR(d<"u">(-2540514979164234046L, var4), null, false), true
+      var10004[11] = new CNr(
+         "tick", new lR(d<"u">(-2540514979164234046L, var4), null, false), true
       );
-      var10004[b<"b">(1988, 7462128664234682954L ^ var4)] = new CNr(
-         a<"z">(27410, 8121186016264444551L ^ var4), new lR(d<"u">(-2540805725985304227L, var4), null, false), true
+      var10004[12] = new CNr(
+         "universal", new lR(d<"u">(-2540805725985304227L, var4), null, false), true
       );
       List var6 = List.of(var10004);
-      Fn[] var10005 = new Fn[b<"b">(2414, 3998845180530910438L ^ var4)];
-      var10005[0] = new Fn(a<"z">(18180, 5279371370262427273L ^ var4), List.of());
-      var10005[1] = new Fn(a<"z">(21966, 891116393874449491L ^ var4), List.of());
-      var10005[2] = new Fn(a<"z">(29443, 8200805361792172712L ^ var4), List.of());
-      var10005[3] = new Fn(a<"z">(18036, 6163305256225077220L ^ var4), List.of());
-      var10005[4] = new Fn(a<"z">(10683, 6949248847397591076L ^ var4), List.of());
-      var10005[5] = new Fn(a<"z">(7487, 4479917791979908287L ^ var4), List.of(new lR(d<"u">(-2540514979164234046L, var4), null, false)));
-      var10005[b<"b">(327, 3225983530651675854L ^ var4)] = new Fn(a<"z">(5320, 8980601240018560337L ^ var4), List.of());
-      var10005[b<"b">(24337, 1019525487943201429L ^ var4)] = new Fn(a<"z">(20403, 3465458751292472887L ^ var4), List.of());
-      var10005[b<"b">(3248, 1100222703580602685L ^ var4)] = new Fn(
-         a<"z">(28407, 6696998733092839273L ^ var4), List.of(new lR(d<"u">(-2540514979164234046L, var4), null, false))
+      Fn[] var10005 = new Fn[15];
+      var10005[0] = new Fn("cancelDrag", List.of());
+      var10005[1] = new Fn("close", List.of());
+      var10005[2] = new Fn("closeOptions", List.of());
+      var10005[3] = new Fn("closePalette", List.of());
+      var10005[4] = new Fn("drop", List.of());
+      var10005[5] = new Fn("hold", List.of(new lR(d<"u">(-2540514979164234046L, var4), null, false)));
+      var10005[6] = new Fn("ignoreOption", List.of());
+      var10005[7] = new Fn("leave", List.of());
+      var10005[8] = new Fn(
+         "openOptions", List.of(new lR(d<"u">(-2540514979164234046L, var4), null, false))
       );
-      var10005[b<"b">(27138, 5788752152049682312L ^ var4)] = new Fn(a<"z">(26288, 5893091704259172136L ^ var4), List.of());
-      var10005[b<"b">(3179, 7846766187687895524L ^ var4)] = new Fn(
-         a<"z">(32106, 2791030873032314091L ^ var4), List.of(new lR(d<"u">(-2540514979164234046L, var4), null, false))
+      var10005[9] = new Fn("openPalette", List.of());
+      var10005[10] = new Fn(
+         "pickUp", List.of(new lR(d<"u">(-2540514979164234046L, var4), null, false))
       );
-      var10005[b<"b">(3244, 3180120073796313383L ^ var4)] = new Fn(
-         a<"z">(18503, 6082362586450786781L ^ var4), List.of(new lR(d<"u">(-2544005663237052377L, var4), a<"z">(19305, 8325120709394922219L ^ var4), false))
+      var10005[11] = new Fn(
+         "place", List.of(new lR(d<"u">(-2544005663237052377L, var4), "EspPlacement", false))
       );
-      var10005[b<"b">(1988, 7462128664234682954L ^ var4)] = new Fn(
-         a<"z">(12401, 3596446184248803811L ^ var4),
+      var10005[12] = new Fn(
+         "resize",
          List.of(new lR(d<"u">(-2540514979164234046L, var4), null, false), new lR(d<"u">(-2540155707721834716L, var4), null, false))
       );
-      var10005[b<"b">(30445, 2427011532133833569L ^ var4)] = new Fn(
-         a<"z">(27441, 4893566501307407028L ^ var4), List.of(new lR(d<"u">(-2540514979164234046L, var4), null, false))
+      var10005[13] = new Fn(
+         "selectProfile", List.of(new lR(d<"u">(-2540514979164234046L, var4), null, false))
       );
-      var10005[b<"b">(1944, 5299091824294062621L ^ var4)] = new Fn(a<"z">(19713, 9019028271017983125L ^ var4), List.of());
+      var10005[14] = new Fn("toggleUniversal", List.of());
       super(
-         new ma(var10003, var6, List.of(var10005), List.of(new eg(a<"z">(2700, 334054873634847491L ^ var4), a<"z">(25658, 4193077576487392691L ^ var4)))),
+         new ma(var10003, var6, List.of(var10005), List.of(new eg("options", "option-list"))),
          C06.class
       );
    }

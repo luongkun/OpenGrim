@@ -35,55 +35,55 @@ public class Xm extends PC<y5> {
 
    private Xm(byte var1, int var2, int var3) {
       long var4 = ((long)var1 << 56 | (long)var2 << 32 >>> 8 | (long)var3 << 40 >>> 40) ^ a;
-      String var10003 = a<"l">(13695, 8874000131067875156L ^ var4);
+      String var10003 = "gradient-editor";
       List var10004 = List.of(
-         new CNr(a<"l">(20494, 7092512230938438190L ^ var4), new lR(d<"Q">(-3613338737839097571L, var4), null, false), true),
-         new CNr(a<"l">(28400, 6914372294530258133L ^ var4), new lR(d<"Q">(-3613338737839097571L, var4), null, false), true),
+         new CNr("removable", new lR(d<"Q">(-3613338737839097571L, var4), null, false), true),
+         new CNr("soloOpen", new lR(d<"Q">(-3613338737839097571L, var4), null, false), true),
          new CNr(
-            a<"l">(29929, 8586468641316916936L ^ var4), new lR(d<"Q">(-3613867928029271113L, var4), a<"l">(25823, 2743877522347351781L ^ var4), false), false
+            "stops", new lR(d<"Q">(-3613867928029271113L, var4), "SettingStop", false), false
          ),
-         new CNr(a<"l">(729, 4394633271265474786L ^ var4), new lR(d<"Q">(-3613454252386679522L, var4), null, false), true),
+         new CNr("typeName", new lR(d<"Q">(-3613454252386679522L, var4), null, false), true),
          new CNr(
-            a<"l">(17856, 3083355995760394220L ^ var4), new lR(d<"Q">(-3613867928029271113L, var4), a<"l">(26493, 4138982352581221716L ^ var4), false), false
+            "types", new lR(d<"Q">(-3613867928029271113L, var4), "SettingChannel", false), false
          ),
-         new CNr(a<"l">(21482, 4578913292546730458L ^ var4), new lR(d<"Q">(-3613338737839097571L, var4), null, false), true)
+         new CNr("typesOpen", new lR(d<"Q">(-3613338737839097571L, var4), null, false), true)
       );
       Fn[] var10005 = new Fn[15];
-      var10005[0] = new Fn(a<"l">(27346, 5422045192190808294L ^ var4), List.of());
-      var10005[1] = new Fn(a<"l">(613, 4766164012339116109L ^ var4), List.of());
-      var10005[2] = new Fn(a<"l">(18373, 6870644953723600372L ^ var4), List.of());
-      var10005[3] = new Fn(a<"l">(30521, 2908742258111991067L ^ var4), List.of());
+      var10005[0] = new Fn("addStop", List.of());
+      var10005[1] = new Fn("closeSolo", List.of());
+      var10005[2] = new Fn("closeTypes", List.of());
+      var10005[3] = new Fn("ignore", List.of());
       var10005[4] = new Fn(
-         a<"l">(1570, 546867460488739846L ^ var4),
+         "moveStop",
          List.of(new lR(d<"Q">(-3613687445113554529L, var4), null, false), new lR(d<"Q">(-3613594655236969977L, var4), null, false))
       );
-      var10005[5] = new Fn(a<"l">(14014, 77434325811039389L ^ var4), List.of(new lR(d<"Q">(-3613687445113554529L, var4), null, false)));
+      var10005[5] = new Fn("openStopPalette", List.of(new lR(d<"Q">(-3613687445113554529L, var4), null, false)));
       var10005[6] = new Fn(
-         a<"l">(28623, 7843107830301840865L ^ var4), List.of(new lR(d<"Q">(-3613687445113554529L, var4), null, false))
+         "removeStop", List.of(new lR(d<"Q">(-3613687445113554529L, var4), null, false))
       );
-      var10005[7] = new Fn(a<"l">(28090, 4573548941706057609L ^ var4), List.of());
-      var10005[8] = new Fn(a<"l">(29210, 303992236445550636L ^ var4), List.of());
+      var10005[7] = new Fn("reverseStops", List.of());
+      var10005[8] = new Fn("rotateGradient", List.of());
       var10005[9] = new Fn(
-         a<"l">(16533, 1518449518486518432L ^ var4), List.of(new lR(d<"Q">(-3613687445113554529L, var4), null, false))
+         "selectStop", List.of(new lR(d<"Q">(-3613687445113554529L, var4), null, false))
       );
       var10005[10] = new Fn(
-         a<"l">(9657, 7742259207660969867L ^ var4), List.of(new lR(d<"Q">(-3613687445113554529L, var4), null, false))
+         "selectType", List.of(new lR(d<"Q">(-3613687445113554529L, var4), null, false))
       );
-      var10005[11] = new Fn(a<"l">(9509, 3644614569000443651L ^ var4), List.of());
+      var10005[11] = new Fn("toggleTypes", List.of());
       var10005[12] = new Fn(
-         a<"l">(24664, 990427718212868722L ^ var4),
+         "typeStopHex",
          List.of(new lR(d<"Q">(-3613687445113554529L, var4), null, false), new lR(d<"Q">(-3613454252386679522L, var4), null, false))
       );
       var10005[13] = new Fn(
-         a<"l">(8498, 2502204412991773471L ^ var4),
+         "typeStopOpacity",
          List.of(new lR(d<"Q">(-3613687445113554529L, var4), null, false), new lR(d<"Q">(-3613454252386679522L, var4), null, false))
       );
       var10005[14] = new Fn(
-         a<"l">(13599, 4946452485189406520L ^ var4),
+         "typeStopPlace",
          List.of(new lR(d<"Q">(-3613687445113554529L, var4), null, false), new lR(d<"Q">(-3613454252386679522L, var4), null, false))
       );
       super(
-         new ma(var10003, var10004, List.of(var10005), List.of(new eg(a<"l">(21893, 4303271945935646634L ^ var4), a<"l">(22646, 2585974547905536577L ^ var4)))),
+         new ma(var10003, var10004, List.of(var10005), List.of(new eg("solo", "solid-palette"))),
          y5.class
       );
    }

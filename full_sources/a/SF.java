@@ -65,89 +65,89 @@ public class SF extends _A<gZ> {
 
    private SF(int var1, char var2, short var3) {
       long var4 = ((long)var1 << 32 | (long)var2 << 48 >>> 32 | (long)var3 << 48 >>> 48) ^ b;
-      String var10003 = a<"c">(7235, 4113237707406392934L ^ var4);
+      String var10003 = "SettingLine";
       FC[] var10004 = new FC[30];
       var10004[0] = new FC(
-         a<"c">(9374, 317274878158603938L ^ var4), new lR(d<"ø">(5582496782898232417L, var4), a<"c">(7235, 4113237707406392934L ^ var4), false)
+         "choices", new lR(d<"ø">(5582496782898232417L, var4), "SettingLine", false)
       );
-      var10004[1] = new FC(a<"c">(28810, 2332623050484994726L ^ var4), new lR(d<"ø">(5583562883299085418L, var4), null, false));
+      var10004[1] = new FC("chosen", new lR(d<"ø">(5583562883299085418L, var4), null, false));
       var10004[2] = new FC(
-         a<"c">(8881, 4755789397802516636L ^ var4), new lR(d<"ø">(5582463735287186131L, var4), a<"c">(6247, 930682294309173846L ^ var4), false)
+         "color", new lR(d<"ø">(5582463735287186131L, var4), "Color", false)
       );
-      var10004[3] = new FC(a<"c">(8632, 3933585124513285011L ^ var4), new lR(d<"ø">(5582636507776724089L, var4), null, false));
-      var10004[4] = new FC(a<"c">(19656, 7091047498623053536L ^ var4), new lR(d<"ø">(5583182193302960194L, var4), null, false));
-      var10004[5] = new FC(a<"c">(8114, 3941501314722217355L ^ var4), new lR(d<"ø">(5582759490842336807L, var4), null, false));
+      var10004[3] = new FC("count", new lR(d<"ø">(5582636507776724089L, var4), null, false));
+      var10004[4] = new FC("group", new lR(d<"ø">(5583182193302960194L, var4), null, false));
+      var10004[5] = new FC("high", new lR(d<"ø">(5582759490842336807L, var4), null, false));
       var10004[6] = new FC(
-         a<"c">(26801, 2831657953917946501L ^ var4), new lR(d<"ø">(5582636507776724089L, var4), null, false)
+         "id", new lR(d<"ø">(5582636507776724089L, var4), null, false)
       );
       var10004[7] = new FC(
-         a<"c">(31584, 1526776018344466758L ^ var4), new lR(d<"ø">(5583562883299085418L, var4), null, false)
+         "key", new lR(d<"ø">(5583562883299085418L, var4), null, false)
       );
       var10004[8] = new FC(
-         a<"c">(3984, 6740133268453272974L ^ var4), new lR(d<"ø">(5583562883299085418L, var4), null, false)
+         "kind", new lR(d<"ø">(5583562883299085418L, var4), null, false)
       );
       var10004[9] = new FC(
-         a<"c">(21781, 6942150594730358571L ^ var4), new lR(d<"ø">(5582636507776724089L, var4), null, false)
+         "limit", new lR(d<"ø">(5582636507776724089L, var4), null, false)
       );
       var10004[10] = new FC(
-         a<"c">(6781, 4314061927995553863L ^ var4), new lR(d<"ø">(5583182193302960194L, var4), null, false)
+         "listening", new lR(d<"ø">(5583182193302960194L, var4), null, false)
       );
       var10004[11] = new FC(
-         a<"c">(10488, 5553284261512219335L ^ var4), new lR(d<"ø">(5582759490842336807L, var4), null, false)
+         "low", new lR(d<"ø">(5582759490842336807L, var4), null, false)
       );
       var10004[12] = new FC(
-         a<"c">(2781, 345144413509626109L ^ var4), new lR(d<"ø">(5582759490842336807L, var4), null, false)
+         "max", new lR(d<"ø">(5582759490842336807L, var4), null, false)
       );
       var10004[13] = new FC(
-         a<"c">(27809, 5820215834386550402L ^ var4), new lR(d<"ø">(5582759490842336807L, var4), null, false)
+         "min", new lR(d<"ø">(5582759490842336807L, var4), null, false)
       );
       var10004[14] = new FC(
-         a<"c">(27755, 3224601070170000972L ^ var4), new lR(d<"ø">(5583562883299085418L, var4), null, false)
+         "name", new lR(d<"ø">(5583562883299085418L, var4), null, false)
       );
       var10004[15] = new FC(
-         a<"c">(4813, 4178461558210277615L ^ var4), new lR(d<"ø">(5583182193302960194L, var4), null, false)
+         "on", new lR(d<"ø">(5583182193302960194L, var4), null, false)
       );
       var10004[16] = new FC(
-         a<"c">(3306, 3807553304371113678L ^ var4), new lR(d<"ø">(5582636507776724089L, var4), null, false)
+         "owner", new lR(d<"ø">(5582636507776724089L, var4), null, false)
       );
       var10004[17] = new FC(
-         a<"c">(21572, 91113161036658289L ^ var4), new lR(d<"ø">(5583562883299085418L, var4), null, false)
+         "placeholder", new lR(d<"ø">(5583562883299085418L, var4), null, false)
       );
       var10004[18] = new FC(
-         a<"c">(6133, 3969539458299442651L ^ var4), new lR(d<"ø">(5582636507776724089L, var4), null, false)
+         "seek", new lR(d<"ø">(5582636507776724089L, var4), null, false)
       );
       var10004[19] = new FC(
-         a<"c">(15917, 7912813185100356630L ^ var4), new lR(d<"ø">(5583182193302960194L, var4), null, false)
+         "selected", new lR(d<"ø">(5583182193302960194L, var4), null, false)
       );
       var10004[20] = new FC(
-         a<"c">(14068, 4737848407394424002L ^ var4), new lR(d<"ø">(5583562883299085418L, var4), null, false)
+         "shownHigh", new lR(d<"ø">(5583562883299085418L, var4), null, false)
       );
       var10004[21] = new FC(
-         a<"c">(10153, 279025271049717146L ^ var4), new lR(d<"ø">(5583562883299085418L, var4), null, false)
+         "shownLow", new lR(d<"ø">(5583562883299085418L, var4), null, false)
       );
       var10004[22] = new FC(
-         a<"c">(28113, 4790739099504758768L ^ var4), new lR(d<"ø">(5583182193302960194L, var4), null, false)
+         "sortable", new lR(d<"ø">(5583182193302960194L, var4), null, false)
       );
       var10004[23] = new FC(
-         a<"c">(27355, 6447642971475265769L ^ var4), new lR(d<"ø">(5582759490842336807L, var4), null, false)
+         "step", new lR(d<"ø">(5582759490842336807L, var4), null, false)
       );
       var10004[24] = new FC(
-         a<"c">(26397, 5341194872350131493L ^ var4), new lR(d<"ø">(5582496782898232417L, var4), a<"c">(14951, 4018834541551097946L ^ var4), false)
+         "stops", new lR(d<"ø">(5582496782898232417L, var4), "SettingStop", false)
       );
       var10004[25] = new FC(
-         a<"c">(21988, 7219145120381106126L ^ var4), new lR(d<"ø">(5583562883299085418L, var4), null, false)
+         "text", new lR(d<"ø">(5583562883299085418L, var4), null, false)
       );
       var10004[26] = new FC(
-         a<"c">(6538, 6495061087727270821L ^ var4), new lR(d<"ø">(5583182193302960194L, var4), null, false)
+         "toggleable", new lR(d<"ø">(5583182193302960194L, var4), null, false)
       );
       var10004[27] = new FC(
-         a<"c">(31360, 2061027810865502384L ^ var4), new lR(d<"ø">(5582636507776724089L, var4), null, false)
+         "total", new lR(d<"ø">(5582636507776724089L, var4), null, false)
       );
       var10004[28] = new FC(
-         a<"c">(15359, 3850417722347952598L ^ var4), new lR(d<"ø">(5583562883299085418L, var4), null, false)
+         "unit", new lR(d<"ø">(5583562883299085418L, var4), null, false)
       );
       var10004[29] = new FC(
-         a<"c">(24774, 4573543570529633009L ^ var4), new lR(d<"ø">(5582759490842336807L, var4), null, false)
+         "value", new lR(d<"ø">(5582759490842336807L, var4), null, false)
       );
       super(new QR(var10003, List.of(var10004), List.of()), gZ.class);
    }

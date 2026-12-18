@@ -28,25 +28,25 @@ public class ZH extends Z2<Of> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"u">(32583, 4364683879541077989L ^ var1),
+            "island-friend",
             List.of(
-               new rr(a<"u">(1408, 7903261759873453351L ^ var1), new lR(f9.B, a<"u">(14692, 5747766783504527810L ^ var1), true), false),
-               new rr(a<"u">(22990, 3382509472654446975L ^ var1), new lR(f9.q, null, false), false),
-               new rr(a<"u">(28102, 3033120713841763692L ^ var1), new lR(f9.q, null, false), false),
-               new rr(a<"u">(18682, 7945054597126733907L ^ var1), new lR(f9.q, null, false), false),
-               new rr(a<"u">(46, 1024030503067682954L ^ var1), new lR(f9.B, a<"u">(27327, 4059933886096138771L ^ var1), true), false)
+               new rr("account", new lR(f9.B, "WebsiteAccount", true), false),
+               new rr("extended", new lR(f9.q, null, false), false),
+               new rr("incoming", new lR(f9.q, null, false), false),
+               new rr("selected", new lR(f9.q, null, false), false),
+               new rr("shape", new lR(f9.B, "IslandShape", true), false)
             ),
             List.of(
-               new Bn(a<"u">(3665, 629026831873214206L ^ var1), null),
-               new Bn(a<"u">(9569, 6842864744676961743L ^ var1), null),
-               new Bn(a<"u">(28332, 6086483931725391369L ^ var1), null),
-               new Bn(a<"u">(714, 4643457282070448762L ^ var1), null),
-               new Bn(a<"u">(9196, 778329443969805133L ^ var1), null),
-               new Bn(a<"u">(4666, 5503716913409366674L ^ var1), null),
-               new Bn(a<"u">(13197, 7937689809432099622L ^ var1), null),
-               new Bn(a<"u">(21408, 4265950763787934464L ^ var1), null),
-               new Bn(a<"u">(31838, 207491812170265843L ^ var1), null),
-               new Bn(a<"u">(5143, 8481353475607665844L ^ var1), null)
+               new Bn("accept", null),
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("decline", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          Of.class

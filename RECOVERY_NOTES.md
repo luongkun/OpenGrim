@@ -271,3 +271,36 @@ python tools/decompiler/rewrite_sources.py
 ```
 
 Lưu ý: `launch-probe.ps1` ghi TSV bằng UTF-8 BOM (PS 5.1) — agent đã tự strip BOM ở tên class đầu file.
+
+---
+
+## 11. Cập nhật — bắt param runtime, lên 92,6%
+
+447 classes unresolved ở mục 10.3 hầu hết là pattern constructor/method **long param** (`var = a ^ var` trong thân) mà caller là native factory — hằng mask không có trong bytecode Java của class. Đã bắt trực tiếp lúc chạy client bằng một agent riêng:
+
+- `tools/probe/src/capture/` — ASM transformer (premain) tiêm lệnh ghi param vào đầu mọi method có long param của các class mục tiêu. Điểm mấu chốt là loader: mod class được KnotClassLoader nạp, class `capture.Capture` được agent **define thẳng vào loader của Knot** lúc transform (đưa ASM/agent jar lên bootstrap loader làm Fabric chết: `missing loader library ASM` ở LibClassifier). Chạy: `build-capture.ps1` + `launch-capture.ps1`, chờ ~4 phút lúc startup.
+- Kết quả capture: **31.410 dòng / 333 classes** (`run/capture-out/params.tsv`). Ví dụ `a.eu` chỉ có đúng 1 param value duy nhất `40502849154530` cho constructor private của nó.
+- `Stage2Agent` v3 thêm mask phase từ params đã bắt: thử **mọi candidate handle** × {param, param ^ salt(hintField)} trước, rồi mọi salt × param. Đây là điểm quyết định — bản đầu chỉ thử handle thắng field-scoring (toàn 0 điểm khi sai mask) nên eu vẫn 0/90.
+
+Kết quả cuối:
+
+| Chỉ số | Trước (mục 10) | Sau (mục 11) |
+|---|---|---|
+| Decoded ok | 17.287/21.898 (79%) | **20.288/21.898 (92,6%)**, gồm 3.321 String |
+| Classes sạch hoàn toàn | 347/794 | **563/794** |
+| Strings trong `full_sources/` | 1.117 | **3.762** (441 sequence gộp + string-call inline) |
+| Decoder call còn unresolved trong source | 4.512 | **1.552** |
+
+**Trần thực tế còn lại (1.610 row / 231 classes):** phần lớn nằm ở chính các class máy decoder (`a.Qa` 188, `a.iI` 254, `a.BY` 56...) — các helper `a(int,long)` / `b(long,long)` mà call nội bộ phụ thuộc param **từng lần gọi** (mỗi caller một salt khác nhau), không phải literal tĩnh nên không có một mask hằng số nào đúng cho mọi row. Đây là trần của phương pháp giải tĩnh, không phải thiếu sót tooling. Danh sách: `tools/decompiler/out/unresolved_classes.tsv` (đã sinh lại theo số liệu mục 11).
+
+Chạy lại capture + decode:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools/probe/build-capture.ps1
+powershell -ExecutionPolicy Bypass -File tools/probe/launch-capture.ps1   # chờ ~4 phút, kill client sau khi có params.tsv
+Copy-Item run/capture-out/params.tsv run/probe-out/params.tsv
+powershell -ExecutionPolicy Bypass -File tools/probe/build.ps1
+powershell -ExecutionPolicy Bypass -File tools/probe/launch-probe.ps1     # chờ dòng "stage2: ok="
+python -c "import shutil; shutil.copy2('run/probe-out/decoded.tsv','tools/decompiler/out/decoded.tsv')"
+python tools/decompiler/rewrite_sources.py
+```

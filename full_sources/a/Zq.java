@@ -28,20 +28,20 @@ public class Zq extends Z2<O6> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"e">(26708, 2770590916229455838L ^ var1),
+            "island-bubble",
             List.of(
-               new rr(a<"e">(7983, 7310092147822012582L ^ var1), new lR(f9.q, null, false), false),
-               new rr(a<"e">(379, 7868680828305127160L ^ var1), new lR(f9.B, a<"e">(21813, 477623546690233013L ^ var1), true), false)
+               new rr("selected", new lR(f9.q, null, false), false),
+               new rr("shape", new lR(f9.B, "IslandShape", true), false)
             ),
             List.of(
-               new Bn(a<"e">(14528, 6073890128692940616L ^ var1), null),
-               new Bn(a<"e">(22455, 3703890000368558137L ^ var1), null),
-               new Bn(a<"e">(25874, 7805718460488110745L ^ var1), null),
-               new Bn(a<"e">(1685, 8173127168655405332L ^ var1), null),
-               new Bn(a<"e">(1930, 6748661504106770439L ^ var1), null),
-               new Bn(a<"e">(17305, 8114933387016991765L ^ var1), null),
-               new Bn(a<"e">(5500, 4184775732909810430L ^ var1), null),
-               new Bn(a<"e">(2699, 8372459842114305284L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          O6.class

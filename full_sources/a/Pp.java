@@ -29,22 +29,22 @@ public class Pp extends PC<c6> {
 
    private Pp(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"r">(27566, 8625316789039686233L ^ var1);
+      String var10003 = "timer-panel";
       CNr[] var10004 = new CNr[12];
-      var10004[0] = new CNr(a<"r">(26123, 7257358679207899133L ^ var1), new lR(f9.g, null, false), true);
-      var10004[1] = new CNr(a<"r">(10979, 3824987588449772319L ^ var1), new lR(f9.q, null, false), true);
-      var10004[2] = new CNr(a<"r">(16385, 7326639512970152440L ^ var1), new lR(f9.g, null, false), true);
-      var10004[3] = new CNr(a<"r">(2662, 8126426831145829269L ^ var1), new lR(f9.U, null, false), true);
-      var10004[4] = new CNr(a<"r">(32699, 1011466359316051534L ^ var1), new lR(f9.K, null, false), true);
-      var10004[5] = new CNr(a<"r">(14837, 6311135652856442893L ^ var1), new lR(f9.q, null, false), true);
-      var10004[6] = new CNr(a<"r">(23245, 2241332108062577469L ^ var1), new lR(f9.q, null, false), true);
+      var10004[0] = new CNr("across", new lR(f9.g, null, false), true);
+      var10004[1] = new CNr("connected", new lR(f9.q, null, false), true);
+      var10004[2] = new CNr("down", new lR(f9.g, null, false), true);
+      var10004[3] = new CNr("icon", new lR(f9.U, null, false), true);
+      var10004[4] = new CNr("id", new lR(f9.K, null, false), true);
+      var10004[5] = new CNr("listing", new lR(f9.q, null, false), true);
+      var10004[6] = new CNr("on", new lR(f9.q, null, false), true);
       var10004[7] = new CNr(
-         a<"r">(16236, 1454317671672002193L ^ var1), new lR(f9.c, a<"r">(7250, 1698697345572705702L ^ var1), false), false
+         "rows", new lR(f9.c, "TimerRow", false), false
       );
-      var10004[8] = new CNr(a<"r">(27112, 550289332778098713L ^ var1), new lR(f9.g, null, false), true);
-      var10004[9] = new CNr(a<"r">(32745, 6252330054463616539L ^ var1), new lR(f9.q, null, false), true);
-      var10004[10] = new CNr(a<"r">(8338, 816719074020927852L ^ var1), new lR(f9.q, null, false), true);
-      var10004[11] = new CNr(a<"r">(20273, 1712586582243821262L ^ var1), new lR(f9.U, null, false), true);
+      var10004[8] = new CNr("scale", new lR(f9.g, null, false), true);
+      var10004[9] = new CNr("shown", new lR(f9.q, null, false), true);
+      var10004[10] = new CNr("tight", new lR(f9.q, null, false), true);
+      var10004[11] = new CNr("title", new lR(f9.U, null, false), true);
       super(new ma(var10003, List.of(var10004), List.of(), List.of()), c6.class);
    }
 

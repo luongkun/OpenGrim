@@ -35,9 +35,9 @@ public class _z extends _A<rg> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"b">(5888, 8635378476114501579L ^ var1),
+            "ConfigRow",
             List.of(
-               new FC(a<"b">(22396, 791549146020290486L ^ var1), new lR(b<"ú">(-778891254656224332L, var1), a<"b">(12554, 1676414774451894722L ^ var1), false))
+               new FC("cards", new lR(b<"ú">(-778891254656224332L, var1), "ConfigCard", false))
             ),
             List.of()
          ),

@@ -68,6 +68,7 @@ public final class Stage2Agent {
         }
         try {
             loadConsts();
+            loadParams();
             Path calls = outDir().resolve("calls.tsv");
             if (!Files.isRegularFile(calls)) {
                 Dump.log("stage2: no calls.tsv at " + calls.toAbsolutePath());
@@ -409,6 +410,95 @@ public final class Stage2Agent {
                         }
                     }
                 }
+                // Captured-parameter masks: values observed at runtime by the
+                // capture agent (run/capture-out/params.tsv). For native-called
+                // constructors the effective mask is param ^ salt(field) (the
+                // in-place `var = field ^ var` cancels the field the caller
+                // folded in), or the param itself when already folded.
+                // Phase A tries every candidate handle with masks derived from
+                // the group's hint field (the field-scoring winner above is
+                // arbitrary when all scores are 0, so bestHandle alone misses).
+                // Phase B falls back to all salts x params on the best handle.
+                if (!r.maskByKey.containsKey(key) && bestHandle != null) {
+                    java.util.Set<Long> pset = PARAMS.get(cls.getName());
+                    if (pset != null && !pset.isEmpty()) {
+                        String hint = g.getValue().get(0)[3];
+                        List<Long> saltsList = new ArrayList<>();
+                        for (String f : r.numericFields()) {
+                            try { saltsList.add(r.salt(f)); } catch (Throwable ignored) { }
+                        }
+                        Long hintSalt = null;
+                        try { hintSalt = r.salt(hint); } catch (Throwable ignored) { }
+                        long bestMask = 0;
+                        int bestMaskScore = 0;
+                        MethodHandle bestMaskHandle = null;
+                        int tried = 0;
+                        // Phase A: all handles x {P, P^hintSalt}
+                        phaseA:
+                        for (MethodHandle mh : candidates) {
+                            for (long p : pset) {
+                                for (int variant = 0; variant < 2; variant++) {
+                                    if (variant == 1 && hintSalt == null) continue;
+                                    long mask = variant == 0 ? p : p ^ hintSalt;
+                                    int s = 0;
+                                    for (String[] row : sample) {
+                                        try {
+                                            Object v = mh.invokeWithArguments(
+                                                    Integer.parseInt(row[1]),
+                                                    Long.parseLong(row[2]) ^ mask);
+                                            if (plausibleResult(v)) s++;
+                                        } catch (Throwable ignored) { }
+                                    }
+                                    tried++;
+                                    if (s > bestMaskScore) {
+                                        bestMaskScore = s;
+                                        bestMask = mask;
+                                        bestMaskHandle = mh;
+                                        if (s == sample.size()) break phaseA;
+                                    }
+                                    if (tried > 3000) break phaseA;
+                                }
+                            }
+                        }
+                        // Phase B: best handle x all salts
+                        if (bestMaskScore < sample.size()) {
+                            outerB:
+                            for (long p : pset) {
+                                for (int variant = 0; variant <= saltsList.size(); variant++) {
+                                    long mask = variant == 0 ? p : p ^ saltsList.get(variant - 1);
+                                    int s = 0;
+                                    for (String[] row : sample) {
+                                        try {
+                                            Object v = bestHandle.invokeWithArguments(
+                                                    Integer.parseInt(row[1]),
+                                                    Long.parseLong(row[2]) ^ mask);
+                                            if (plausibleResult(v)) s++;
+                                        } catch (Throwable ignored) { }
+                                    }
+                                    tried++;
+                                    if (s > bestMaskScore) {
+                                        bestMaskScore = s;
+                                        bestMask = mask;
+                                        bestMaskHandle = bestHandle;
+                                        if (s == sample.size()) break outerB;
+                                    }
+                                    if (tried > 6000) break outerB;
+                                }
+                            }
+                        }
+                        if (bestMaskScore == sample.size()
+                                || (bestMaskScore >= 3 && bestMaskScore * 2 >= sample.size())) {
+                            r.maskByKey.put(key, bestMask);
+                            if (bestMaskHandle != null) {
+                                r.handleByKey.put(key, bestMaskHandle);
+                                r.handles.put(indy, bestMaskHandle);
+                            }
+                            Dump.log("stage2: capture-mask for " + cls.getName() + " " + key
+                                    + " score " + bestMaskScore + "/" + sample.size()
+                                    + " mask=" + bestMask);
+                        }
+                    }
+                }
             }
             return r.handles.isEmpty() ? null : r;
         }
@@ -486,6 +576,30 @@ public final class Stage2Agent {
 
     /** class -> distinct per-method constants C, loaded from literals.tsv. */
     private static final Map<String, Set<Long>> CONSTS = new HashMap<>();
+
+    /** dotted class -> distinct long param values captured at runtime (params.tsv). */
+    private static final Map<String, Set<Long>> PARAMS = new HashMap<>();
+
+    private static void loadParams() throws Exception {
+        Path p = outDir().resolve("params.tsv");
+        if (!Files.isRegularFile(p)) {
+            Dump.log("stage2: no params.tsv at " + p.toAbsolutePath());
+            return;
+        }
+        int n = 0;
+        try (BufferedReader r = Files.newBufferedReader(p, StandardCharsets.UTF_8)) {
+            String line;
+            while ((line = r.readLine()) != null) {
+                String[] s = line.split("\t");
+                if (s.length < 5) continue;
+                String dotted = s[0].replace('/', '.');
+                PARAMS.computeIfAbsent(dotted, _k -> new LinkedHashSet<>())
+                      .add(Long.parseLong(s[4]));
+                n++;
+            }
+        }
+        Dump.log("stage2: loaded " + n + " captured params over " + PARAMS.size() + " classes");
+    }
 
     private static void loadConsts() throws Exception {
         Path p = outDir().resolve("literals.tsv");

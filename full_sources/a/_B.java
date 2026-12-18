@@ -37,11 +37,11 @@ public class _B extends _A<Ll> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"n">(5532, 7459105038043646480L ^ var1),
+            "ProfilePick",
             List.of(
-               new FC(a<"n">(28424, 1517388255086702725L ^ var1), new lR(b<"º">(2474753609505995131L, var1), null, false)),
-               new FC(a<"n">(20878, 2327168885357923840L ^ var1), new lR(b<"º">(2476663715587721814L, var1), null, false)),
-               new FC(a<"n">(23925, 3220426166179283706L ^ var1), new lR(b<"º">(2474857604777045574L, var1), null, false))
+               new FC("chosen", new lR(b<"º">(2474753609505995131L, var1), null, false)),
+               new FC("index", new lR(b<"º">(2476663715587721814L, var1), null, false)),
+               new FC("name", new lR(b<"º">(2474857604777045574L, var1), null, false))
             ),
             List.of()
          ),

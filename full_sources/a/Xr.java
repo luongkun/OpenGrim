@@ -34,13 +34,13 @@ public class Xr extends PC<si> {
       long var4 = ((long)var1 << 32 | (long)var2 << 48 >>> 32 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new ma(
-            a<"t">(3013, 5618802637609360455L ^ var4),
+            "waypoint-tag",
             List.of(
-               new CNr(a<"t">(14284, 2628154760284561485L ^ var4), new lR(b<"¢">(-8713824455406810321L, var4), null, false), true),
-               new CNr(a<"t">(12293, 732815259850073990L ^ var4), new lR(b<"¢">(-8713628667033398014L, var4), null, false), true),
-               new CNr(a<"t">(31216, 2460445144012664432L ^ var4), new lR(b<"¢">(-8713824455406810321L, var4), null, false), true)
+               new CNr("distance", new lR(b<"¢">(-8713824455406810321L, var4), null, false), true),
+               new CNr("menu", new lR(b<"¢">(-8713628667033398014L, var4), null, false), true),
+               new CNr("name", new lR(b<"¢">(-8713824455406810321L, var4), null, false), true)
             ),
-            List.of(new Fn(a<"t">(8022, 8098642432515655888L ^ var4), List.of())),
+            List.of(new Fn("open", List.of())),
             List.of()
          ),
          si.class

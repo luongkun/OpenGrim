@@ -37,11 +37,11 @@ public class _y extends _A<Ep> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"y">(16612, 8578757816054290415L ^ var1),
+            "ChunkLine",
             List.of(
-               new FC(a<"y">(23659, 4513840455474219873L ^ var1), new lR(f9.q, null, false)),
-               new FC(a<"y">(9133, 8833364437349037221L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"y">(3287, 8794010580121181150L ^ var1), new lR(f9.U, null, false))
+               new FC("accent", new lR(f9.q, null, false)),
+               new FC("label", new lR(f9.U, null, false)),
+               new FC("value", new lR(f9.U, null, false))
             ),
             List.of()
          ),

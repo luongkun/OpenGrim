@@ -704,7 +704,7 @@ class CJx {
          break;
       }
 
-      this.E = a<"y">(16565, 7134906770806262163L ^ var2);
+      this.E = 0;
    }
 
    private void D(Object[] param1) {

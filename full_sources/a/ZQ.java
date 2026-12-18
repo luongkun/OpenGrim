@@ -34,28 +34,28 @@ public class ZQ extends Z2<qs> {
       long var4 = ((long)var1 << 32 | (long)var2 << 56 >>> 32 | (long)var3 << 40 >>> 40) ^ a;
       super(
          new C7(
-            a<"o">(18087, 2861903619111127606L ^ var4),
+            "hud",
             List.of(
-               new rr(a<"o">(9769, 4128495149026372262L ^ var4), new lR(b<"l">(1260513278530793848L, var4), null, false), false),
-               new rr(a<"o">(14222, 7012202150937328414L ^ var4), new lR(b<"l">(1260513278530793848L, var4), null, false), false),
-               new rr(a<"o">(4865, 7799054095777587102L ^ var4), new lR(b<"l">(1260554883397115824L, var4), null, false), false),
-               new rr(a<"o">(8335, 6709576961322839060L ^ var4), new lR(b<"l">(1260513278530793848L, var4), null, false), false),
-               new rr(a<"o">(30303, 8385461706455595723L ^ var4), new lR(b<"l">(1260823795005285474L, var4), null, false), false),
-               new rr(a<"o">(21916, 6446649582406768910L ^ var4), new lR(b<"l">(1260513278530793848L, var4), null, false), false),
-               new rr(a<"o">(13359, 7700815575398480056L ^ var4), new lR(b<"l">(1260823795005285474L, var4), null, false), false),
-               new rr(a<"o">(17480, 2843577866506307782L ^ var4), new lR(b<"l">(1260513278530793848L, var4), null, false), false),
-               new rr(a<"o">(30289, 3168563454958090973L ^ var4), new lR(b<"l">(1260823795005285474L, var4), null, false), false),
-               new rr(a<"o">(21766, 5672015788231924123L ^ var4), new lR(b<"l">(1260823795005285474L, var4), null, false), false)
+               new rr("across", new lR(b<"l">(1260513278530793848L, var4), null, false), false),
+               new rr("down", new lR(b<"l">(1260513278530793848L, var4), null, false), false),
+               new rr("id", new lR(b<"l">(1260554883397115824L, var4), null, false), false),
+               new rr("offsetY", new lR(b<"l">(1260513278530793848L, var4), null, false), false),
+               new rr("on", new lR(b<"l">(1260823795005285474L, var4), null, false), false),
+               new rr("scale", new lR(b<"l">(1260513278530793848L, var4), null, false), false),
+               new rr("selected", new lR(b<"l">(1260823795005285474L, var4), null, false), false),
+               new rr("shadow", new lR(b<"l">(1260513278530793848L, var4), null, false), false),
+               new rr("sweep", new lR(b<"l">(1260823795005285474L, var4), null, false), false),
+               new rr("visible", new lR(b<"l">(1260823795005285474L, var4), null, false), false)
             ),
             List.of(
-               new Bn(a<"o">(22193, 2666809783780153903L ^ var4), null),
-               new Bn(a<"o">(6564, 2092427195159172408L ^ var4), null),
-               new Bn(a<"o">(20094, 7546646588726575844L ^ var4), null),
-               new Bn(a<"o">(25455, 2985451039622574070L ^ var4), null),
-               new Bn(a<"o">(343, 841982752505417153L ^ var4), null),
-               new Bn(a<"o">(11169, 1394419335360309042L ^ var4), null),
-               new Bn(a<"o">(9609, 1256140189748324636L ^ var4), null),
-               new Bn(a<"o">(7914, 5779126283458630258L ^ var4), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qs.class

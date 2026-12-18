@@ -34,23 +34,23 @@ public class Xl extends PC<jl> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"o">(21014, 3487976435694669708L ^ var1),
+            "waypoint-menu",
             List.of(
-               new CNr(a<"o">(16761, 8348759301635906799L ^ var1), new lR(b<"h">(849631355143945771L, var1), null, false), true),
+               new CNr("hideable", new lR(b<"h">(849631355143945771L, var1), null, false), true),
                new CNr(
-                  a<"o">(12143, 3752101460514075377L ^ var1),
-                  new lR(b<"h">(849549951070063471L, var1), a<"o">(19051, 4325619801607673847L ^ var1), false),
+                  "menus",
+                  new lR(b<"h">(849549951070063471L, var1), "Opening", false),
                   false
                ),
-               new CNr(a<"o">(20555, 7546759715716402652L ^ var1), new lR(b<"h">(849631355143945771L, var1), null, false), true),
-               new CNr(a<"o">(975, 6177366258685238866L ^ var1), new lR(b<"h">(850494307203239403L, var1), null, false), true)
+               new CNr("removable", new lR(b<"h">(849631355143945771L, var1), null, false), true),
+               new CNr("title", new lR(b<"h">(850494307203239403L, var1), null, false), true)
             ),
             List.of(
-               new Fn(a<"o">(26975, 8555646412741424324L ^ var1), List.of()),
-               new Fn(a<"o">(1403, 1125327226012260580L ^ var1), List.of()),
-               new Fn(a<"o">(23021, 3167611616486589557L ^ var1), List.of()),
-               new Fn(a<"o">(2338, 1726085486478578875L ^ var1), List.of()),
-               new Fn(a<"o">(29702, 1350468851481913747L ^ var1), List.of())
+               new Fn("close", List.of()),
+               new Fn("copy", List.of()),
+               new Fn("hide", List.of()),
+               new Fn("remove", List.of()),
+               new Fn("teleport", List.of())
             ),
             List.of()
          ),

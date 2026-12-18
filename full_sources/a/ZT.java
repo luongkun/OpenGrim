@@ -34,26 +34,26 @@ public class ZT extends Z2<q0> {
       long var4 = ((long)var1 << 48 | (long)var2 << 48 >>> 16 | (long)var3 << 32 >>> 32) ^ a;
       super(
          new C7(
-            a<"n">(28328, 7867585803457294427L ^ var4),
+            "music-stage",
             List.of(
                new rr(
-                  a<"n">(22557, 7222654567234225888L ^ var4),
-                  new lR(b<"l">(6101993007540479113L, var4), a<"n">(30204, 7649533140560866060L ^ var4), true),
+                  "media",
+                  new lR(b<"l">(6101993007540479113L, var4), "MediaSource", true),
                   false
                ),
-               new rr(a<"n">(27783, 7782476134119142005L ^ var4), new lR(b<"l">(6098618197591158117L, var4), null, false), false),
-               new rr(a<"n">(29622, 4511565507710184770L ^ var4), new lR(b<"l">(6098618197591158117L, var4), null, false), false)
+               new rr("open", new lR(b<"l">(6098618197591158117L, var4), null, false), false),
+               new rr("selected", new lR(b<"l">(6098618197591158117L, var4), null, false), false)
             ),
             List.of(
-               new Bn(a<"n">(13336, 2629509731963087585L ^ var4), null),
-               new Bn(a<"n">(26609, 8285916972813383950L ^ var4), null),
-               new Bn(a<"n">(31118, 3354594889376491378L ^ var4), null),
-               new Bn(a<"n">(27281, 2175339124666463337L ^ var4), null),
-               new Bn(a<"n">(29467, 4292129261910224362L ^ var4), null),
-               new Bn(a<"n">(24631, 3069374542531755713L ^ var4), null),
-               new Bn(a<"n">(25041, 3644027116871614255L ^ var4), null),
-               new Bn(a<"n">(8029, 4604894542132871592L ^ var4), null),
-               new Bn(a<"n">(15316, 7922923082588955939L ^ var4), null)
+               new Bn("click", null),
+               new Bn("close", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          q0.class

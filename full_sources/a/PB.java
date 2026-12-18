@@ -34,11 +34,11 @@ public class PB extends PC<CJi> {
       long var4 = (var1 << 8 | (long)var3 << 56 >>> 56) ^ a;
       super(
          new ma(
-            a<"t">(30229, 9017572418515699088L ^ var4),
+            "slot-marks",
             List.of(
                new CNr(
-                  a<"t">(19290, 6654678024705095902L ^ var4),
-                  new lR(b<"V">(8299754845205285924L, var4), a<"t">(1869, 8729201578361386187L ^ var4), false),
+                  "marks",
+                  new lR(b<"V">(8299754845205285924L, var4), "SlotMark", false),
                   false
                )
             ),

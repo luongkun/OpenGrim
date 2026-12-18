@@ -38,12 +38,12 @@ public class _9 extends _A<jK> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"v">(8678, 5423644343919314969L ^ var1),
+            "StaffRow",
             List.of(
-               new FC(a<"v">(21180, 6370923608271616834L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"v">(28289, 1692686363243923324L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"v">(24992, 5665682265540773980L ^ var1), new lR(f9.q, null, false)),
-               new FC(a<"v">(13655, 1160642491855150255L ^ var1), new lR(f9.B, a<"v">(20949, 6574193499692169260L ^ var1), false))
+               new FC("name", new lR(f9.U, null, false)),
+               new FC("prefix", new lR(f9.U, null, false)),
+               new FC("seen", new lR(f9.q, null, false)),
+               new FC("tint", new lR(f9.B, "Color", false))
             ),
             List.of()
          ),

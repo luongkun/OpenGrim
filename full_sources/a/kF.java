@@ -34,25 +34,25 @@ public class kF extends Z2<qn> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"u">(7986, 7584851725154838843L ^ var1),
+            "swatch-stop",
             List.of(
                new rr(
-                  a<"u">(25705, 4310993514587820641L ^ var1),
-                  new lR(b<"Â">(2478617297502623179L, var1), a<"u">(20567, 2584745033224136279L ^ var1), false),
+                  "color",
+                  new lR(b<"Â">(2478617297502623179L, var1), "Color", false),
                   false
                ),
-               new rr(a<"u">(30514, 6054338509229556016L ^ var1), new lR(b<"Â">(2479853215219937614L, var1), null, false), false),
-               new rr(a<"u">(19574, 3944428204179077749L ^ var1), new lR(b<"Â">(2479528473728432354L, var1), null, false), false)
+               new rr("position", new lR(b<"Â">(2479853215219937614L, var1), null, false), false),
+               new rr("selected", new lR(b<"Â">(2479528473728432354L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"u">(20242, 6072793581422360854L ^ var1), null),
-               new Bn(a<"u">(20440, 3388974455990106589L ^ var1), null),
-               new Bn(a<"u">(10649, 8564346894836948894L ^ var1), null),
-               new Bn(a<"u">(22936, 3127975529553932179L ^ var1), null),
-               new Bn(a<"u">(14740, 6969817060423815061L ^ var1), null),
-               new Bn(a<"u">(17072, 2178989797763790014L ^ var1), null),
-               new Bn(a<"u">(26581, 2249181710311657939L ^ var1), null),
-               new Bn(a<"u">(6713, 137067590421343283L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qn.class

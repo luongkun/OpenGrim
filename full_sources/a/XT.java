@@ -34,29 +34,29 @@ public class XT extends PC<Qc> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"w">(32690, 1431239477199257265L ^ var1),
+            "enchantment-editor",
             List.of(
-               new CNr(a<"w">(17306, 2573229634614755998L ^ var1), new lR(b<"j">(-7218685236346450063L, var1), null, false), true),
-               new CNr(a<"w">(9781, 7682109790855325495L ^ var1), new lR(b<"j">(-7218685236346450063L, var1), null, false), true),
+               new CNr("editing", new lR(b<"j">(-7218685236346450063L, var1), null, false), true),
+               new CNr("empty", new lR(b<"j">(-7218685236346450063L, var1), null, false), true),
                new CNr(
-                  a<"w">(7420, 5704113865095241209L ^ var1),
-                  new lR(b<"j">(-7218326291686788807L, var1), a<"w">(14258, 9187293024469218994L ^ var1), false),
+                  "entries",
+                  new lR(b<"j">(-7218326291686788807L, var1), "EnchantmentEntry", false),
                   false
                ),
-               new CNr(a<"w">(17600, 4092367263625938382L ^ var1), new lR(b<"j">(-7217690029292736008L, var1), null, false), true),
-               new CNr(a<"w">(11697, 2304595234925866170L ^ var1), new lR(b<"j">(-7218685236346450063L, var1), null, false), true)
+               new CNr("level", new lR(b<"j">(-7217690029292736008L, var1), null, false), true),
+               new CNr("menu", new lR(b<"j">(-7218685236346450063L, var1), null, false), true)
             ),
             List.of(
-               new Fn(a<"w">(18692, 4473215054034929669L ^ var1), List.of()),
-               new Fn(a<"w">(17976, 1493830196795213631L ^ var1), List.of()),
-               new Fn(a<"w">(9592, 1406186522863297648L ^ var1), List.of()),
-               new Fn(a<"w">(15845, 620834056120794348L ^ var1), List.of()),
-               new Fn(a<"w">(6339, 4636532989004503503L ^ var1), List.of(new lR(b<"j">(-7217690029292736008L, var1), null, false))),
-               new Fn(a<"w">(9241, 6609915085575841043L ^ var1), List.of()),
-               new Fn(a<"w">(14633, 509083088301357103L ^ var1), List.of(new lR(b<"j">(-7217690029292736008L, var1), null, false))),
-               new Fn(a<"w">(152, 4203472742244467095L ^ var1), List.of())
+               new Fn("add", List.of()),
+               new Fn("close", List.of()),
+               new Fn("closeMenu", List.of()),
+               new Fn("confirm", List.of()),
+               new Fn("edit", List.of(new lR(b<"j">(-7217690029292736008L, var1), null, false))),
+               new Fn("editChosen", List.of()),
+               new Fn("openMenu", List.of(new lR(b<"j">(-7217690029292736008L, var1), null, false))),
+               new Fn("removeChosen", List.of())
             ),
-            List.of(new eg(a<"w">(14682, 261454975579977815L ^ var1), a<"w">(8909, 332402303206384595L ^ var1)))
+            List.of(new eg("field", "enchantment-field"))
          ),
          Qc.class
       );

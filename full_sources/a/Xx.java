@@ -34,15 +34,15 @@ public class Xx extends PC<rv> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"r">(25775, 7994217370100401681L ^ var1),
+            "color-editor",
             List.of(
-               new CNr(a<"r">(18324, 4807320079979423020L ^ var1), new lR(b<"à">(-1210868665479852954L, var1), null, false), true),
-               new CNr(a<"r">(13034, 7053526346532474960L ^ var1), new lR(b<"à">(-1210868665479852954L, var1), null, false), true)
+               new CNr("gradient", new lR(b<"à">(-1210868665479852954L, var1), null, false), true),
+               new CNr("gradients", new lR(b<"à">(-1210868665479852954L, var1), null, false), true)
             ),
-            List.of(new Fn(a<"r">(8419, 4988891982646952543L ^ var1), List.of()), new Fn(a<"r">(17736, 4412032776164583420L ^ var1), List.of())),
+            List.of(new Fn("gradientMode", List.of()), new Fn("solid", List.of())),
             List.of(
-               new eg(a<"r">(5374, 1481089431509169733L ^ var1), a<"r">(28114, 2983212369612574573L ^ var1)),
-               new eg(a<"r">(188, 4562594936237482501L ^ var1), a<"r">(25254, 8443371844298407963L ^ var1))
+               new eg("editor", "gradient-editor"),
+               new eg("palette", "solid-palette")
             )
          ),
          rv.class

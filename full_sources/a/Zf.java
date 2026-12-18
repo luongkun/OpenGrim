@@ -34,21 +34,21 @@ public class Zf extends Z2<q1> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"h">(13955, 6363654850844500451L ^ var1),
+            "player-head",
             List.of(
-               new rr(a<"h">(3863, 6405558749673527411L ^ var1), new lR(b<"î">(-8945616742884192802L, var1), null, false), false),
-               new rr(a<"h">(1399, 5395346625370952217L ^ var1), new lR(b<"î">(-8944969035247004866L, var1), null, false), false),
-               new rr(a<"h">(14196, 1095542267120099349L ^ var1), new lR(b<"î">(-8944969035247004866L, var1), null, false), false)
+               new rr("name", new lR(b<"î">(-8945616742884192802L, var1), null, false), false),
+               new rr("selected", new lR(b<"î">(-8944969035247004866L, var1), null, false), false),
+               new rr("steve", new lR(b<"î">(-8944969035247004866L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"h">(7041, 1757087342219660516L ^ var1), null),
-               new Bn(a<"h">(30904, 8132246125826404311L ^ var1), null),
-               new Bn(a<"h">(6173, 8525438253098864511L ^ var1), null),
-               new Bn(a<"h">(16618, 2484278122324055943L ^ var1), null),
-               new Bn(a<"h">(12656, 5201386394716513820L ^ var1), null),
-               new Bn(a<"h">(17720, 7814951250421076571L ^ var1), null),
-               new Bn(a<"h">(2797, 7565702663432838538L ^ var1), null),
-               new Bn(a<"h">(817, 2557834489593042007L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          q1.class

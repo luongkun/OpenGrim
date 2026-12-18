@@ -36,10 +36,10 @@ public class _p extends _A<lU> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"g">(23257, 4704642745662011685L ^ var1),
+            "MarketListRow",
             List.of(
-               new FC(a<"g">(13922, 1760624672607114653L ^ var1), new lR(b<"ü">(7668099709518368058L, var1), null, false)),
-               new FC(a<"g">(8501, 947448662821831371L ^ var1), new lR(b<"ü">(7668862337066777880L, var1), null, false))
+               new FC("id", new lR(b<"ü">(7668099709518368058L, var1), null, false)),
+               new FC("label", new lR(b<"ü">(7668862337066777880L, var1), null, false))
             ),
             List.of()
          ),

@@ -4345,7 +4345,7 @@ public class C {
       }
 
       var8 = var13.remaining();
-      GpuBuffer var9 = RenderSystem.getDevice().createBuffer(() -> var4, b<"a">(20970, 7285558396183354018L ^ var2), var7);
+      GpuBuffer var9 = RenderSystem.getDevice().createBuffer(() -> var4, 32, var7);
       return new Gg(var9, 0L, var8, 0);
    }
 

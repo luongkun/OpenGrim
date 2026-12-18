@@ -37,11 +37,11 @@ public class _6 extends _A<lY> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"y">(9163, 8528581837100124646L ^ var1),
+            "ClickActionLine",
             List.of(
-               new FC(a<"y">(9399, 8231855364951150236L ^ var1), new lR(b<"z">(-8175309284740156051L, var1), null, false)),
-               new FC(a<"y">(21925, 3890980114642141071L ^ var1), new lR(b<"z">(-8174903253551385455L, var1), a<"y">(5420, 6353291810267741957L ^ var1), false)),
-               new FC(a<"y">(13462, 3629076774473506494L ^ var1), new lR(b<"z">(-8175401120814350336L, var1), null, false))
+               new FC("editing", new lR(b<"z">(-8175309284740156051L, var1), null, false)),
+               new FC("marked", new lR(b<"z">(-8174903253551385455L, var1), "Opening", false)),
+               new FC("name", new lR(b<"z">(-8175401120814350336L, var1), null, false))
             ),
             List.of()
          ),

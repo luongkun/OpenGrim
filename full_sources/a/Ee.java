@@ -72,8 +72,8 @@ public class Ee {
 
       while (var8 < var5) {
          int var9 = var8 * 4;
-         var4.Z(a<"w">(19346, 5750816892696406409L ^ var2), var8, (float)var6[var9], (float)var6[var9 + 1], (float)var6[var9 + 2], (float)var6[var9 + 3]);
-         var4.K(a<"w">(23336, 9020231430040926514L ^ var2), var8, (float)var1[var8]);
+         var4.Z("gradientStopColors", var8, (float)var6[var9], (float)var6[var9 + 1], (float)var6[var9 + 2], (float)var6[var9 + 3]);
+         var4.K("gradientStopOffsets", var8, (float)var1[var8]);
          var8++;
          if (var7 != null) {
             break;

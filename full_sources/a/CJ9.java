@@ -3188,7 +3188,7 @@ public class CJ9 {
 
    private void i(long var1) {
       var1 = a ^ var1;
-      ia.N().K().n(this.f, this.k, A, this.D, a<"h">(26332, 5523442594975597810L ^ var1), this.L);
+      ia.N().K().n(this.f, this.k, A, this.D, "Instanced shape data", this.L);
    }
 
    private void z(Object[] var1) {

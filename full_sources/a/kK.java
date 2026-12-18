@@ -34,21 +34,21 @@ public class kK extends Z2<qj> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"q">(28912, 4384233538398419488L ^ var1),
+            "scroll-target",
             List.of(
-               new rr(a<"q">(20893, 1243003669015878474L ^ var1), new lR(b<"B">(4827165062292766419L, var1), null, false), false),
-               new rr(a<"q">(3994, 2546260619641259334L ^ var1), new lR(b<"B">(4826844348408873797L, var1), null, false), false),
-               new rr(a<"q">(22686, 8737151247848297024L ^ var1), new lR(b<"B">(4827685473815850878L, var1), null, false), false)
+               new rr("inset", new lR(b<"B">(4827165062292766419L, var1), null, false), false),
+               new rr("seek", new lR(b<"B">(4826844348408873797L, var1), null, false), false),
+               new rr("selected", new lR(b<"B">(4827685473815850878L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"q">(27635, 7862696292209811756L ^ var1), null),
-               new Bn(a<"q">(31256, 7730668630176788682L ^ var1), null),
-               new Bn(a<"q">(4596, 6256493589451086633L ^ var1), null),
-               new Bn(a<"q">(20342, 5343907055405155744L ^ var1), null),
-               new Bn(a<"q">(4604, 8095082187157314349L ^ var1), null),
-               new Bn(a<"q">(3229, 164143808250545736L ^ var1), null),
-               new Bn(a<"q">(31366, 5913585218305159250L ^ var1), null),
-               new Bn(a<"q">(10750, 8514095336278532909L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qj.class

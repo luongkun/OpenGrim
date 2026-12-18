@@ -34,20 +34,20 @@ public class kD extends Z2<qb> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"o">(18079, 4578840421708689400L ^ var1),
+            "meter",
             List.of(
-               new rr(a<"o">(10391, 8433748107714920947L ^ var1), new lR(b<"Ú">(3943178950268156410L, var1), null, false), false),
-               new rr(a<"o">(21377, 54254612617132781L ^ var1), new lR(b<"Ú">(3944479757786270353L, var1), null, false), false)
+               new rr("selected", new lR(b<"Ú">(3943178950268156410L, var1), null, false), false),
+               new rr("value", new lR(b<"Ú">(3944479757786270353L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"o">(14000, 9100280372328898518L ^ var1), null),
-               new Bn(a<"o">(20521, 4945743314431441225L ^ var1), null),
-               new Bn(a<"o">(11963, 523206024239024089L ^ var1), null),
-               new Bn(a<"o">(27608, 6438364975955591863L ^ var1), null),
-               new Bn(a<"o">(31504, 7410509625146331761L ^ var1), null),
-               new Bn(a<"o">(25706, 50615628680711433L ^ var1), null),
-               new Bn(a<"o">(6901, 5231862414807413648L ^ var1), null),
-               new Bn(a<"o">(16513, 6190997051364010476L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qb.class

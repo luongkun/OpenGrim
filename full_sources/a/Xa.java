@@ -34,13 +34,13 @@ public class Xa extends PC<MM> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"v">(715, 1318753330921734564L ^ var1),
+            "market-profile-form",
             List.of(
-               new CNr(a<"v">(2920, 4853315520656148485L ^ var1), new lR(b<"k">(1201724044332659161L, var1), null, false), true),
-               new CNr(a<"v">(4182, 4109917573210772287L ^ var1), new lR(b<"k">(1201724044332659161L, var1), null, false), true)
+               new CNr("button", new lR(b<"k">(1201724044332659161L, var1), null, false), true),
+               new CNr("title", new lR(b<"k">(1201724044332659161L, var1), null, false), true)
             ),
-            List.of(new Fn(a<"v">(8795, 4338896268351971635L ^ var1), List.of()), new Fn(a<"v">(29919, 4556256090995718069L ^ var1), List.of())),
-            List.of(new eg(a<"v">(12213, 2386097342370917593L ^ var1), a<"v">(13879, 5740860330510333276L ^ var1)))
+            List.of(new Fn("close", List.of()), new Fn("save", List.of())),
+            List.of(new eg("options", "option-list"))
          ),
          MM.class
       );

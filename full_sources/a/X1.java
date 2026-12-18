@@ -28,17 +28,17 @@ public class X1 extends PC<mn> {
       var1 = b ^ var1;
       super(
          new ma(
-            a<"e">(32237, 545865425234104489L ^ var1),
+            "target-body",
             List.of(
-               new CNr(a<"e">(8186, 7824000515666375357L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"e">(10382, 6231604383322359246L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"e">(19319, 8861880637751535163L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"e">(31805, 3244633104525169022L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"e">(21762, 8447991399206500431L ^ var1), new lR(f9.c, a<"e">(19100, 6866192487525459923L ^ var1), false), false),
-               new CNr(a<"e">(27894, 4408853753532252595L ^ var1), new lR(f9.U, null, false), true),
-               new CNr(a<"e">(17270, 2596064590913285687L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"e">(29909, 5876560313249667475L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"e">(31451, 4800329238602225561L ^ var1), new lR(f9.g, null, false), true)
+               new CNr("absorption", new lR(f9.g, null, false), true),
+               new CNr("content", new lR(f9.q, null, false), true),
+               new CNr("health", new lR(f9.U, null, false), true),
+               new CNr("name", new lR(f9.U, null, false), true),
+               new CNr("pieces", new lR(f9.c, "ItemSlot", false), false),
+               new CNr("skin", new lR(f9.U, null, false), true),
+               new CNr("steve", new lR(f9.q, null, false), true),
+               new CNr("values", new lR(f9.q, null, false), true),
+               new CNr("vitality", new lR(f9.g, null, false), true)
             ),
             List.of(),
             List.of()

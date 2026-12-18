@@ -35,34 +35,34 @@ public class ZB extends Z2<IH> {
 
    private ZB(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"i">(27427, 7169789925822070718L ^ var1);
+      String var10003 = "pipette";
       List var10004 = List.of(
-         new rr(a<"i">(954, 8081793619657135914L ^ var1), new lR(d<"ú">(-8517464270840637709L, var1), null, false), false),
-         new rr(a<"i">(26831, 2868940804672846928L ^ var1), new lR(d<"ú">(-8517464270840637709L, var1), null, false), false),
-         new rr(a<"i">(9898, 6545370727165932094L ^ var1), new lR(d<"ú">(-8517464270840637709L, var1), null, false), false),
-         new rr(a<"i">(17096, 8880517180893845062L ^ var1), new lR(d<"ú">(-8517464270840637709L, var1), null, false), false),
-         new rr(a<"i">(28649, 9140799079294008188L ^ var1), new lR(d<"ú">(-8517464270840637709L, var1), null, false), false),
-         new rr(a<"i">(29488, 4404620642927503273L ^ var1), new lR(d<"ú">(-8517464270840637709L, var1), null, false), false),
-         new rr(a<"i">(19349, 8209590178272501532L ^ var1), new lR(d<"ú">(-8517464270840637709L, var1), null, false), false),
-         new rr(a<"i">(23179, 576939791707262488L ^ var1), new lR(d<"ú">(-8517464270840637709L, var1), null, false), false),
-         new rr(a<"i">(647, 2496808701517010442L ^ var1), new lR(d<"ú">(-8517464270840637709L, var1), null, false), false)
+         new rr("anchored", new lR(d<"ú">(-8517464270840637709L, var1), null, false), false),
+         new rr("clamped", new lR(d<"ú">(-8517464270840637709L, var1), null, false), false),
+         new rr("contained", new lR(d<"ú">(-8517464270840637709L, var1), null, false), false),
+         new rr("crosses", new lR(d<"ú">(-8517464270840637709L, var1), null, false), false),
+         new rr("fromAnchor", new lR(d<"ú">(-8517464270840637709L, var1), null, false), false),
+         new rr("modal", new lR(d<"ú">(-8517464270840637709L, var1), null, false), false),
+         new rr("movable", new lR(d<"ú">(-8517464270840637709L, var1), null, false), false),
+         new rr("selected", new lR(d<"ú">(-8517464270840637709L, var1), null, false), false),
+         new rr("stays", new lR(d<"ú">(-8517464270840637709L, var1), null, false), false)
       );
       Bn[] var10005 = new Bn[12];
-      var10005[0] = new Bn(a<"i">(15810, 614178269690145098L ^ var1), null);
-      var10005[1] = new Bn(a<"i">(28504, 2787375730442763206L ^ var1), null);
-      var10005[2] = new Bn(a<"i">(14645, 7579114408050732451L ^ var1), null);
-      var10005[3] = new Bn(a<"i">(24294, 9136690349628410487L ^ var1), null);
-      var10005[4] = new Bn(a<"i">(23873, 1394968032926157259L ^ var1), null);
-      var10005[5] = new Bn(a<"i">(23327, 7929379425621954439L ^ var1), null);
-      var10005[6] = new Bn(a<"i">(24976, 7123337802109744386L ^ var1), null);
-      var10005[7] = new Bn(a<"i">(21606, 7569915197759340778L ^ var1), null);
-      var10005[8] = new Bn(a<"i">(28039, 3773166905816447260L ^ var1), null);
+      var10005[0] = new Bn("cancel", null);
+      var10005[1] = new Bn("click", null);
+      var10005[2] = new Bn("context-menu", null);
+      var10005[3] = new Bn("context-press", null);
+      var10005[4] = new Bn("dismiss", null);
+      var10005[5] = new Bn("double-click", null);
+      var10005[6] = new Bn("drag-cancel", null);
+      var10005[7] = new Bn("drag-start", null);
+      var10005[8] = new Bn("middle-press", null);
       var10005[9] = new Bn(
-         a<"i">(5205, 2946101829356781769L ^ var1), new lR(d<"ú">(-8519469020453633210L, var1), a<"i">(15499, 6312036437651335172L ^ var1), false)
+         "pick", new lR(d<"ú">(-8519469020453633210L, var1), "Color", false)
       );
-      var10005[10] = new Bn(a<"i">(23244, 2549929941677297243L ^ var1), null);
+      var10005[10] = new Bn("press", null);
       var10005[11] = new Bn(
-         a<"i">(23675, 1790722499312077025L ^ var1), new lR(d<"ú">(-8519469020453633210L, var1), a<"i">(15499, 6312036437651335172L ^ var1), false)
+         "sample", new lR(d<"ú">(-8519469020453633210L, var1), "Color", false)
       );
       super(new C7(var10003, var10004, List.of(var10005)), IH.class);
    }

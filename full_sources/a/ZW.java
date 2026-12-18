@@ -28,21 +28,21 @@ public class ZW extends Z2<qJ> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"w">(18515, 1119965343387536946L ^ var1),
+            "now-playing",
             List.of(
-               new rr(a<"w">(28369, 294375292253792442L ^ var1), new lR(f9.g, null, false), false),
-               new rr(a<"w">(2401, 2048404305681288968L ^ var1), new lR(f9.B, a<"w">(8693, 5681692588274395039L ^ var1), true), false),
-               new rr(a<"w">(10454, 6660114636351549110L ^ var1), new lR(f9.q, null, false), false)
+               new rr("beside", new lR(f9.g, null, false), false),
+               new rr("media", new lR(f9.B, "MediaSource", true), false),
+               new rr("selected", new lR(f9.q, null, false), false)
             ),
             List.of(
-               new Bn(a<"w">(13153, 6991667680511309065L ^ var1), null),
-               new Bn(a<"w">(21197, 3193014341780133039L ^ var1), null),
-               new Bn(a<"w">(14068, 8810315483180085402L ^ var1), null),
-               new Bn(a<"w">(28175, 1770661266689615971L ^ var1), null),
-               new Bn(a<"w">(8943, 713954700556543104L ^ var1), null),
-               new Bn(a<"w">(20401, 5327622319036516820L ^ var1), null),
-               new Bn(a<"w">(26664, 7983602323117895237L ^ var1), null),
-               new Bn(a<"w">(12416, 7866932810457003747L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qJ.class

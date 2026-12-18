@@ -29,22 +29,22 @@ public class P7 extends PC<cj> {
 
    private P7(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"y">(21387, 5731422284529541424L ^ var1);
+      String var10003 = "feature-list";
       CNr[] var10004 = new CNr[12];
-      var10004[0] = new CNr(a<"y">(23618, 4395768412860100337L ^ var1), new lR(f9.g, null, false), true);
-      var10004[1] = new CNr(a<"y">(8165, 704508121069940061L ^ var1), new lR(f9.q, null, false), true);
-      var10004[2] = new CNr(a<"y">(8252, 1736103444504859276L ^ var1), new lR(f9.g, null, false), true);
-      var10004[3] = new CNr(a<"y">(27983, 6854946075652497397L ^ var1), new lR(f9.q, null, false), true);
-      var10004[4] = new CNr(a<"y">(29313, 6960068796837396543L ^ var1), new lR(f9.K, null, false), true);
-      var10004[5] = new CNr(a<"y">(12785, 7338435135211127630L ^ var1), new lR(f9.B, a<"y">(2209, 2447540146207750677L ^ var1), true), true);
-      var10004[6] = new CNr(a<"y">(6378, 5435479211518618200L ^ var1), new lR(f9.q, null, false), true);
-      var10004[7] = new CNr(a<"y">(15920, 4980484726540553345L ^ var1), new lR(f9.q, null, false), true);
+      var10004[0] = new CNr("across", new lR(f9.g, null, false), true);
+      var10004[1] = new CNr("classic", new lR(f9.q, null, false), true);
+      var10004[2] = new CNr("down", new lR(f9.g, null, false), true);
+      var10004[3] = new CNr("iconed", new lR(f9.q, null, false), true);
+      var10004[4] = new CNr("id", new lR(f9.K, null, false), true);
+      var10004[5] = new CNr("list", new lR(f9.B, "ClassicArraylist", true), true);
+      var10004[6] = new CNr("on", new lR(f9.q, null, false), true);
+      var10004[7] = new CNr("right", new lR(f9.q, null, false), true);
       var10004[8] = new CNr(
-         a<"y">(651, 2987490685907202110L ^ var1), new lR(f9.c, a<"y">(17250, 6947034083637998046L ^ var1), false), false
+         "rows", new lR(f9.c, "FeatureRow", false), false
       );
-      var10004[9] = new CNr(a<"y">(24864, 4758531341337400214L ^ var1), new lR(f9.g, null, false), true);
-      var10004[10] = new CNr(a<"y">(32741, 2177557316280978780L ^ var1), new lR(f9.q, null, false), true);
-      var10004[11] = new CNr(a<"y">(26413, 840972825061496208L ^ var1), new lR(f9.K, null, false), true);
+      var10004[9] = new CNr("scale", new lR(f9.g, null, false), true);
+      var10004[10] = new CNr("shown", new lR(f9.q, null, false), true);
+      var10004[11] = new CNr("weight", new lR(f9.K, null, false), true);
       super(new ma(var10003, List.of(var10004), List.of(), List.of()), cj.class);
    }
 

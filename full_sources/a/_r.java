@@ -40,14 +40,14 @@ public class _r extends _A<jD> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"j">(25758, 6913596729850187330L ^ var1),
+            "TimerRow",
             List.of(
-               new FC(a<"j">(8161, 2683016575701300536L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"j">(31583, 8284794897721545092L ^ var1), new lR(f9.q, null, false)),
-               new FC(a<"j">(16809, 1868234861539027827L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"j">(9028, 3841000080691693977L ^ var1), new lR(f9.K, null, false)),
-               new FC(a<"j">(7051, 7183229140960915797L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"j">(9750, 697748161401982158L ^ var1), new lR(f9.K, null, false))
+               new FC("effect", new lR(f9.U, null, false)),
+               new FC("endless", new lR(f9.q, null, false)),
+               new FC("item", new lR(f9.U, null, false)),
+               new FC("minutes", new lR(f9.K, null, false)),
+               new FC("name", new lR(f9.U, null, false)),
+               new FC("seconds", new lR(f9.K, null, false))
             ),
             List.of()
          ),

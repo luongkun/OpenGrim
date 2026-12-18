@@ -35,9 +35,9 @@ public class _j extends _A<HC> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"b">(2190, 8514385863381588039L ^ var1),
+            "MarketProfileIcon",
             List.of(
-               new FC(a<"b">(12266, 108633528181047074L ^ var1), new lR(b<"È">(6109874101566122215L, var1), a<"b">(11895, 7299555412878048957L ^ var1), false))
+               new FC("picture", new lR(b<"È">(6109874101566122215L, var1), "Picture", false))
             ),
             List.of()
          ),

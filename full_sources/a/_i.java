@@ -38,12 +38,12 @@ public class _i extends _A<lw> {
       long var4 = (var1 << 16 | (long)var3 << 48 >>> 48) ^ b;
       super(
          new QR(
-            a<"s">(12923, 2472133755768610697L ^ var4),
+            "ThemePage",
             List.of(
-               new FC(a<"s">(2883, 7945171469878765236L ^ var4), new lR(b<"ÿ">(-6902071878148144154L, var4), a<"s">(19261, 7724593862818260686L ^ var4), false)),
-               new FC(a<"s">(14003, 6720734108521438023L ^ var4), new lR(b<"ÿ">(-6902503153383143820L, var4), null, false)),
-               new FC(a<"s">(24926, 7577900365087067304L ^ var4), new lR(b<"ÿ">(-6902503153383143820L, var4), null, false)),
-               new FC(a<"s">(9930, 8520650868624886591L ^ var4), new lR(b<"ÿ">(-6901935219180937031L, var4), null, false))
+               new FC("dots", new lR(b<"ÿ">(-6902071878148144154L, var4), "ThemeDot", false)),
+               new FC("id", new lR(b<"ÿ">(-6902503153383143820L, var4), null, false)),
+               new FC("index", new lR(b<"ÿ">(-6902503153383143820L, var4), null, false)),
+               new FC("last", new lR(b<"ÿ">(-6901935219180937031L, var4), null, false))
             ),
             List.of()
          ),

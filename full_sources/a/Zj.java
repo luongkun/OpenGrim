@@ -34,22 +34,22 @@ public class Zj extends Z2<qy> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"d">(11605, 1933561109780484428L ^ var1),
+            "player-model",
             List.of(
-               new rr(a<"d">(27252, 5485801867612755562L ^ var1), new lR(b<"Ì">(-2681621981367187317L, var1), null, false), false),
-               new rr(a<"d">(28660, 8606935955509449707L ^ var1), new lR(b<"Ì">(-2680655528695399696L, var1), null, false), false),
-               new rr(a<"d">(24709, 6635837745028701336L ^ var1), new lR(b<"Ì">(-2679866364244989662L, var1), null, false), false),
-               new rr(a<"d">(3850, 6977597220751897370L ^ var1), new lR(b<"Ì">(-2680655528695399696L, var1), null, false), false)
+               new rr("name", new lR(b<"Ì">(-2681621981367187317L, var1), null, false), false),
+               new rr("pitch", new lR(b<"Ì">(-2680655528695399696L, var1), null, false), false),
+               new rr("selected", new lR(b<"Ì">(-2679866364244989662L, var1), null, false), false),
+               new rr("yaw", new lR(b<"Ì">(-2680655528695399696L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"d">(8449, 1244653481588546836L ^ var1), null),
-               new Bn(a<"d">(4315, 1525465454759963849L ^ var1), null),
-               new Bn(a<"d">(30270, 3840591243600103981L ^ var1), null),
-               new Bn(a<"d">(7158, 5847898385872185313L ^ var1), null),
-               new Bn(a<"d">(23307, 728407190288869146L ^ var1), null),
-               new Bn(a<"d">(11207, 2900940409062545363L ^ var1), null),
-               new Bn(a<"d">(188, 1917736174174567594L ^ var1), null),
-               new Bn(a<"d">(6046, 3499194128762268546L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qy.class

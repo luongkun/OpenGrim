@@ -35,31 +35,31 @@ public class XS extends PC<iG> {
 
    private XS(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"a">(29921, 3321179730881581946L ^ var1);
+      String var10003 = "option-list";
       List var10004 = List.of(
          new CNr(
-            a<"a">(26044, 8321741270552281609L ^ var1), new lR(d<"Q">(3490811337247938520L, var1), a<"a">(14149, 6814651797463126232L ^ var1), false), false
+            "inner", new lR(d<"Q">(3490811337247938520L, var1), "SettingLine", false), false
          ),
-         new CNr(a<"a">(32423, 7790751789552572734L ^ var1), new lR(d<"Q">(3491249454717580262L, var1), null, false), true),
-         new CNr(a<"a">(5394, 955348031258260113L ^ var1), new lR(d<"Q">(3490811337247938520L, var1), a<"a">(14149, 6814651797463126232L ^ var1), false), false),
-         new CNr(a<"a">(5863, 5301607732480733538L ^ var1), new lR(d<"Q">(3490463528724542127L, var1), null, false), true),
-         new CNr(a<"a">(14590, 6651410517921881974L ^ var1), new lR(d<"Q">(3491280754322441750L, var1), null, false), true),
-         new CNr(a<"a">(99, 3148029348492535762L ^ var1), new lR(d<"Q">(3490463528724542127L, var1), null, false), true),
-         new CNr(a<"a">(3439, 5920370093229107960L ^ var1), new lR(d<"Q">(3490463528724542127L, var1), null, false), true),
-         new CNr(a<"a">(15275, 5604343912421415983L ^ var1), new lR(d<"Q">(3491280754322441750L, var1), null, false), true),
-         new CNr(a<"a">(3567, 8122854871361677929L ^ var1), new lR(d<"Q">(3491280754322441750L, var1), null, false), true)
+         new CNr("innerTitle", new lR(d<"Q">(3491249454717580262L, var1), null, false), true),
+         new CNr("lines", new lR(d<"Q">(3490811337247938520L, var1), "SettingLine", false), false),
+         new CNr("listing", new lR(d<"Q">(3490463528724542127L, var1), null, false), true),
+         new CNr("loneOpen", new lR(d<"Q">(3491280754322441750L, var1), null, false), true),
+         new CNr("opened", new lR(d<"Q">(3490463528724542127L, var1), null, false), true),
+         new CNr("picking", new lR(d<"Q">(3490463528724542127L, var1), null, false), true),
+         new CNr("spaced", new lR(d<"Q">(3491280754322441750L, var1), null, false), true),
+         new CNr("still", new lR(d<"Q">(3491280754322441750L, var1), null, false), true)
       );
       Fn[] var10005 = new Fn[20];
       var10005[0] = new Fn(
-         a<"a">(21137, 5401842295008113958L ^ var1),
+         "bindKey",
          List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false), new lR(d<"Q">(3490463528724542127L, var1), null, false))
       );
-      var10005[1] = new Fn(a<"a">(5325, 3821251479636833111L ^ var1), List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false)));
-      var10005[2] = new Fn(a<"a">(9887, 3311036688993894667L ^ var1), List.of());
-      var10005[3] = new Fn(a<"a">(3940, 5314398381986310396L ^ var1), List.of());
-      var10005[4] = new Fn(a<"a">(25235, 2065072146070701337L ^ var1), List.of());
+      var10005[1] = new Fn("choose", List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false)));
+      var10005[2] = new Fn("closeCategory", List.of());
+      var10005[3] = new Fn("closeLone", List.of());
+      var10005[4] = new Fn("closePalette", List.of());
       var10005[5] = new Fn(
-         a<"a">(12263, 2533933898565175409L ^ var1),
+         "inputFigure",
          List.of(
             new lR(d<"Q">(3490463528724542127L, var1), null, false),
             new lR(d<"Q">(3491280754322441750L, var1), null, false),
@@ -67,53 +67,53 @@ public class XS extends PC<iG> {
          )
       );
       var10005[6] = new Fn(
-         a<"a">(14007, 4901688884902842663L ^ var1), List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
+         "listen", List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
       );
       var10005[7] = new Fn(
-         a<"a">(31654, 5894645713276771364L ^ var1), List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
+         "openCategory", List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
       );
       var10005[8] = new Fn(
-         a<"a">(13367, 3752337302044464055L ^ var1), List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
+         "openHotkeys", List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
       );
       var10005[9] = new Fn(
-         a<"a">(4060, 8772048604665800768L ^ var1), List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
+         "openLone", List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
       );
       var10005[10] = new Fn(
-         a<"a">(22846, 6726551106874588808L ^ var1), List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
+         "openPalette", List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
       );
       var10005[11] = new Fn(
-         a<"a">(17168, 2456132844406776995L ^ var1), List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
+         "openPicker", List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
       );
       var10005[12] = new Fn(
-         a<"a">(15940, 5192302724169619966L ^ var1), List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
+         "press", List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
       );
       var10005[13] = new Fn(
-         a<"a">(20852, 4399574360103073487L ^ var1),
+         "slide",
          List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false), new lR(d<"Q">(3490376462455498735L, var1), null, false))
       );
       var10005[14] = new Fn(
-         a<"a">(28458, 3900735308636489892L ^ var1),
+         "slideHigh",
          List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false), new lR(d<"Q">(3490376462455498735L, var1), null, false))
       );
       var10005[15] = new Fn(
-         a<"a">(31798, 5947637716540103601L ^ var1),
+         "slideLow",
          List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false), new lR(d<"Q">(3490376462455498735L, var1), null, false))
       );
       var10005[16] = new Fn(
-         a<"a">(32275, 8176648795399756162L ^ var1),
+         "sort",
          List.of(
             new lR(d<"Q">(3490463528724542127L, var1), null, false),
-            new lR(d<"Q">(3494650585954181875L, var1), a<"a">(31412, 1321044270786747648L ^ var1), false)
+            new lR(d<"Q">(3494650585954181875L, var1), "Reorder", false)
          )
       );
       var10005[17] = new Fn(
-         a<"a">(25611, 5044888621032309656L ^ var1), List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
+         "stopListening", List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
       );
       var10005[18] = new Fn(
-         a<"a">(4076, 3850609239619496051L ^ var1), List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
+         "toggle", List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false))
       );
       var10005[19] = new Fn(
-         a<"a">(17284, 6801784643394741259L ^ var1),
+         "type",
          List.of(new lR(d<"Q">(3490463528724542127L, var1), null, false), new lR(d<"Q">(3491249454717580262L, var1), null, false))
       );
       super(
@@ -122,12 +122,12 @@ public class XS extends PC<iG> {
             var10004,
             List.of(var10005),
             List.of(
-               new eg(a<"a">(5552, 3772040108705083912L ^ var1), a<"a">(1180, 2813863348212491054L ^ var1)),
-               new eg(a<"a">(30077, 8399285004733616880L ^ var1), a<"a">(22412, 962913659022618624L ^ var1)),
-               new eg(a<"a">(13439, 5953607833773036495L ^ var1), a<"a">(11862, 217948642272201160L ^ var1)),
-               new eg(a<"a">(21659, 4352857941782508314L ^ var1), a<"a">(7224, 1668672328031533997L ^ var1)),
-               new eg(a<"a">(8393, 3590117684007782210L ^ var1), a<"a">(20950, 197188938692539999L ^ var1)),
-               new eg(a<"a">(18876, 5638688564190096942L ^ var1), a<"a">(29921, 3321179730881581946L ^ var1))
+               new eg("enchantments", "enchantment-editor"),
+               new eg("hotkeyMenu", "hotkey-menu"),
+               new eg("listPicker", "list-picker"),
+               new eg("lone", "solid-palette"),
+               new eg("picker", "color-editor"),
+               new eg("rows", "option-list")
             )
          ),
          iG.class

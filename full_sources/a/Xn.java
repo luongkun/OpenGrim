@@ -34,27 +34,27 @@ public class Xn extends PC<we> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"q">(21135, 8926233616173383794L ^ var1),
+            "menu-search",
             List.of(
-               new CNr(a<"q">(23189, 5311997744986835049L ^ var1), new lR(b<"ç">(-6122168446483463029L, var1), null, false), true),
-               new CNr(a<"q">(3377, 7319504774248472513L ^ var1), new lR(b<"ç">(-6122168446483463029L, var1), null, false), true),
+               new CNr("empty", new lR(b<"ç">(-6122168446483463029L, var1), null, false), true),
+               new CNr("emptyFades", new lR(b<"ç">(-6122168446483463029L, var1), null, false), true),
                new CNr(
-                  a<"q">(5598, 8078773895732758315L ^ var1),
-                  new lR(b<"ç">(-6120784124653480190L, var1), a<"q">(20835, 2787589079074489232L ^ var1), false),
+                  "hits",
+                  new lR(b<"ç">(-6120784124653480190L, var1), "SearchHit", false),
                   false
                ),
-               new CNr(a<"q">(20531, 6970870124341379789L ^ var1), new lR(b<"ç">(-6122168446483463029L, var1), null, false), true),
-               new CNr(a<"q">(8583, 3762800900419957631L ^ var1), new lR(b<"ç">(-6122150522064255876L, var1), null, false), true),
-               new CNr(a<"q">(30870, 6651534732816673389L ^ var1), new lR(b<"ç">(-6122168446483463029L, var1), null, false), true),
-               new CNr(a<"q">(9337, 6796090924280526478L ^ var1), new lR(b<"ç">(-6122150522064255876L, var1), null, false), true)
+               new CNr("open", new lR(b<"ç">(-6122168446483463029L, var1), null, false), true),
+               new CNr("query", new lR(b<"ç">(-6122150522064255876L, var1), null, false), true),
+               new CNr("stepping", new lR(b<"ç">(-6122168446483463029L, var1), null, false), true),
+               new CNr("suggestion", new lR(b<"ç">(-6122150522064255876L, var1), null, false), true)
             ),
             List.of(
-               new Fn(a<"q">(29617, 2512330267269488965L ^ var1), List.of()),
-               new Fn(a<"q">(28571, 8033629176152849770L ^ var1), List.of(new lR(b<"ç">(-6120565995448579284L, var1), null, false))),
-               new Fn(a<"q">(25259, 346956646778007636L ^ var1), List.of()),
-               new Fn(a<"q">(30737, 2192761437555157731L ^ var1), List.of(new lR(b<"ç">(-6120565995448579284L, var1), null, false))),
-               new Fn(a<"q">(19609, 8241981130555088483L ^ var1), List.of()),
-               new Fn(a<"q">(20198, 8362746614284737567L ^ var1), List.of())
+               new Fn("close", List.of()),
+               new Fn("go", List.of(new lR(b<"ç">(-6120565995448579284L, var1), null, false))),
+               new Fn("search", List.of()),
+               new Fn("step", List.of(new lR(b<"ç">(-6120565995448579284L, var1), null, false))),
+               new Fn("submit", List.of()),
+               new Fn("type", List.of())
             ),
             List.of()
          ),

@@ -43,10 +43,10 @@ class eQ {
       long var4 = var2 ^ 9548572122583L;
       super();
       this.H = var1;
-      this.j = var1.allocate(b<"l">(12888, 769955596954985931L ^ var2), b<"l">(23646, 3090052165021600718L ^ var2));
+      this.j = var1.allocate(128, 8);
       this.v = c<"¥">(new Object[]{var4}, 8700036695522058892L, var2);
-      c<"Á">(this, new Object[]{a<"f">(15948, 2452878222971656958L ^ var2)}, 8700066175744249671L, var2);
-      if (c<"Á">(this, new Object[0], 8699635268173099476L, var2) != b<"l">(19916, 5065759154976561758L ^ var2)) {
+      c<"Á">(this, new Object[]{17}, 8700066175744249671L, var2);
+      if (c<"Á">(this, new Object[0], 8699635268173099476L, var2) != 6) {
          throw new IllegalStateException((String)null);
       }
    }

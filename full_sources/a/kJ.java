@@ -34,21 +34,21 @@ public class kJ extends Z2<qI> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"t">(20379, 621068384269291446L ^ var1),
+            "hue-bar",
             List.of(
-               new rr(a<"t">(6084, 5350354273669879778L ^ var1), new lR(b<"Ò">(1811983857599272483L, var1), null, false), false),
-               new rr(a<"t">(18398, 6727039271065372661L ^ var1), new lR(b<"Ò">(1812284696404598942L, var1), null, false), false)
+               new rr("selected", new lR(b<"Ò">(1811983857599272483L, var1), null, false), false),
+               new rr("value", new lR(b<"Ò">(1812284696404598942L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"t">(13063, 2256523155475706665L ^ var1), new lR(b<"Ò">(1812284696404598942L, var1), null, false)),
-               new Bn(a<"t">(12576, 5018208282971713796L ^ var1), null),
-               new Bn(a<"t">(25267, 6004390846956266132L ^ var1), null),
-               new Bn(a<"t">(29942, 109637647967843550L ^ var1), null),
-               new Bn(a<"t">(24154, 5460919161240313461L ^ var1), null),
-               new Bn(a<"t">(1666, 7408931281345709736L ^ var1), null),
-               new Bn(a<"t">(4606, 8348327670911209938L ^ var1), null),
-               new Bn(a<"t">(26822, 5717657692858595L ^ var1), null),
-               new Bn(a<"t">(26416, 6425304363951974169L ^ var1), null)
+               new Bn("change", new lR(b<"Ò">(1812284696404598942L, var1), null, false)),
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qI.class

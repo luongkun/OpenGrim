@@ -28,18 +28,18 @@ public class XD extends PC<dE> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"w">(26553, 2274533422137000125L ^ var1),
+            "notice-stack",
             List.of(
-               new CNr(a<"w">(6571, 6131260604433415842L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"w">(2659, 6477239797909597540L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"w">(2283, 1836785754804301795L ^ var1), new lR(f9.K, null, false), true),
-               new CNr(a<"w">(16118, 4404069745071921657L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"w">(10494, 6150110108923301876L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"w">(1826, 3663329488483557420L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"w">(950, 8794991091822273715L ^ var1), new lR(f9.c, a<"w">(21563, 2688894060644135728L ^ var1), false), false),
-               new CNr(a<"w">(28953, 5073887132399490580L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"w">(18176, 9222181010685059084L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"w">(9571, 8286172662602695269L ^ var1), new lR(f9.q, null, false), true)
+               new CNr("across", new lR(f9.g, null, false), true),
+               new CNr("down", new lR(f9.g, null, false), true),
+               new CNr("id", new lR(f9.K, null, false), true),
+               new CNr("left", new lR(f9.q, null, false), true),
+               new CNr("on", new lR(f9.q, null, false), true),
+               new CNr("right", new lR(f9.q, null, false), true),
+               new CNr("rows", new lR(f9.c, "NoticeRow", false), false),
+               new CNr("scale", new lR(f9.g, null, false), true),
+               new CNr("shown", new lR(f9.q, null, false), true),
+               new CNr("top", new lR(f9.q, null, false), true)
             ),
             List.of(),
             List.of()

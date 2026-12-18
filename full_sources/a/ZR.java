@@ -35,27 +35,27 @@ public class ZR extends Z2<qZ> {
 
    private ZR(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"p">(10451, 4001209069261970908L ^ var1);
+      String var10003 = "esp-stage";
       List var10004 = List.of(
-         new rr(a<"p">(24381, 4793688283541514813L ^ var1), new lR(d<"ß">(6349586495201216989L, var1), null, false), false),
-         new rr(a<"p">(5322, 6735009433989046726L ^ var1), new lR(d<"ß">(6349586495201216989L, var1), null, false), false),
-         new rr(a<"p">(25138, 2079090189627463483L ^ var1), new lR(d<"ß">(6348814941616336543L, var1), null, false), false),
-         new rr(a<"p">(8839, 5149189458281027466L ^ var1), new lR(d<"ß">(6349540358741207460L, var1), null, false), false)
+         new rr("removal", new lR(d<"ß">(6349586495201216989L, var1), null, false), false),
+         new rr("reserve", new lR(d<"ß">(6349586495201216989L, var1), null, false), false),
+         new rr("selected", new lR(d<"ß">(6348814941616336543L, var1), null, false), false),
+         new rr("tick", new lR(d<"ß">(6349540358741207460L, var1), null, false), false)
       );
       Bn[] var10005 = new Bn[11];
-      var10005[0] = new Bn(a<"p">(27920, 5482594373627648027L ^ var1), null);
-      var10005[1] = new Bn(a<"p">(6013, 5871996311443595895L ^ var1), null);
-      var10005[2] = new Bn(a<"p">(21617, 2782750686583988599L ^ var1), null);
-      var10005[3] = new Bn(a<"p">(8593, 3065470731824911502L ^ var1), null);
-      var10005[4] = new Bn(a<"p">(31780, 6836277162476341537L ^ var1), null);
-      var10005[5] = new Bn(a<"p">(11472, 1776837609544145374L ^ var1), null);
-      var10005[6] = new Bn(a<"p">(30559, 4711696096874562135L ^ var1), null);
-      var10005[7] = new Bn(a<"p">(31090, 3338350101623049334L ^ var1), null);
-      var10005[8] = new Bn(a<"p">(20500, 4565769262966187286L ^ var1), null);
+      var10005[0] = new Bn("click", null);
+      var10005[1] = new Bn("context-menu", null);
+      var10005[2] = new Bn("context-press", null);
+      var10005[3] = new Bn("double-click", null);
+      var10005[4] = new Bn("drag-cancel", null);
+      var10005[5] = new Bn("drag-start", null);
+      var10005[6] = new Bn("drop", null);
+      var10005[7] = new Bn("leave", null);
+      var10005[8] = new Bn("middle-press", null);
       var10005[9] = new Bn(
-         a<"p">(29108, 4927476472762500279L ^ var1), new lR(d<"ß">(6349794307496698190L, var1), a<"p">(14778, 603755165742517435L ^ var1), false)
+         "place", new lR(d<"ß">(6349794307496698190L, var1), "EspPlacement", false)
       );
-      var10005[10] = new Bn(a<"p">(9145, 8437722511072777918L ^ var1), null);
+      var10005[10] = new Bn("press", null);
       super(new C7(var10003, var10004, List.of(var10005)), qZ.class);
    }
 

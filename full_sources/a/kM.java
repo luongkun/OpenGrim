@@ -34,25 +34,25 @@ public class kM extends Z2<qK> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"y">(16814, 934694550957622534L ^ var1),
+            "ring",
             List.of(
                new rr(
-                  a<"y">(29275, 4330429749123331825L ^ var1),
-                  new lR(b<"Õ">(3054617946651492543L, var1), a<"y">(12304, 7551995311504848048L ^ var1), true),
+                  "paint",
+                  new lR(b<"Õ">(3054617946651492543L, var1), "Tint", true),
                   false
                ),
-               new rr(a<"y">(9646, 3770635644888604943L ^ var1), new lR(b<"Õ">(3055786641555795431L, var1), null, false), false),
-               new rr(a<"y">(11130, 7256833574159609822L ^ var1), new lR(b<"Õ">(3056558662677060294L, var1), null, false), false)
+               new rr("selected", new lR(b<"Õ">(3055786641555795431L, var1), null, false), false),
+               new rr("thickness", new lR(b<"Õ">(3056558662677060294L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"y">(26203, 9182205858758075133L ^ var1), null),
-               new Bn(a<"y">(12581, 7405693170087589260L ^ var1), null),
-               new Bn(a<"y">(11007, 5512039295624506968L ^ var1), null),
-               new Bn(a<"y">(5899, 4677405330316645294L ^ var1), null),
-               new Bn(a<"y">(28930, 3067485262262023593L ^ var1), null),
-               new Bn(a<"y">(15198, 4986563484932767741L ^ var1), null),
-               new Bn(a<"y">(262, 4165043998250255784L ^ var1), null),
-               new Bn(a<"y">(16987, 8046078148394813177L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qK.class

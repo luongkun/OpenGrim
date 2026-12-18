@@ -38,12 +38,12 @@ public class SJ extends _A<C0m> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"p">(3707, 7746818479163209046L ^ var1),
+            "PriorityLine",
             List.of(
-               new FC(a<"p">(31226, 3406106552092263120L ^ var1), new lR(b<"S">(6840593706951143174L, var1), null, false)),
-               new FC(a<"p">(27301, 2723143908634333581L ^ var1), new lR(b<"S">(6839117270246031254L, var1), null, false)),
-               new FC(a<"p">(7757, 9213772758753568102L ^ var1), new lR(b<"S">(6839260529152563420L, var1), null, false)),
-               new FC(a<"p">(22243, 6816206073638071754L ^ var1), new lR(b<"S">(6839117270246031254L, var1), null, false))
+               new FC("id", new lR(b<"S">(6840593706951143174L, var1), null, false)),
+               new FC("name", new lR(b<"S">(6839117270246031254L, var1), null, false)),
+               new FC("on", new lR(b<"S">(6839260529152563420L, var1), null, false)),
+               new FC("span", new lR(b<"S">(6839117270246031254L, var1), null, false))
             ),
             List.of()
          ),

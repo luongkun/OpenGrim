@@ -37,11 +37,11 @@ public class _T extends _A<CFI> {
       long var4 = ((long)var1 << 32 | var2 << 32 >>> 32) ^ a;
       super(
          new QR(
-            a<"a">(16680, 4619398060725760429L ^ var4),
+            "ProfileModePick",
             List.of(
-               new FC(a<"a">(23440, 3368110276396870420L ^ var4), new lR(b<"I">(-7039551727629539225L, var4), null, false)),
-               new FC(a<"a">(192, 2641079770156478535L ^ var4), new lR(b<"I">(-7041304811182129679L, var4), null, false)),
-               new FC(a<"a">(6301, 9185293218298341403L ^ var4), new lR(b<"I">(-7039645654260083117L, var4), null, false))
+               new FC("chosen", new lR(b<"I">(-7039551727629539225L, var4), null, false)),
+               new FC("index", new lR(b<"I">(-7041304811182129679L, var4), null, false)),
+               new FC("name", new lR(b<"I">(-7039645654260083117L, var4), null, false))
             ),
             List.of()
          ),

@@ -243,11 +243,11 @@ public class DD {
 
    private void y(long var1, RE var3) {
       var1 = a ^ var1;
-      var3.l(a<"f">(3348, 629225375018928985L ^ var1), 1.0F / this.n.T(), 1.0F / this.n.n());
-      var3.l(a<"f">(19507, 9068657613042289275L ^ var1), this.V, this.r);
-      var3.O(a<"f">(22550, 5410359043221134941L ^ var1), this.t.R());
-      var3.N(a<"f">(8702, 8219612692297705396L ^ var1), this.t.R());
-      var3.f(a<"f">(28382, 669715928024197266L ^ var1), this.t.k());
+      var3.l("texelSize", 1.0F / this.n.T(), 1.0F / this.n.n());
+      var3.l("direction", this.V, this.r);
+      var3.O("centerWeight", this.t.R());
+      var3.N("tapCount", this.t.R());
+      var3.f("taps", this.t.k());
    }
 
    private void A(int var1, int var2, So var3) {

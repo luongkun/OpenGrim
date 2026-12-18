@@ -34,23 +34,23 @@ public class Xb extends PC<Qx> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"c">(14212, 7632406537656881999L ^ var1),
+            "schematic-picker",
             List.of(
-               new CNr(a<"c">(12731, 5623285787347965298L ^ var1), new lR(b<"ø">(3431850932408931397L, var1), null, false), true),
-               new CNr(a<"c">(32743, 3825371070786542383L ^ var1), new lR(b<"ø">(3431804614614515383L, var1), null, false), true),
-               new CNr(a<"c">(6059, 5034134167661376359L ^ var1), new lR(b<"ø">(3431850932408931397L, var1), null, false), true),
+               new CNr("count", new lR(b<"ø">(3431850932408931397L, var1), null, false), true),
+               new CNr("empty", new lR(b<"ø">(3431804614614515383L, var1), null, false), true),
+               new CNr("formats", new lR(b<"ø">(3431850932408931397L, var1), null, false), true),
                new CNr(
-                  a<"c">(27642, 8146402898190110516L ^ var1),
-                  new lR(b<"ø">(3433677052328581535L, var1), a<"c">(22103, 609816081384616602L ^ var1), false),
+                  "rows",
+                  new lR(b<"ø">(3433677052328581535L, var1), "SchematicRow", false),
                   false
                )
             ),
             List.of(
                new Fn(
-                  a<"c">(23250, 9462932301561368L ^ var1),
-                  List.of(new lR(b<"ø">(3433177911789296638L, var1), a<"c">(22103, 609816081384616602L ^ var1), false))
+                  "choose",
+                  List.of(new lR(b<"ø">(3433177911789296638L, var1), "SchematicRow", false))
                ),
-               new Fn(a<"c">(10700, 2673247889666559235L ^ var1), List.of())
+               new Fn("openFolder", List.of())
             ),
             List.of()
          ),

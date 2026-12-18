@@ -33,13 +33,13 @@ public class _5 extends _A<bY> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"p">(7253, 7966079243645543475L ^ var1),
+            "NoticeRow",
             List.of(
-               new FC(a<"p">(325, 7481874334023842080L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"p">(26965, 1951815060333793590L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"p">(21627, 3948441092939852831L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"p">(10740, 8001367604633653651L ^ var1), new lR(f9.B, a<"p">(26611, 7062416703908913042L ^ var1), false)),
-               new FC(a<"p">(10187, 43947046044622761L ^ var1), new lR(f9.U, null, false))
+               new FC("icon", new lR(f9.U, null, false)),
+               new FC("text", new lR(f9.U, null, false)),
+               new FC("time", new lR(f9.U, null, false)),
+               new FC("tint", new lR(f9.B, "Color", false)),
+               new FC("title", new lR(f9.U, null, false))
             ),
             List.of()
          ),

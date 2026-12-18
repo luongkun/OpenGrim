@@ -34,24 +34,24 @@ public class Zp extends Z2<q8> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"o">(8473, 8760998365139337245L ^ var1),
+            "profile-avatar",
             List.of(
                new rr(
-                  a<"o">(26700, 5904958422936176960L ^ var1),
-                  new lR(b<"Ý">(5680961405488257184L, var1), a<"o">(24934, 262426346147299432L ^ var1), true),
+                  "account",
+                  new lR(b<"Ý">(5680961405488257184L, var1), "WebsiteAccount", true),
                   false
                ),
-               new rr(a<"o">(5372, 7808599379255834099L ^ var1), new lR(b<"Ý">(5680545282188867597L, var1), null, false), false)
+               new rr("selected", new lR(b<"Ý">(5680545282188867597L, var1), null, false), false)
             ),
             List.of(
-               new Bn(a<"o">(18618, 5640586718665173439L ^ var1), null),
-               new Bn(a<"o">(19876, 2741879648001813673L ^ var1), null),
-               new Bn(a<"o">(12501, 534432475811549653L ^ var1), null),
-               new Bn(a<"o">(27849, 1242837506906770891L ^ var1), null),
-               new Bn(a<"o">(10514, 5508715525067212821L ^ var1), null),
-               new Bn(a<"o">(16092, 1020701289912180698L ^ var1), null),
-               new Bn(a<"o">(8668, 6809572738388132061L ^ var1), null),
-               new Bn(a<"o">(27092, 2946529571215591639L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          q8.class

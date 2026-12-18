@@ -28,12 +28,12 @@ public class XF extends PC<CNa> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"y">(6250, 2031388808970636715L ^ var1),
+            "island-schematic",
             List.of(
-               new CNr(a<"y">(2037, 7393220071507595831L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"y">(15739, 4854524872511334587L ^ var1), new lR(f9.K, null, false), true),
-               new CNr(a<"y">(3081, 3688275844524874191L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"y">(24013, 4642516450308638734L ^ var1), new lR(f9.q, null, false), true)
+               new CNr("fraction", new lR(f9.g, null, false), true),
+               new CNr("percent", new lR(f9.K, null, false), true),
+               new CNr("selected", new lR(f9.q, null, false), true),
+               new CNr("small", new lR(f9.q, null, false), true)
             ),
             List.of(),
             List.of()

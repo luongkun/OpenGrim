@@ -28,15 +28,15 @@ public class XX extends PC<dJ> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"p">(8740, 1826952029341837206L ^ var1),
+            "sidebar-panel",
             List.of(
-               new CNr(a<"p">(9728, 3486083177263784894L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"p">(3690, 3185976710080351193L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"p">(8553, 8635638134595740892L ^ var1), new lR(f9.K, null, false), true),
-               new CNr(a<"p">(15663, 1738131062895835294L ^ var1), new lR(f9.B, a<"p">(11951, 8182892544255322911L ^ var1), false), true),
-               new CNr(a<"p">(7174, 2861193177382476208L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"p">(5326, 647894410498527610L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"p">(30716, 4819358504811803211L ^ var1), new lR(f9.q, null, false), true)
+               new CNr("across", new lR(f9.g, null, false), true),
+               new CNr("down", new lR(f9.g, null, false), true),
+               new CNr("id", new lR(f9.K, null, false), true),
+               new CNr("lines", new lR(f9.B, "GameLines", false), true),
+               new CNr("on", new lR(f9.q, null, false), true),
+               new CNr("scale", new lR(f9.g, null, false), true),
+               new CNr("shown", new lR(f9.q, null, false), true)
             ),
             List.of(),
             List.of()

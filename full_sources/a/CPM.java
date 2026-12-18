@@ -46,7 +46,7 @@ class CPM {
       Objects.requireNonNull(var1);
       this.this$0 = var1;
       super();
-      this.x = new IT(b<"$">(b<"$">(this.this$0, -251849101735951681L, var4), -252169134832347184L, var4), a<"k">(27969, 7457803997174341977L ^ var4), var8);
+      this.x = new IT(b<"$">(b<"$">(this.this$0, -251849101735951681L, var4), -252169134832347184L, var4), 32, var8);
       this.h = e;
       this.X = var2;
       this.m = var3;

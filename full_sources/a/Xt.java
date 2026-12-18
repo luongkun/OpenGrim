@@ -28,15 +28,15 @@ public class Xt extends PC<cQ> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"m">(1002, 1074453872588529619L ^ var1),
+            "inventory-panel",
             List.of(
-               new CNr(a<"m">(30921, 723036936141792497L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"m">(9863, 4221531185350195897L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"m">(13970, 5908849073275120296L ^ var1), new lR(f9.K, null, false), true),
-               new CNr(a<"m">(2246, 2231617325832082674L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"m">(19297, 347028459179169628L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"m">(25675, 352006407931033712L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"m">(7543, 1872991835441496392L ^ var1), new lR(f9.c, a<"m">(9725, 1475757891213441473L ^ var1), false), false)
+               new CNr("across", new lR(f9.g, null, false), true),
+               new CNr("down", new lR(f9.g, null, false), true),
+               new CNr("id", new lR(f9.K, null, false), true),
+               new CNr("on", new lR(f9.q, null, false), true),
+               new CNr("scale", new lR(f9.g, null, false), true),
+               new CNr("shown", new lR(f9.q, null, false), true),
+               new CNr("slots", new lR(f9.c, "ItemSlot", false), false)
             ),
             List.of(),
             List.of()

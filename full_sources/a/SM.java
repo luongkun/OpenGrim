@@ -41,15 +41,15 @@ public class SM extends _A<mB> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"v">(3572, 821851024331049224L ^ var1),
+            "SettingStop",
             List.of(
-               new FC(a<"v">(14783, 6061417450932518210L ^ var1), new lR(b<"H">(7001173554310666982L, var1), a<"v">(26472, 2102982932846207890L ^ var1), false)),
-               new FC(a<"v">(16059, 1977857959138245188L ^ var1), new lR(b<"H">(7002448940113048449L, var1), null, false)),
-               new FC(a<"v">(1692, 327573368584864356L ^ var1), new lR(b<"H">(7001970333664761654L, var1), null, false)),
-               new FC(a<"v">(11732, 6305077361710475567L ^ var1), new lR(b<"H">(7002448940113048449L, var1), null, false)),
-               new FC(a<"v">(12054, 3123534762462522340L ^ var1), new lR(b<"H">(7002448940113048449L, var1), null, false)),
-               new FC(a<"v">(1164, 7150577097474867314L ^ var1), new lR(b<"H">(7001724407650010659L, var1), null, false)),
-               new FC(a<"v">(23492, 5277305828052721469L ^ var1), new lR(b<"H">(7001452138142925251L, var1), null, false))
+               new FC("color", new lR(b<"H">(7001173554310666982L, var1), "Color", false)),
+               new FC("hex", new lR(b<"H">(7002448940113048449L, var1), null, false)),
+               new FC("id", new lR(b<"H">(7001970333664761654L, var1), null, false)),
+               new FC("opacity", new lR(b<"H">(7002448940113048449L, var1), null, false)),
+               new FC("place", new lR(b<"H">(7002448940113048449L, var1), null, false)),
+               new FC("position", new lR(b<"H">(7001724407650010659L, var1), null, false)),
+               new FC("selected", new lR(b<"H">(7001452138142925251L, var1), null, false))
             ),
             List.of()
          ),

@@ -34,36 +34,36 @@ public class X4 extends PC<CPY> {
       long var4 = ((long)var1 << 48 | (long)var2 << 32 >>> 16 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new ma(
-            a<"l">(4652, 5779229177917121776L ^ var4),
+            "list-picker",
             List.of(
-               new CNr(a<"l">(17267, 4645773772674397628L ^ var4), new lR(b<"Þ">(-1849896652196748557L, var4), null, false), true),
+               new CNr("count", new lR(b<"Þ">(-1849896652196748557L, var4), null, false), true),
                new CNr(
-                  a<"l">(29190, 4299387407848522950L ^ var4),
-                  new lR(b<"Þ">(-1850120418705640096L, var4), a<"l">(14488, 3916369180568686173L ^ var4), false),
+                  "entries",
+                  new lR(b<"Þ">(-1850120418705640096L, var4), "SettingEntry", false),
                   false
                ),
-               new CNr(a<"l">(12725, 8707071933097019242L ^ var4), new lR(b<"Þ">(-1849896652196748557L, var4), null, false), true),
-               new CNr(a<"l">(16240, 2617284974311377337L ^ var4), new lR(b<"Þ">(-1849309804982503942L, var4), null, false), true),
-               new CNr(a<"l">(9832, 957932813701910707L ^ var4), new lR(b<"Þ">(-1849896652196748557L, var4), null, false), true),
-               new CNr(a<"l">(272, 6361690366273796062L ^ var4), new lR(b<"Þ">(-1849309804982503942L, var4), null, false), true),
+               new CNr("entryOpen", new lR(b<"Þ">(-1849896652196748557L, var4), null, false), true),
+               new CNr("kind", new lR(b<"Þ">(-1849309804982503942L, var4), null, false), true),
+               new CNr("line", new lR(b<"Þ">(-1849896652196748557L, var4), null, false), true),
+               new CNr("search", new lR(b<"Þ">(-1849309804982503942L, var4), null, false), true),
                new CNr(
-                  a<"l">(29929, 6808417743396028974L ^ var4),
-                  new lR(b<"Þ">(-1850120418705640096L, var4), a<"l">(18081, 1241529245088051305L ^ var4), false),
+                  "slots",
+                  new lR(b<"Þ">(-1850120418705640096L, var4), "SettingPick", false),
                   false
                ),
-               new CNr(a<"l">(23714, 1000914154100386406L ^ var4), new lR(b<"Þ">(-1849954940177966360L, var4), null, false), true)
+               new CNr("width", new lR(b<"Þ">(-1849954940177966360L, var4), null, false), true)
             ),
             List.of(
-               new Fn(a<"l">(20792, 4325013086428325883L ^ var4), List.of()),
-               new Fn(a<"l">(21542, 7504595890408547044L ^ var4), List.of(new lR(b<"Þ">(-1849896652196748557L, var4), null, false))),
-               new Fn(a<"l">(25216, 3396470348871291980L ^ var4), List.of(new lR(b<"Þ">(-1849309804982503942L, var4), null, false))),
-               new Fn(a<"l">(6839, 168466397952617578L ^ var4), List.of(new lR(b<"Þ">(-1849896652196748557L, var4), null, false))),
-               new Fn(a<"l">(16073, 6209808680117667844L ^ var4), List.of(new lR(b<"Þ">(-1849896652196748557L, var4), null, false))),
-               new Fn(a<"l">(24570, 7979101284123175227L ^ var4), List.of(new lR(b<"Þ">(-1849896652196748557L, var4), null, false)))
+               new Fn("close", List.of()),
+               new Fn("openEntry", List.of(new lR(b<"Þ">(-1849896652196748557L, var4), null, false))),
+               new Fn("searchFor", List.of(new lR(b<"Þ">(-1849309804982503942L, var4), null, false))),
+               new Fn("slotHotkeys", List.of(new lR(b<"Þ">(-1849896652196748557L, var4), null, false))),
+               new Fn("toggleEntry", List.of(new lR(b<"Þ">(-1849896652196748557L, var4), null, false))),
+               new Fn("toggleSlot", List.of(new lR(b<"Þ">(-1849896652196748557L, var4), null, false)))
             ),
             List.of(
-               new eg(a<"l">(2019, 1932476216186417449L ^ var4), a<"l">(10259, 222310872350138072L ^ var4)),
-               new eg(a<"l">(6616, 9027593392503435014L ^ var4), a<"l">(6598, 883069467243884288L ^ var4))
+               new eg("items", "item-list-picker"),
+               new eg("priorities", "priority-picker")
             )
          ),
          CPY.class

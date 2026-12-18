@@ -28,18 +28,18 @@ public class XZ extends PC<cd> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"n">(20149, 9192629183474529618L ^ var1),
+            "hotbar-panel",
             List.of(
-               new CNr(a<"n">(29903, 3901097075291213606L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"n">(297, 5421170660289198787L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"n">(19029, 8696867208887595449L ^ var1), new lR(f9.K, null, false), true),
-               new CNr(a<"n">(27869, 1473057975943354168L ^ var1), new lR(f9.c, a<"n">(29610, 5475165830892144706L ^ var1), false), false),
-               new CNr(a<"n">(2259, 3916242264396804925L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"n">(27561, 7616782404949758031L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"n">(15407, 6505970154675570624L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"n">(8000, 4920200489880757421L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"n">(27546, 2735555302023286897L ^ var1), new lR(f9.c, a<"n">(29610, 5475165830892144706L ^ var1), false), false),
-               new CNr(a<"n">(22705, 4564753358856741717L ^ var1), new lR(f9.q, null, false), true)
+               new CNr("across", new lR(f9.g, null, false), true),
+               new CNr("down", new lR(f9.g, null, false), true),
+               new CNr("id", new lR(f9.K, null, false), true),
+               new CNr("offhand", new lR(f9.c, "HotbarSlot", false), false),
+               new CNr("offhandLeft", new lR(f9.q, null, false), true),
+               new CNr("on", new lR(f9.q, null, false), true),
+               new CNr("scale", new lR(f9.g, null, false), true),
+               new CNr("shown", new lR(f9.q, null, false), true),
+               new CNr("slots", new lR(f9.c, "HotbarSlot", false), false),
+               new CNr("underline", new lR(f9.q, null, false), true)
             ),
             List.of(),
             List.of()

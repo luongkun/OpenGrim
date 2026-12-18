@@ -35,61 +35,61 @@ public class X9 extends PC<CE5> {
 
    private X9(long var1) {
       var1 = b ^ var1;
-      String var10003 = a<"b">(30474, 1190647416595779397L ^ var1);
+      String var10003 = "click-actions";
       List var10004 = List.of(
-         new CNr(a<"b">(3037, 8661979458199778191L ^ var1), new lR(d<"l">(5433813352632783692L, var1), null, false), true),
-         new CNr(a<"b">(28807, 6221083104793856204L ^ var1), new lR(d<"l">(5433652651620641279L, var1), null, false), true),
+         new CNr("any", new lR(d<"l">(5433813352632783692L, var1), null, false), true),
+         new CNr("editorTitle", new lR(d<"l">(5433652651620641279L, var1), null, false), true),
          new CNr(
-            a<"b">(22828, 762420179862757730L ^ var1), new lR(d<"l">(5434389774563176603L, var1), a<"b">(23826, 5370521166567220559L ^ var1), false), false
+            "editors", new lR(d<"l">(5434389774563176603L, var1), "Opening", false), false
          ),
-         new CNr(a<"b">(4694, 1990564660182116866L ^ var1), new lR(d<"l">(5434389774563176603L, var1), a<"b">(2784, 2681938442844861107L ^ var1), false), false),
+         new CNr("lines", new lR(d<"l">(5434389774563176603L, var1), "ClickActionLine", false), false),
          new CNr(
-            a<"b">(30192, 6977562505866841516L ^ var1), new lR(d<"l">(5434389774563176603L, var1), a<"b">(23826, 5370521166567220559L ^ var1), false), false
-         ),
-         new CNr(
-            a<"b">(31795, 7737706940127052900L ^ var1), new lR(d<"l">(5434389774563176603L, var1), a<"b">(23826, 5370521166567220559L ^ var1), false), false
-         ),
-         new CNr(a<"b">(28601, 5881784756840110076L ^ var1), new lR(d<"l">(5433652651620641279L, var1), null, false), true),
-         new CNr(
-            a<"b">(29518, 3546748014495271700L ^ var1), new lR(d<"l">(5434389774563176603L, var1), a<"b">(23826, 5370521166567220559L ^ var1), false), false
+            "menus", new lR(d<"l">(5434389774563176603L, var1), "Opening", false), false
          ),
          new CNr(
-            a<"b">(15421, 700986409488303202L ^ var1), new lR(d<"l">(5434389774563176603L, var1), a<"b">(19465, 2699961586835108936L ^ var1), false), false
+            "shown", new lR(d<"l">(5434389774563176603L, var1), "Opening", false), false
+         ),
+         new CNr("stepTitle", new lR(d<"l">(5433652651620641279L, var1), null, false), true),
+         new CNr(
+            "steppers", new lR(d<"l">(5434389774563176603L, var1), "Opening", false), false
+         ),
+         new CNr(
+            "steps", new lR(d<"l">(5434389774563176603L, var1), "ClickActionStepLine", false), false
          )
       );
       Fn[] var10005 = new Fn[17];
-      var10005[0] = new Fn(a<"b">(23235, 970712861192266405L ^ var1), List.of());
-      var10005[1] = new Fn(a<"b">(9231, 8739365827591429197L ^ var1), List.of());
-      var10005[2] = new Fn(a<"b">(5727, 8970399579791715858L ^ var1), List.of());
-      var10005[3] = new Fn(a<"b">(26667, 5893393918512468091L ^ var1), List.of());
-      var10005[4] = new Fn(a<"b">(29280, 9181464491226270240L ^ var1), List.of());
-      var10005[5] = new Fn(a<"b">(28130, 8184508147011786154L ^ var1), List.of());
+      var10005[0] = new Fn("add", List.of());
+      var10005[1] = new Fn("addStep", List.of());
+      var10005[2] = new Fn("closeActions", List.of());
+      var10005[3] = new Fn("closeEditor", List.of());
+      var10005[4] = new Fn("closeStep", List.of());
+      var10005[5] = new Fn("closeStepMenu", List.of());
       var10005[6] = new Fn(
-         a<"b">(32520, 6729492480960399215L ^ var1), List.of(new lR(d<"l">(5432487835683798453L, var1), a<"b">(2784, 2681938442844861107L ^ var1), false))
+         "edit", List.of(new lR(d<"l">(5432487835683798453L, var1), "ClickActionLine", false))
       );
       var10005[7] = new Fn(
-         a<"b">(17690, 2696397873751801180L ^ var1), List.of(new lR(d<"l">(5432487835683798453L, var1), a<"b">(19465, 2699961586835108936L ^ var1), false))
+         "editStep", List.of(new lR(d<"l">(5432487835683798453L, var1), "ClickActionStepLine", false))
       );
-      var10005[8] = new Fn(a<"b">(11651, 1685876244042274255L ^ var1), List.of());
-      var10005[9] = new Fn(a<"b">(15162, 1176411050780705662L ^ var1), List.of());
+      var10005[8] = new Fn("menuDelete", List.of());
+      var10005[9] = new Fn("menuEdit", List.of());
       var10005[10] = new Fn(
-         a<"b">(30033, 8989446778062343428L ^ var1), List.of(new lR(d<"l">(5432487835683798453L, var1), a<"b">(19465, 2699961586835108936L ^ var1), false))
+         "openStepMenu", List.of(new lR(d<"l">(5432487835683798453L, var1), "ClickActionStepLine", false))
       );
-      var10005[11] = new Fn(a<"b">(14419, 5839162627051175956L ^ var1), List.of());
-      var10005[12] = new Fn(a<"b">(358, 8986403138724657471L ^ var1), List.of());
+      var10005[11] = new Fn("removeAction", List.of());
+      var10005[12] = new Fn("removeStep", List.of());
       var10005[13] = new Fn(
-         a<"b">(12730, 4319929100061067756L ^ var1), List.of(new lR(d<"l">(5432487835683798453L, var1), a<"b">(2784, 2681938442844861107L ^ var1), false))
+         "rename", List.of(new lR(d<"l">(5432487835683798453L, var1), "ClickActionLine", false))
       );
       var10005[14] = new Fn(
-         a<"b">(28872, 6334112659830900883L ^ var1), List.of(new lR(d<"l">(5432487835683798453L, var1), a<"b">(22683, 3821745542987391178L ^ var1), false))
+         "sortStep", List.of(new lR(d<"l">(5432487835683798453L, var1), "Reorder", false))
       );
       var10005[15] = new Fn(
-         a<"b">(27302, 6503953134980043518L ^ var1), List.of(new lR(d<"l">(5432487835683798453L, var1), a<"b">(2784, 2681938442844861107L ^ var1), false))
+         "toggle", List.of(new lR(d<"l">(5432487835683798453L, var1), "ClickActionLine", false))
       );
       var10005[16] = new Fn(
-         a<"b">(22092, 5943373373024153093L ^ var1),
+         "typed",
          List.of(
-            new lR(d<"l">(5432487835683798453L, var1), a<"b">(2784, 2681938442844861107L ^ var1), false),
+            new lR(d<"l">(5432487835683798453L, var1), "ClickActionLine", false),
             new lR(d<"l">(5433652651620641279L, var1), null, false)
          )
       );
@@ -99,8 +99,8 @@ public class X9 extends PC<CE5> {
             var10004,
             List.of(var10005),
             List.of(
-               new eg(a<"b">(701, 1444203848945400547L ^ var1), a<"b">(19201, 6666772783996613451L ^ var1)),
-               new eg(a<"b">(6485, 4924554724493844758L ^ var1), a<"b">(19201, 6666772783996613451L ^ var1))
+               new eg("keying", "option-list"),
+               new eg("operating", "option-list")
             )
          ),
          CE5.class

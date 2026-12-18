@@ -35,43 +35,43 @@ public class Z3 extends Z2<Iq> {
 
    private Z3(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"u">(17124, 1290969230518223650L ^ var1);
+      String var10003 = "friends-panel";
       rr[] var10004 = new rr[11];
-      var10004[0] = new rr(a<"u">(26890, 5119432087457802432L ^ var1), new lR(d<"í">(-939671341742997435L, var1), null, false), false);
-      var10004[1] = new rr(a<"u">(27896, 3620198378942770492L ^ var1), new lR(d<"í">(-939671341742997435L, var1), null, false), false);
-      var10004[2] = new rr(a<"u">(6440, 3651948451568998633L ^ var1), new lR(d<"í">(-939671341742997435L, var1), null, false), false);
-      var10004[3] = new rr(a<"u">(18883, 4536098321203922955L ^ var1), new lR(d<"í">(-939671341742997435L, var1), null, false), false);
-      var10004[4] = new rr(a<"u">(5489, 6379065216884757671L ^ var1), new lR(d<"í">(-939671341742997435L, var1), null, false), false);
-      var10004[5] = new rr(a<"u">(18512, 5665933104838216091L ^ var1), new lR(d<"í">(-939671341742997435L, var1), null, false), false);
+      var10004[0] = new rr("anchored", new lR(d<"í">(-939671341742997435L, var1), null, false), false);
+      var10004[1] = new rr("clamped", new lR(d<"í">(-939671341742997435L, var1), null, false), false);
+      var10004[2] = new rr("contained", new lR(d<"í">(-939671341742997435L, var1), null, false), false);
+      var10004[3] = new rr("crosses", new lR(d<"í">(-939671341742997435L, var1), null, false), false);
+      var10004[4] = new rr("expanded", new lR(d<"í">(-939671341742997435L, var1), null, false), false);
+      var10004[5] = new rr("fromAnchor", new lR(d<"í">(-939671341742997435L, var1), null, false), false);
       var10004[6] = new rr(
-         a<"u">(16362, 6663386122922065453L ^ var1), new lR(d<"í">(-939671341742997435L, var1), null, false), false
+         "modal", new lR(d<"í">(-939671341742997435L, var1), null, false), false
       );
       var10004[7] = new rr(
-         a<"u">(14885, 6424168554745658348L ^ var1), new lR(d<"í">(-939671341742997435L, var1), null, false), false
+         "movable", new lR(d<"í">(-939671341742997435L, var1), null, false), false
       );
       var10004[8] = new rr(
-         a<"u">(3057, 4316052513960380980L ^ var1), new lR(d<"í">(-939671341742997435L, var1), null, false), false
+         "selected", new lR(d<"í">(-939671341742997435L, var1), null, false), false
       );
       var10004[9] = new rr(
-         a<"u">(23979, 2654129229664066687L ^ var1), new lR(d<"í">(-939671341742997435L, var1), null, false), false
+         "stays", new lR(d<"í">(-939671341742997435L, var1), null, false), false
       );
       var10004[10] = new rr(
-         a<"u">(13970, 5689975695634102083L ^ var1), new lR(d<"í">(-937957987273406678L, var1), null, false), false
+         "tall", new lR(d<"í">(-937957987273406678L, var1), null, false), false
       );
       super(
          new C7(
             var10003,
             List.of(var10004),
             List.of(
-               new Bn(a<"u">(3630, 3132994898439622624L ^ var1), null),
-               new Bn(a<"u">(16167, 7427111302438420208L ^ var1), null),
-               new Bn(a<"u">(29954, 3488377639657256143L ^ var1), null),
-               new Bn(a<"u">(30164, 8321546080274166808L ^ var1), null),
-               new Bn(a<"u">(12029, 8579533538300227368L ^ var1), null),
-               new Bn(a<"u">(10040, 2301787895078184695L ^ var1), null),
-               new Bn(a<"u">(6614, 5787364025139877910L ^ var1), null),
-               new Bn(a<"u">(21780, 4101251799271609558L ^ var1), null),
-               new Bn(a<"u">(21261, 1591828338041983694L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("dismiss", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          Iq.class

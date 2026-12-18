@@ -38,10 +38,10 @@ public class _X extends _A<w4> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"j">(1889, 1129810061703514065L ^ var1),
+            "SlotMark",
             List.of(
-               new FC(a<"j">(18232, 5772626049853474699L ^ var1), new lR(b<"Õ">(8693540056676257905L, var1), null, false)),
-               new FC(a<"j">(4328, 301818773193789529L ^ var1), new lR(b<"Õ">(8692064121056184492L, var1), null, false)),
+               new FC("position", new lR(b<"Õ">(8693540056676257905L, var1), null, false)),
+               new FC("tone", new lR(b<"Õ">(8692064121056184492L, var1), null, false)),
                new FC("x", new lR(b<"Õ">(8693437996966340766L, var1), null, false)),
                new FC("y", new lR(b<"Õ">(8693437996966340766L, var1), null, false))
             ),

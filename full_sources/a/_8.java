@@ -39,13 +39,13 @@ public class _8 extends _A<gj> {
       var1 = c ^ var1;
       super(
          new QR(
-            a<"p">(23176, 8652332872537281016L ^ var1),
+            "PredictionEffect",
             List.of(
-               new FC(a<"p">(14525, 7184007374319809487L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"p">(2992, 3551768584139948225L ^ var1), new lR(f9.K, null, false)),
-               new FC(a<"p">(4695, 7710901175859632417L ^ var1), new lR(f9.U, null, false)),
-               new FC(a<"p">(15732, 3917780782029305344L ^ var1), new lR(f9.B, a<"p">(28012, 3162896208142345755L ^ var1), false)),
-               new FC(a<"p">(5010, 5468975327312271585L ^ var1), new lR(f9.B, a<"p">(28012, 3162896208142345755L ^ var1), false))
+               new FC("duration", new lR(f9.U, null, false)),
+               new FC("id", new lR(f9.K, null, false)),
+               new FC("name", new lR(f9.U, null, false)),
+               new FC("tint", new lR(f9.B, "Tint", false)),
+               new FC("wash", new lR(f9.B, "Tint", false))
             ),
             List.of()
          ),

@@ -39,13 +39,13 @@ public class _c extends _A<mH> {
       var1 = a ^ var1;
       super(
          new QR(
-            a<"k">(6253, 2195295988892099473L ^ var1),
+            "NametagItem",
             List.of(
-               new FC(a<"k">(31672, 1702722367824199745L ^ var1), new lR(f9.K, null, false)),
-               new FC(a<"k">(23602, 1383532041625446345L ^ var1), new lR(f9.c, a<"k">(22237, 6858427937188556064L ^ var1), false)),
-               new FC(a<"k">(11585, 29769718789592766L ^ var1), new lR(f9.B, a<"k">(27079, 1121195461294068287L ^ var1), false)),
-               new FC(a<"k">(23398, 4621834552841576600L ^ var1), new lR(f9.K, null, false)),
-               new FC(a<"k">(10550, 772011282287383244L ^ var1), new lR(f9.g, null, false))
+               new FC("count", new lR(f9.K, null, false)),
+               new FC("enchants", new lR(f9.c, "NametagLine", false)),
+               new FC("look", new lR(f9.B, "ItemLook", false)),
+               new FC("position", new lR(f9.K, null, false)),
+               new FC("wear", new lR(f9.g, null, false))
             ),
             List.of()
          ),

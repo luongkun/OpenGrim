@@ -29,27 +29,27 @@ public class Xv extends PC<cG> {
 
    private Xv(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"l">(14481, 1940890949586441263L ^ var1);
+      String var10003 = "keystrokes-panel";
       CNr[] var10004 = new CNr[19];
-      var10004[0] = new CNr(a<"l">(26502, 2511451410112088885L ^ var1), new lR(f9.g, null, false), true);
-      var10004[1] = new CNr(a<"l">(3814, 916735997993312855L ^ var1), new lR(f9.q, null, false), true);
-      var10004[2] = new CNr(a<"l">(3680, 8504887463603462869L ^ var1), new lR(f9.K, null, false), true);
-      var10004[3] = new CNr(a<"l">(5801, 3462227153730796035L ^ var1), new lR(f9.q, null, false), true);
-      var10004[4] = new CNr(a<"l">(12483, 3047179836273286264L ^ var1), new lR(f9.U, null, false), true);
-      var10004[5] = new CNr(a<"l">(15354, 739234634836268877L ^ var1), new lR(f9.g, null, false), true);
-      var10004[6] = new CNr(a<"l">(25984, 4075736953906334004L ^ var1), new lR(f9.q, null, false), true);
-      var10004[7] = new CNr(a<"l">(28075, 7434497435636891931L ^ var1), new lR(f9.U, null, false), true);
-      var10004[8] = new CNr(a<"l">(20608, 4631688777549528107L ^ var1), new lR(f9.K, null, false), true);
-      var10004[9] = new CNr(a<"l">(20313, 1520088831104197617L ^ var1), new lR(f9.q, null, false), true);
-      var10004[10] = new CNr(a<"l">(27192, 4988501310393222784L ^ var1), new lR(f9.q, null, false), true);
-      var10004[11] = new CNr(a<"l">(14267, 288242519590066950L ^ var1), new lR(f9.U, null, false), true);
-      var10004[12] = new CNr(a<"l">(18492, 209373703886546051L ^ var1), new lR(f9.q, null, false), true);
-      var10004[13] = new CNr(a<"l">(29831, 9179173505032525885L ^ var1), new lR(f9.q, null, false), true);
-      var10004[14] = new CNr(a<"l">(7858, 3765805517121090062L ^ var1), new lR(f9.U, null, false), true);
-      var10004[15] = new CNr(a<"l">(4508, 2826478894221786421L ^ var1), new lR(f9.g, null, false), true);
-      var10004[16] = new CNr(a<"l">(26243, 1360071956175096369L ^ var1), new lR(f9.q, null, false), true);
-      var10004[17] = new CNr(a<"l">(14799, 3122638636216997241L ^ var1), new lR(f9.q, null, false), true);
-      var10004[18] = new CNr(a<"l">(15697, 4569571009395085800L ^ var1), new lR(f9.K, null, false), true);
+      var10004[0] = new CNr("across", new lR(f9.g, null, false), true);
+      var10004[1] = new CNr("attack", new lR(f9.q, null, false), true);
+      var10004[2] = new CNr("attackRate", new lR(f9.K, null, false), true);
+      var10004[3] = new CNr("back", new lR(f9.q, null, false), true);
+      var10004[4] = new CNr("backKey", new lR(f9.U, null, false), true);
+      var10004[5] = new CNr("down", new lR(f9.g, null, false), true);
+      var10004[6] = new CNr("forward", new lR(f9.q, null, false), true);
+      var10004[7] = new CNr("forwardKey", new lR(f9.U, null, false), true);
+      var10004[8] = new CNr("id", new lR(f9.K, null, false), true);
+      var10004[9] = new CNr("jump", new lR(f9.q, null, false), true);
+      var10004[10] = new CNr("left", new lR(f9.q, null, false), true);
+      var10004[11] = new CNr("leftKey", new lR(f9.U, null, false), true);
+      var10004[12] = new CNr("on", new lR(f9.q, null, false), true);
+      var10004[13] = new CNr("right", new lR(f9.q, null, false), true);
+      var10004[14] = new CNr("rightKey", new lR(f9.U, null, false), true);
+      var10004[15] = new CNr("scale", new lR(f9.g, null, false), true);
+      var10004[16] = new CNr("shown", new lR(f9.q, null, false), true);
+      var10004[17] = new CNr("use", new lR(f9.q, null, false), true);
+      var10004[18] = new CNr("useRate", new lR(f9.K, null, false), true);
       super(new ma(var10003, List.of(var10004), List.of(), List.of()), cG.class);
    }
 

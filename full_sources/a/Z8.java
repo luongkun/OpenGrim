@@ -28,21 +28,21 @@ public class Z8 extends Z2<OQ> {
       var1 = a ^ var1;
       super(
          new C7(
-            a<"f">(27718, 3403035327140534119L ^ var1),
+            "notice-label",
             List.of(
-               new rr(a<"f">(12, 6378671706741078825L ^ var1), new lR(f9.q, null, false), false),
-               new rr(a<"f">(25328, 8349600968130238938L ^ var1), new lR(f9.g, null, false), false),
-               new rr(a<"f">(14721, 7613129541256004261L ^ var1), new lR(f9.U, null, false), false)
+               new rr("selected", new lR(f9.q, null, false), false),
+               new rr("shown", new lR(f9.g, null, false), false),
+               new rr("text", new lR(f9.U, null, false), false)
             ),
             List.of(
-               new Bn(a<"f">(1691, 8972634657624882608L ^ var1), null),
-               new Bn(a<"f">(11046, 2762196076295671822L ^ var1), null),
-               new Bn(a<"f">(15988, 5001964862097966422L ^ var1), null),
-               new Bn(a<"f">(13339, 1401506305666535218L ^ var1), null),
-               new Bn(a<"f">(3995, 2330904740950373565L ^ var1), null),
-               new Bn(a<"f">(2489, 2877206264142623385L ^ var1), null),
-               new Bn(a<"f">(1491, 3278344808783740660L ^ var1), null),
-               new Bn(a<"f">(32477, 3317966557331064318L ^ var1), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          OQ.class

@@ -28,17 +28,17 @@ public class Xc extends PC<cf> {
       var1 = a ^ var1;
       super(
          new ma(
-            a<"o">(17708, 4104917300929370219L ^ var1),
+            "staff-panel",
             List.of(
-               new CNr(a<"o">(20608, 6859868383591796162L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"o">(11564, 8942726544993120364L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"o">(15829, 217646625836720282L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"o">(25086, 5207665760989363376L ^ var1), new lR(f9.K, null, false), true),
-               new CNr(a<"o">(32211, 1291161709932945558L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"o">(21247, 4581817034863677372L ^ var1), new lR(f9.q, null, false), true),
-               new CNr(a<"o">(29876, 1602361019431660016L ^ var1), new lR(f9.c, a<"o">(24156, 9054766767521727249L ^ var1), false), false),
-               new CNr(a<"o">(5933, 946976048923363947L ^ var1), new lR(f9.g, null, false), true),
-               new CNr(a<"o">(2004, 4875013703178640021L ^ var1), new lR(f9.q, null, false), true)
+               new CNr("across", new lR(f9.g, null, false), true),
+               new CNr("connected", new lR(f9.q, null, false), true),
+               new CNr("down", new lR(f9.g, null, false), true),
+               new CNr("id", new lR(f9.K, null, false), true),
+               new CNr("listing", new lR(f9.q, null, false), true),
+               new CNr("on", new lR(f9.q, null, false), true),
+               new CNr("rows", new lR(f9.c, "StaffRow", false), false),
+               new CNr("scale", new lR(f9.g, null, false), true),
+               new CNr("shown", new lR(f9.q, null, false), true)
             ),
             List.of(),
             List.of()
