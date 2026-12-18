@@ -83,7 +83,7 @@ public class U7 {
          this.L = new QuadInstance();
          this.G = Wy.N();
          this.C = Vec3.ZERO;
-         this.L.setLightCoords(a<"q">(12842, 303907302057115953L ^ var1));
+         this.L.setLightCoords("I56 ¬ª$ϵȀ\"u2~\u000cWسO©ƭџ׷");
          if (b<"Ç">(5470313596034417033L, var1)) {
             b<"Ç">(new int[5], 5470677564060731531L, var1);
          }

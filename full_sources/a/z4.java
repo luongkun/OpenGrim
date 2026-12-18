@@ -6850,7 +6850,7 @@ class z4 {
       long var5 = (Long)var1[1];
       long var7 = (var5 << 8 | (long)var2 << 56 >>> 56) ^ c;
       int var9 = c<"I">(this, new Object[]{var3}, 1733837503895086022L, var7);
-      return new String(this.t, Math.toIntExact(var3 + b<"r">(2624, 8438353374134033226L ^ var7)), var9, StandardCharsets.UTF_8);
+      return new String(this.t, Math.toIntExact(var3 + "³©Ɉ\u0000(ģM˳8ॲ©©8\"Bg"), var9, StandardCharsets.UTF_8);
    }
 
    static {

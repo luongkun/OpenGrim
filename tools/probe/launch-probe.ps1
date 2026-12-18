@@ -30,7 +30,7 @@ $newLines | Select-Object -First 5
 # survive the per-run cleanup of probe-out.
 $probeDir = Join-Path $run "probe-out"
 $carry = @{}
-foreach ($n in @('calls.tsv', 'literals.tsv', 'params.tsv')) {
+foreach ($n in @('calls.tsv', 'literals.tsv', 'params.tsv', 'pool_targets.txt')) {
     $p = Join-Path $probeDir $n
     if (Test-Path $p) { $carry[$n] = Get-Content $p }
 }

@@ -222,7 +222,7 @@ public class kC {
    private static double[] b(Object[] var0) {
       long var1 = (Long)var0[0];
       var1 = a ^ var1;
-      double[] var3 = new double[a<"k">(11504, 3585173060753894275L ^ var1)];
+      double[] var3 = new double["闉Joŵ¹輓µoΐ"];
       double var4 = 0.0;
       double var6 = 0.0;
       int var8 = 0;

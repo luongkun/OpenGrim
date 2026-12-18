@@ -40,9 +40,9 @@ public class KX {
       long var1 = a ^ 104163806995583L;
       super();
       this.z = Collections.newSetFromMap(new IdentityHashMap<>());
-      this.C = b<"t">(29249, 487624146914651086L ^ var1);
-      this.u = b<"t">(14379, 365935134581121447L ^ var1);
-      this.x = b<"t">(29249, 487624146914651086L ^ var1);
+      this.C = "駌౳X/¢+F¡+.³:sr\u000bsv\u0015µ";
+      this.u = "+\u0018Ts㑰vᇚ꛷弢[,JQ<}";
+      this.x = "駌౳X/¢+F¡+.³:sr\u000bsv\u0015µ";
    }
 
    native boolean c(Object[] var1);

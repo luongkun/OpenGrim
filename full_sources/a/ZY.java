@@ -28,17 +28,17 @@ public class ZY extends Z2<q7> {
       long var4 = ((long)var1 << 56 | var2 << 8 >>> 8) ^ a;
       super(
          new C7(
-            a<"i">(3466, 4696552140684579069L ^ var4),
-            List.of(new rr(a<"i">(2263, 2707061568610620833L ^ var4), new lR(f9.q, null, false), false)),
+            "notice-card",
+            List.of(new rr("selected", new lR(f9.q, null, false), false)),
             List.of(
-               new Bn(a<"i">(25025, 2768398725734153396L ^ var4), null),
-               new Bn(a<"i">(14020, 4127655008808692664L ^ var4), null),
-               new Bn(a<"i">(7856, 6822726471818724291L ^ var4), null),
-               new Bn(a<"i">(20957, 8615672356436479151L ^ var4), null),
-               new Bn(a<"i">(27902, 1445003027192951171L ^ var4), null),
-               new Bn(a<"i">(21685, 6307733101869894081L ^ var4), null),
-               new Bn(a<"i">(18192, 7926981225430620768L ^ var4), null),
-               new Bn(a<"i">(31400, 6628732406044796889L ^ var4), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          q7.class

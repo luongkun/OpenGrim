@@ -49,8 +49,8 @@ public class wz {
    public wz(ZE var1) {
       long var2 = c ^ 37057115381410L;
       super();
-      this.A = a<"l">(2414, 7619680326681622324L ^ var2);
-      this.a = a<"l">(2414, 7619680326681622324L ^ var2);
+      this.A = "Z¾{¯ⓠ\u0003놏u¾*aĉ0ᢶ";
+      this.a = "Z¾{¯ⓠ\u0003놏u¾*aĉ0ᢶ";
       this.o = var1;
       this.s = b<"o">(var1, 1.0F, -6272718447189236209L, var2);
    }

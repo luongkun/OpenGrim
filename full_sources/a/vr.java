@@ -47,7 +47,7 @@ class vr implements QE {
       Objects.requireNonNull(var3);
       this.this$0 = var3;
       super();
-      this.y = new int[a<"i">(18551, 3416130786065886942L ^ var1)];
+      this.y = new int["^F°Q²B\u001e®#.\u0016iv4[͉ֱ("];
       this.p = new ArrayList<>();
       this.Z = var4;
    }

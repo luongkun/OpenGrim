@@ -33,7 +33,7 @@ public class NR {
       var3 = a ^ var3;
       super();
       this.N = (int)b;
-      this.K = a<"o">(24379, 7977961455977298860L ^ var3);
+      this.K = "刃F扷#-Oi$j\u0001WӮIJl]L·";
       this.s = b<"l">(-8038397742953130638L, var3);
       this.w = var1;
       this.i = var2;

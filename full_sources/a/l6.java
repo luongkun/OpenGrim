@@ -231,7 +231,7 @@ public class l6 {
             break label77;
          }
 
-         var10001 = a<"f">(5396, 3456158077165305234L ^ var1);
+         var10001 = "0샤\u000bN«6·¿ª|\u000f.h";
       }
 
       label68: {
@@ -254,7 +254,7 @@ public class l6 {
             break label68;
          }
 
-         var10001 = a<"f">(25752, 8318062210988280863L ^ var1);
+         var10001 = "\\ꘈ͂濾qƻϧ\\N\u000f쒡F±";
       }
 
       int var8 = var10000 | var10001;

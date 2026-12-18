@@ -40,8 +40,8 @@ public class jS<V> extends j4<V> {
    public jS() {
       long var1 = a ^ 108312494212737L;
       super();
-      this.l = b<"m">(2496, 9208676257742856045L ^ var1);
-      this.w = b<"m">(2496, 9208676257742856045L ^ var1);
+      this.l = "ǧنh-䐡µ%깃Ї\t,¾O";
+      this.w = "ǧنh-䐡µ%깃Ї\t,¾O";
       this.B = h(new Object[]{this.J(new Object[0])});
       this.X = h(new Object[]{this.J(new Object[0])});
    }
@@ -163,8 +163,8 @@ public class jS<V> extends j4<V> {
       super.E();
       Arrays.fill(this.B, -1);
       Arrays.fill(this.X, -1);
-      this.l = b<"m">(2496, 9208704730076587216L ^ var1);
-      this.w = b<"m">(2496, 9208704730076587216L ^ var1);
+      this.l = "ǧنh-䐡µ%깃Ї\t,¾O";
+      this.w = "ǧنh-䐡µ%깃Ї\t,¾O";
    }
 
    @Override

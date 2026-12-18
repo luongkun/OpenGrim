@@ -66,7 +66,7 @@ public class C06 {
       this.D = new ArrayList<>();
       this.n = Collections.newSetFromMap(new IdentityHashMap<>());
       int[] var8 = var10000;
-      this.i = b<"v">(31360, 3299054560977155456L ^ var4);
+      this.i = "{£c±\u0003³´§ݨ (놖";
       this.Q = var2;
       this.K = var3;
       int var9 = 0;

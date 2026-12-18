@@ -263,9 +263,23 @@ public final class Stage2Agent {
      * Used to verify the offline Python decoder model against JVM results.
      */
     private static void dumpPools(Instrumentation inst) {
-        String wanted = System.getProperty("grim.pools.classes", "a.Qa,a.BY,a.iI,a.X6,a.x6");
         Set<String> names = new LinkedHashSet<>();
-        for (String s : wanted.split(",")) if (!s.isBlank()) names.add(s.trim());
+        Path targetsFile = outDir().resolve("pool_targets.txt");
+        try {
+            if (Files.isRegularFile(targetsFile)) {
+                for (String line : Files.readAllLines(targetsFile, StandardCharsets.UTF_8)) {
+                    String s = line.split("\t")[0].trim();
+                    if (!s.isEmpty()) names.add(s);
+                }
+            }
+        } catch (Exception e) {
+            Dump.log("stage2: pool_targets read failed: " + e);
+        }
+        if (names.isEmpty()) {
+            String wanted = System.getProperty("grim.pools.classes", "a.Qa,a.BY,a.iI,a.X6,a.x6");
+            for (String s : wanted.split(",")) if (!s.isBlank()) names.add(s.trim());
+        }
+        Dump.log("stage2: pool dump targets=" + names.size());
         Map<String, Class<?>> loaded = new HashMap<>();
         for (Class<?> c : inst.getAllLoadedClasses()) loaded.put(c.getName(), c);
         StringBuilder sb = new StringBuilder();

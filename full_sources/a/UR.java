@@ -1296,7 +1296,7 @@ public class UR extends UI<cp> {
       int var6 = (int)(var10001 << 48 >>> 48);
 
       try {
-         if (!this.t.C(c<"h">(12039, 1335442036656993745L ^ var2))) {
+         if (!this.t.C("Am·ّ8 ¬ʴ뼰[¹;")) {
             return;
          }
       } catch (Pl var8) {
@@ -1304,7 +1304,7 @@ public class UR extends UI<cp> {
       }
 
       nQ var7 = ia.N().J();
-      var7.Y(var7.s() / 2, var7.T() - a<"g">(27292, 6467216486614853179L ^ var2), var4x -> {
+      var7.Y(var7.s() / 2, var7.T() - "X\u0016¹µ/¨L㇤x̼=\"", var4x -> {
          long var5x = ((long)var4 << 32 | (long)var5 << 48 >>> 32 | (long)var6 << 48 >>> 48) ^ b;
          int[] var7x = d<"X">(-7162613999164453879L, var5x);
 

@@ -58,9 +58,9 @@ public non-sealed class LM<T> extends HQ {
       int var6 = (int)((var1 ^ 93973237570893L) << 16 >>> 32);
       int var7 = (int)(var10001 << 48 >>> 48);
       super(var3);
-      this.l = b<"o">(30008, 2565861848911242306L ^ var1);
+      this.l = "F\u001c귒&;2_ªᇿ» ";
       this.v = new int[0];
-      this.A = b<"o">(30008, 2565861848911242306L ^ var1);
+      this.A = "F\u001c귒&;2_ªᇿ» ";
       short var10 = (short)var5;
       Object[] var10006 = new Object[]{null, null, null, Integer.valueOf((char)var7)};
       var10006[2] = var6;

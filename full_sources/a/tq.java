@@ -35,7 +35,7 @@ public class tq {
    tq(CD var1, int var2, short var3, short var4, boolean var5) {
       long var6 = ((long)var2 << 32 | (long)var3 << 48 >>> 32 | (long)var4 << 48 >>> 48) ^ a;
       super();
-      this.t = new OB[a<"n">(22163, 1891766489980275006L ^ var6)];
+      this.t = new OB["}t¶n刽錗+iʀȊ®Ãb"];
       this.z = var1;
       this.r = var5;
    }

@@ -655,7 +655,7 @@ public class pY {
    private static int J(Object[] var0) {
       long var1 = (Long)var0[1];
       var1 = a ^ var1;
-      return Math.ceilDiv(Math.max((Integer)var0[0], 1), a<"y">(23223, 1603374326802640229L ^ var1)) * a<"y">(23223, 1603374326802640229L ^ var1);
+      return Math.ceilDiv(Math.max((Integer)var0[0], 1), "\u0016Ǐլ.²U͘+쥐") * "\u0016Ǐլ.²U͘+쥐";
    }
 
    private static pX G(Object[] var0) {

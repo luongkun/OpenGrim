@@ -31,9 +31,9 @@ public class CFN {
    private CFN(long var1, EnumSet var3) {
       var1 = a ^ var1;
       super();
-      this.Q = a<"a">(15922, 6446520326232331704L ^ var1);
+      this.Q = "Ȑ<똡´Zܲf";
       this.H = lo.K;
-      this.U = a<"a">(28936, 1423250526722595459L ^ var1);
+      this.U = "W\u00083cF§#QxU4quaqFJ\"";
       this.L = var3;
    }
 

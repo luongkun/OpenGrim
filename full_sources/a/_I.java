@@ -46,21 +46,21 @@ public class _I extends _A<CEh> {
 
    private _I(short var1, long var2) {
       long var4 = ((long)var1 << 48 | var2 << 16 >>> 16) ^ c;
-      String var10003 = a<"j">(22495, 8203502340980440316L ^ var4);
+      String var10003 = "HotbarSlot";
       FC[] var10004 = new FC[11];
-      var10004[0] = new FC(a<"j">(19437, 7541026284842148037L ^ var4), new lR(f9.g, null, false));
-      var10004[1] = new FC(a<"j">(19987, 5002194018271847732L ^ var4), new lR(f9.K, null, false));
-      var10004[2] = new FC(a<"j">(16908, 1696132843618986285L ^ var4), new lR(f9.g, null, false));
-      var10004[3] = new FC(a<"j">(21198, 4508646938819656174L ^ var4), new lR(f9.q, null, false));
-      var10004[4] = new FC(a<"j">(223, 7780752706076847101L ^ var4), new lR(f9.K, null, false));
-      var10004[5] = new FC(a<"j">(17320, 3034347367489661059L ^ var4), new lR(f9.q, null, false));
+      var10004[0] = new FC("cooling", new lR(f9.g, null, false));
+      var10004[1] = new FC("count", new lR(f9.K, null, false));
+      var10004[2] = new FC("fade", new lR(f9.g, null, false));
+      var10004[3] = new FC("filled", new lR(f9.q, null, false));
+      var10004[4] = new FC("id", new lR(f9.K, null, false));
+      var10004[5] = new FC("locked", new lR(f9.q, null, false));
       var10004[6] = new FC(
-         a<"j">(18907, 8931330190741889778L ^ var4), new lR(f9.B, a<"j">(5729, 1126527250792004932L ^ var4), false)
+         "look", new lR(f9.B, "ItemLook", false)
       );
-      var10004[7] = new FC(a<"j">(21147, 4674857363426539953L ^ var4), new lR(f9.K, null, false));
-      var10004[8] = new FC(a<"j">(30939, 7233961920815027188L ^ var4), new lR(f9.q, null, false));
-      var10004[9] = new FC(a<"j">(23537, 4704382125547286743L ^ var4), new lR(f9.g, null, false));
-      var10004[10] = new FC(a<"j">(1344, 7777793937317703268L ^ var4), new lR(f9.g, null, false));
+      var10004[7] = new FC("number", new lR(f9.K, null, false));
+      var10004[8] = new FC("selected", new lR(f9.q, null, false));
+      var10004[9] = new FC("squeeze", new lR(f9.g, null, false));
+      var10004[10] = new FC("wear", new lR(f9.g, null, false));
       super(new QR(var10003, List.of(var10004), List.of()), CEh.class);
    }
 

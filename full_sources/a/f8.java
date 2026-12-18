@@ -1852,12 +1852,12 @@ public class f8 {
       long var14 = var11 ^ 50391004991422L;
       long var16 = var11 ^ 52770414301013L;
       AY[] var10000 = b<"¥">(-5073891951116450254L, var11);
-      pL[] var19 = new pL[a<"i">(24861, 1175398049747551612L ^ var11)];
+      pL[] var19 = new pL["郏ԅ쨫Zo軓(\u0000@߀輐u"];
       AY[] var18 = var10000;
       int var20 = 0;
 
       label40:
-      while (var20 < a<"i">(24861, 1175398049747551612L ^ var11)) {
+      while (var20 < "郏ԅ쨫Zo軓(\u0000@߀輐u") {
          double var21 = var20 * Math.PI * 2.0 / 48.0;
          double var23 = Math.cos(var21) * var5;
          double var25 = Math.sin(var21) * var5;

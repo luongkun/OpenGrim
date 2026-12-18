@@ -27,7 +27,7 @@ public class CFY implements Predicate<z1> {
    public CFY() {
       long var1 = a ^ 45534541464179L;
       super();
-      this.g = a<"i">(29110, 3884896270990632046L ^ var1);
+      this.g = "ҘXEzឞﺤϽH";
    }
 
    public native void Q(double var1);

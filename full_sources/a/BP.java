@@ -501,7 +501,7 @@ public non-sealed class BP<T> extends BF<T> {
       long var5;
       try {
          var19 = true;
-         this.I = (boolean)a<"c">(16720, 6259214392320650936L ^ var2);
+         this.I = (boolean)"符Ƣ$3¾\u0006V ";
          var5 = this.t;
          // $VF: monitorexit
          var19 = false;

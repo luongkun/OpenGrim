@@ -77,7 +77,7 @@ public class vd implements T {
 
                label48:
                while (true) {
-                  if (var13 < a<"b">(9049, 307090468926766545L ^ var1)) {
+                  if (var13 < "©úq²g葰䕕Ȍ)") {
                      var12.f(var13, var10);
                      var5 = Math.min(var5, var10.x);
                   } else if (1L < var1) {

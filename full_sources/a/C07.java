@@ -47,7 +47,7 @@ class C07 {
       super();
       this.u = c<"V">(c<"O">(this.this$0, 5076394914043179307L, var1), 5079453907521506811L, var1);
       this.G = (boolean)a<"u">(3395, 8422842373195923658L ^ var1);
-      this.X = b<"j">(29795, 2015213262678054734L ^ var1);
+      this.X = "ϥc¡t)¿t\u0004ꅿӯ*£bʊ£³R/";
       this.d = var4;
       this.g = var5;
       this.A = var7;

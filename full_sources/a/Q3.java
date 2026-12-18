@@ -468,7 +468,7 @@ public class Q3 {
       String var7 = var10000;
       int var9 = 0;
 
-      while (var9 < a<"w">(27992, 3795810955321057619L ^ var4)) {
+      while (var9 < "¸¥Ϙ\u0018afs럪=") {
          W5 var10 = (W5)var3.get(var8.nextInt(var3.size()));
          iq var11 = e[var8.nextInt(e.length)];
          ((List)var1[0]).add(b<"á">(var10, var11, var8.nextDouble(), var8.nextDouble(), 1714409773244880619L, var4));

@@ -37,7 +37,7 @@ public class oa {
    oa(int var1, long var2, int var4) {
       long var5 = ((long)var1 << 32 | var2 << 32 >>> 32) ^ a;
       super();
-      this.I = (boolean)a<"g">(15063, 3865399206340450420L ^ var5);
+      this.I = (boolean)"($\u0005¹אQP`韔め";
       this.T = new ay[var4];
    }
 

@@ -121,7 +121,7 @@ public class RZ {
 
    public static int f(long var0) {
       long var2 = a ^ 89670562227343L;
-      long var4 = var0 * b<"y">(9137, 9052388999444689288L ^ var2);
+      long var4 = var0 * "߀~¦J\tQԃ@M{$·";
       var4 ^= var4 >>> 32;
       return (int)(var4 ^ var4 >>> 16);
    }

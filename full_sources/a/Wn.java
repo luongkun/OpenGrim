@@ -40,7 +40,7 @@ public abstract class Wn<K> {
       long var4 = ((long)var1 << 56 | (long)var2 << 32 >>> 8 | (long)var3 << 40 >>> 40) ^ b;
       long var6 = var4 ^ 40091688822137L;
       super();
-      Object[] var10003 = new Object[]{null, a<"x">(28598, 3149858424115531931L ^ var4)};
+      Object[] var10003 = new Object[]{null, "+\u007f´±Y©H{´nr¥诣쩀"};
       var10003[0] = var6;
       int var8 = RZ.o(var10003);
       this.e = new Object[var8];
@@ -787,7 +787,7 @@ public abstract class Wn<K> {
       long var2 = (Long)var1[0];
       var2 = b ^ var2;
       Arrays.fill(this.e, null);
-      this.E = a<"x">(24010, 2846072671659876000L ^ var2);
+      this.E = "ZUVϟQs훈ېΔ[\u0008nV4ti¢7";
    }
 
    private void M(Object[] param1) {

@@ -2319,7 +2319,7 @@ public enum Qa {
                                                                                                                   }
 
                                                                                                                   var10000 = var21.equals(
-                                                                                                                     a<"o">(30854, 6207097802384833914L ^ var3)
+                                                                                                                     "origin-top-right"
                                                                                                                   );
                                                                                                                   if (var3 < 1L) {
                                                                                                                      break label1309;
@@ -2338,7 +2338,7 @@ public enum Qa {
                                                                                                                }
 
                                                                                                                var10000 = var21.equals(
-                                                                                                                  a<"o">(14309, 3284201567097434803L ^ var3)
+                                                                                                                  "origin-right"
                                                                                                                );
                                                                                                                if (1L >= var3) {
                                                                                                                   break label1309;
@@ -2357,7 +2357,7 @@ public enum Qa {
                                                                                                             }
 
                                                                                                             var10000 = var21.equals(
-                                                                                                               a<"o">(10852, 7464243846765326139L ^ var3)
+                                                                                                               "origin-bottom-right"
                                                                                                             );
                                                                                                             if (var3 < 0L) {
                                                                                                                break label1309;
@@ -2374,7 +2374,7 @@ public enum Qa {
                                                                                                          }
 
                                                                                                          var10000 = var21.equals(
-                                                                                                            a<"o">(26561, 7943049973732925976L ^ var3)
+                                                                                                            "origin-bottom"
                                                                                                          );
                                                                                                          if (var3 < 1L) {
                                                                                                             break label1309;
@@ -2391,7 +2391,7 @@ public enum Qa {
                                                                                                       }
 
                                                                                                       var10000 = var21.equals(
-                                                                                                         a<"o">(6887, 8249100466239446962L ^ var3)
+                                                                                                         "origin-bottom-left"
                                                                                                       );
                                                                                                       if (var3 <= 1L) {
                                                                                                          break label1309;
@@ -2408,7 +2408,7 @@ public enum Qa {
                                                                                                    }
 
                                                                                                    var10000 = var21.equals(
-                                                                                                      a<"o">(30711, 7351236152192430731L ^ var3)
+                                                                                                      "origin-left"
                                                                                                    );
                                                                                                    if (1L >= var3) {
                                                                                                       break label1309;
@@ -2425,7 +2425,7 @@ public enum Qa {
                                                                                                 }
 
                                                                                                 var10000 = var21.equals(
-                                                                                                   a<"o">(143, 4458428950872032521L ^ var3)
+                                                                                                   "origin-top-left"
                                                                                                 );
                                                                                                 if (0L >= var3) {
                                                                                                    break label1309;
@@ -2441,7 +2441,7 @@ public enum Qa {
                                                                                                 }
                                                                                              }
 
-                                                                                             var10000 = var21.equals(a<"o">(7095, 2982055019884814067L ^ var3));
+                                                                                             var10000 = var21.equals("clip");
                                                                                              if (var3 >= 5626646797180709125L) {
                                                                                                 break label1309;
                                                                                              }
@@ -2456,7 +2456,7 @@ public enum Qa {
                                                                                              }
                                                                                           }
 
-                                                                                          var10000 = var21.equals(a<"o">(18649, 2155559471798308174L ^ var3));
+                                                                                          var10000 = var21.equals("clip-rounded");
                                                                                           if (1L > var3) {
                                                                                              break label1309;
                                                                                           }
@@ -2471,7 +2471,7 @@ public enum Qa {
                                                                                           }
                                                                                        }
 
-                                                                                       var10000 = var21.equals(a<"o">(7111, 1370658049829740229L ^ var3));
+                                                                                       var10000 = var21.equals("clip-none");
                                                                                        if (var3 > 1806091619633399210L) {
                                                                                           break label1309;
                                                                                        }
@@ -2486,7 +2486,7 @@ public enum Qa {
                                                                                        }
                                                                                     }
 
-                                                                                    var10000 = var21.equals(a<"o">(10483, 1117522995788557581L ^ var3));
+                                                                                    var10000 = var21.equals("pointer-events-none");
                                                                                     if (1L >= var3) {
                                                                                        break label1309;
                                                                                     }
@@ -2501,7 +2501,7 @@ public enum Qa {
                                                                                     }
                                                                                  }
 
-                                                                                 var10000 = var21.equals(a<"o">(4886, 605283453556463123L ^ var3));
+                                                                                 var10000 = var21.equals("pointer-events-auto");
                                                                                  if (var3 <= 0L) {
                                                                                     break label1309;
                                                                                  }
@@ -2516,7 +2516,7 @@ public enum Qa {
                                                                                  }
                                                                               }
 
-                                                                              var10000 = var21.equals(a<"o">(16930, 7922938148935386995L ^ var3));
+                                                                              var10000 = var21.equals("group");
                                                                               if (1L >= var3) {
                                                                                  break label1309;
                                                                               }
@@ -2531,7 +2531,7 @@ public enum Qa {
                                                                               }
                                                                            }
 
-                                                                           var10000 = var21.equals(a<"o">(16553, 7704336547190195526L ^ var3));
+                                                                           var10000 = var21.equals("bg-gradient-to-r");
                                                                            if (var3 >= 6637320367809949118L) {
                                                                               break label1309;
                                                                            }
@@ -2546,7 +2546,7 @@ public enum Qa {
                                                                            }
                                                                         }
 
-                                                                        var10000 = var21.equals(a<"o">(26820, 978179819654606227L ^ var3));
+                                                                        var10000 = var21.equals("bg-gradient-to-b");
                                                                         if (-9081153906132334432L > var3) {
                                                                            break label1309;
                                                                         }
@@ -2561,7 +2561,7 @@ public enum Qa {
                                                                         }
                                                                      }
 
-                                                                     var10000 = var21.equals(a<"o">(8490, 7423780121736520850L ^ var3));
+                                                                     var10000 = var21.equals("bg-gradient-to-l");
                                                                      if (var3 < 0L) {
                                                                         break label1309;
                                                                      }
@@ -2576,7 +2576,7 @@ public enum Qa {
                                                                      }
                                                                   }
 
-                                                                  var10000 = var21.equals(a<"o">(13781, 1179304079489282203L ^ var3));
+                                                                  var10000 = var21.equals("bg-gradient-to-t");
                                                                   if (var3 <= 1L) {
                                                                      break label1309;
                                                                   }
@@ -2591,7 +2591,7 @@ public enum Qa {
                                                                   }
                                                                }
 
-                                                               var10000 = var21.equals(a<"o">(18136, 8884343862689711010L ^ var3));
+                                                               var10000 = var21.equals("backdrop-panel");
                                                                if (1L > var3) {
                                                                   break label1309;
                                                                }
@@ -2606,7 +2606,7 @@ public enum Qa {
                                                                }
                                                             }
 
-                                                            var10000 = var21.equals(a<"o">(8404, 6830156573175195023L ^ var3));
+                                                            var10000 = var21.equals("backdrop-blur");
                                                             if (var3 <= 0L) {
                                                                break label1309;
                                                             }
@@ -2621,7 +2621,7 @@ public enum Qa {
                                                             }
                                                          }
 
-                                                         var10000 = var21.equals(a<"o">(6551, 3352836583670914081L ^ var3));
+                                                         var10000 = var21.equals("backdrop-glass");
                                                          if (0L >= var3) {
                                                             break label1309;
                                                          }
@@ -2636,7 +2636,7 @@ public enum Qa {
                                                          }
                                                       }
 
-                                                      var10000 = var21.equals(a<"o">(23255, 454152240871300962L ^ var3));
+                                                      var10000 = var21.equals("backdrop-haze");
                                                       if (1L >= var3) {
                                                          break label1309;
                                                       }
@@ -2651,7 +2651,7 @@ public enum Qa {
                                                       }
                                                    }
 
-                                                   var10000 = var21.equals(a<"o">(32071, 4170681962204100798L ^ var3));
+                                                   var10000 = var21.equals("backdrop-none");
                                                    if (1L > var3) {
                                                       break label1309;
                                                    }
@@ -2666,7 +2666,7 @@ public enum Qa {
                                                    }
                                                 }
 
-                                                var10000 = var21.equals(a<"o">(20080, 4971186182647171956L ^ var3));
+                                                var10000 = var21.equals("transition-layout");
                                                 if (var3 <= 0L) {
                                                    break label1309;
                                                 }
@@ -2681,7 +2681,7 @@ public enum Qa {
                                                 }
                                              }
 
-                                             var10000 = var21.equals(a<"o">(14661, 6599593105347820676L ^ var3));
+                                             var10000 = var21.equals("transition-layout-none");
                                              if (var3 <= 1L) {
                                                 break label1309;
                                              }
@@ -2696,7 +2696,7 @@ public enum Qa {
                                              }
                                           }
 
-                                          var10000 = var21.equals(a<"o">(10665, 6640156677714914542L ^ var3));
+                                          var10000 = var21.equals("transition-size");
                                           if (1L > var3) {
                                              break label1309;
                                           }
@@ -2711,7 +2711,7 @@ public enum Qa {
                                           }
                                        }
 
-                                       var10000 = var21.equals(a<"o">(27792, 2365916027722688829L ^ var3));
+                                       var10000 = var21.equals("transition-size-content");
                                        if (3859434488255642341L < var3) {
                                           break label1309;
                                        }
@@ -2726,7 +2726,7 @@ public enum Qa {
                                        }
                                     }
 
-                                    var10000 = var21.equals(a<"o">(27985, 3472320316216699068L ^ var3));
+                                    var10000 = var21.equals("transition-size-inside");
                                     if (var3 < 1L) {
                                        break label1309;
                                     }
@@ -2741,7 +2741,7 @@ public enum Qa {
                                     }
                                  }
 
-                                 var10000 = var21.equals(a<"o">(19129, 6721116299182690234L ^ var3));
+                                 var10000 = var21.equals("text-wrap");
                                  if (var3 < 0L) {
                                     break label1309;
                                  }
@@ -2756,7 +2756,7 @@ public enum Qa {
                                  }
                               }
 
-                              var10000 = var21.equals(a<"o">(4799, 4192884094813181756L ^ var3));
+                              var10000 = var21.equals("text-nowrap");
                               if (var3 >= 779905129831716505L) {
                                  break label1309;
                               }
@@ -2771,7 +2771,7 @@ public enum Qa {
                               }
                            }
 
-                           var10000 = var21.equals(a<"o">(20638, 4923274935492924912L ^ var3));
+                           var10000 = var21.equals("truncate");
                            if (-4987054081779185640L >= var3) {
                               break label1309;
                            }
@@ -2786,7 +2786,7 @@ public enum Qa {
                            }
                         }
 
-                        var10000 = var21.equals(a<"o">(4482, 5282522842653824130L ^ var3));
+                        var10000 = var21.equals("leading-cap");
                         if (var3 < 0L) {
                            break label1309;
                         }
@@ -2801,7 +2801,7 @@ public enum Qa {
                         }
                      }
 
-                     var10000 = var21.equals(a<"o">(122, 8809084159250007337L ^ var3));
+                     var10000 = var21.equals("leading-normal");
                      if (var3 <= 0L) {
                         break label1309;
                      }
@@ -2816,7 +2816,7 @@ public enum Qa {
                      }
                   }
 
-                  var10000 = var21.equals(a<"o">(20241, 4118634795659905731L ^ var3));
+                  var10000 = var21.equals("fade-out");
                   if (0L > var3) {
                      break label1309;
                   }
@@ -2831,7 +2831,7 @@ public enum Qa {
                   }
                }
 
-               var10000 = var21.equals(a<"o">(25659, 8779982015849947633L ^ var3));
+               var10000 = var21.equals("tabular-nums");
                if (var3 < 1L) {
                   break label1309;
                }
@@ -2846,7 +2846,7 @@ public enum Qa {
                }
             }
 
-            var10000 = var21.equals(a<"o">(9627, 6584021042741256231L ^ var3));
+            var10000 = var21.equals("proportional-nums");
             if (var3 < 1L) {
                break label1309;
             }

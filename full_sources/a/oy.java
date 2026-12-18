@@ -297,7 +297,7 @@ class oy extends TextureTarget {
    void e(Object[] var1) {
       long var2 = (Long)var1[0];
       var2 = a ^ var2;
-      this.C = (boolean)a<"p">(30454, 5733649644645235579L ^ var2);
+      this.C = (boolean)"ՑBl%(~a迱j\u0016";
    }
 
    static {

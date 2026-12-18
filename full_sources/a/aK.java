@@ -41,7 +41,7 @@ class aK {
    private aK(int var1, int var2) {
       long var3 = ((long)var1 << 32 | (long)var2 << 32 >>> 32) ^ a;
       super();
-      this.d = new LinkedHashMap<>(a<"p">(30340, 5431198943660475120L ^ var3));
+      this.d = new LinkedHashMap<>("®}䲨¹t:ࣂgj4");
       this.K = new LinkedHashSet<>();
       this.Y = EnumSet.noneOf(Ie.class);
    }

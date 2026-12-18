@@ -34,15 +34,15 @@ public class XN extends PC<CNK> {
       long var4 = ((long)var1 << 56 | var2 << 8 >>> 8) ^ a;
       super(
          new ma(
-            a<"s">(22800, 5321349238066750557L ^ var4),
+            "island-playing",
             List.of(
-               new CNr(a<"s">(17250, 1256551216074735150L ^ var4), new lR(f9.q, null, false), true),
-               new CNr(a<"s">(26387, 3550182888761137756L ^ var4), new lR(f9.B, a<"s">(31966, 6799176183682007453L ^ var4), false), true),
-               new CNr(a<"s">(10295, 231615537811445116L ^ var4), new lR(f9.q, null, false), true),
-               new CNr(a<"s">(14848, 8270522293188347721L ^ var4), new lR(f9.B, a<"s">(27350, 8738695865835329432L ^ var4), false), true),
-               new CNr(a<"s">(14211, 4580489675502996171L ^ var4), new lR(f9.q, null, false), true)
+               new CNr("extended", new lR(f9.q, null, false), true),
+               new CNr("media", new lR(f9.B, "MediaSource", false), true),
+               new CNr("selected", new lR(f9.q, null, false), true),
+               new CNr("shape", new lR(f9.B, "IslandShape", false), true),
+               new CNr("small", new lR(f9.q, null, false), true)
             ),
-            List.of(new Fn(a<"s">(19951, 5977520863522074789L ^ var4), List.of())),
+            List.of(new Fn("openPlayer", List.of())),
             List.of()
          ),
          CNK.class

@@ -39,8 +39,8 @@ final class v0 {
    private v0(long var1) {
       var1 = a ^ var1;
       super();
-      this.t = new kp(a<"r">(27121, 7950051677045165823L ^ var1));
-      this.V = new kp(a<"r">(16327, 3223625449906821320L ^ var1));
+      this.t = new kp("BQNJwiz+M¢䀰ᖈѝ€w4nG-");
+      this.V = new kp("©芗궛·Qț¿k/º");
       this.L = new gP();
       this.B = new gP();
       this.R = new int[0];

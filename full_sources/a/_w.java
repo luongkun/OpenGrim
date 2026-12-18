@@ -39,13 +39,13 @@ public class _w extends _A<nY> {
       long var4 = ((long)var1 << 56 | var2 << 8 >>> 8) ^ a;
       super(
          new QR(
-            a<"g">(20955, 2448060134214532971L ^ var4),
+            "KeybindRow",
             List.of(
-               new FC(a<"g">(1512, 2729452675034721117L ^ var4), new lR(f9.q, null, false)),
-               new FC(a<"g">(7366, 1207180593873203828L ^ var4), new lR(f9.U, null, false)),
-               new FC(a<"g">(7464, 5191369964707853211L ^ var4), new lR(f9.U, null, false)),
-               new FC(a<"g">(15889, 1892435976654557351L ^ var4), new lR(f9.B, a<"g">(13939, 3489616228909914308L ^ var4), true)),
-               new FC(a<"g">(19646, 3758176255584789007L ^ var4), new lR(f9.B, a<"g">(13939, 3489616228909914308L ^ var4), true))
+               new FC("held", new lR(f9.q, null, false)),
+               new FC("key", new lR(f9.U, null, false)),
+               new FC("label", new lR(f9.U, null, false)),
+               new FC("paint", new lR(f9.B, "Tint", true)),
+               new FC("wash", new lR(f9.B, "Tint", true))
             ),
             List.of()
          ),

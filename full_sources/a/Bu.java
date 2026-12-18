@@ -57,7 +57,7 @@ public non-sealed class Bu<T> extends BF<T> {
       super(var1, var7);
       String var9 = var10000;
       this.q = new AtomicInteger(-1);
-      this.y = a<"u">(25056, 5492869448189583860L ^ var3);
+      this.y = "\u000cF¡uǯ\\BE®p.ʦ㉪º";
       this.L = var2 + 2;
       this.f = new Object[this.L];
       this.P = new long[this.L];

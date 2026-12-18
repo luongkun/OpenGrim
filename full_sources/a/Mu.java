@@ -35,7 +35,7 @@ public class Mu {
 
       try {
          long var6;
-         int var10000 = (var6 = var0 - a<"k">(19658, 5405892718197931910L ^ var2)) == 0L ? 0 : (var6 < 0L ? -1 : 1);
+         int var10000 = (var6 = var0 - 0) == 0L ? 0 : (var6 < 0L ? -1 : 1);
          if (var4 != null) {
             return (boolean)var10000;
          }

@@ -92,7 +92,7 @@ public class Oj extends Os {
       this.Pg = new ge();
       this.P5 = new C05();
       this.PL = new Ra(54.0F, 90.0F, 220.0F, 6.0F);
-      this.Pm = d<"a">(6944, 6365022741467537216L ^ var1);
+      this.Pm = "%¹e²奼ĸ2Qu®4T";
       this.PV = 30.0F;
    }
 

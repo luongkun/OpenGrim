@@ -33,9 +33,9 @@ public class UG {
       long var1 = a ^ 37136590452518L;
       super();
       this.k = new CFY();
-      this.c = a<"b">(16219, 5646837851059771844L ^ var1);
-      this.A = a<"b">(7329, 1414897933471218239L ^ var1);
-      this.d = a<"b">(16219, 5646837851059771844L ^ var1);
+      this.c = "SΥ嘻Ͼ<%ϊ⺔}ނઞR";
+      this.A = "ށ곹®Z\u0002¨¼$²p²蘑᳦";
+      this.d = "SΥ嘻Ͼ<%ϊ⺔}ނઞR";
    }
 
    public native int F(int var1);

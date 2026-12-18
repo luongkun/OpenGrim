@@ -186,7 +186,7 @@ public class Qe {
       long var4 = (Long)var1[1];
       var4 = a ^ var4;
       this.P += var2;
-      this.c = (boolean)a<"a">(1511, 7606947476651001158L ^ var4);
+      this.c = (boolean)"L\"¡oǓ$F]瑼@";
    }
 
    void j(Object[] var1) {

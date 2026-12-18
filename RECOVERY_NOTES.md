@@ -327,3 +327,30 @@ Tóm tắt đã kiểm chứng:
 - Trần 7,4% còn lại (mục 11) là các call *bên trong* chính machinery class —
   param thay đổi theo từng invocation nên không có plaintext tĩnh; chi tiết ở
   mục 6 của tài liệu phân tích.
+
+---
+
+## 13. Offline sweep bằng model — lên 93,6%
+
+Sau khi model được verify (mục 12), đã dump pool runtime của 306 classes
+(116 machinery + 231 unresolved + mẫu) bằng `Stage2Agent.dumpPools`
+(`run/probe-out/pools.tsv`, tách theo loader copy) và chạy
+`tools/decompiler/offline_decode.py`: với mỗi group (class, indy, hint), tìm tổ
+hợp (pool, hằng số, xor-mask từ long field / capture mask / param đã bắt) khớp
+mọi row agent đã giải, rồi áp cho các row ERR của group. Hằng số của họ
+pure-Java lấy từ source; của họ native brute-force trong 0..65535 với
+prefilter seed-in-pool (đã xác nhận trên x6: `C_int=12525` khớp 186/186,
+`C_str=26073` khớp 2/2 — họ native dùng cùng thuật toán DES).
+
+Kết quả fill thêm 207 row (đều là String có nghĩa thật khi đối chiếu tay:
+`items-center`, `HotbarSlot`, `context-menu`...):
+
+| Chỉ số | Mục 11 | Mục 13 |
+|---|---|---|
+| Decoded ok (theo occurrence) | 20.288/21.898 (92,6%) | **20.495/21.898 (93,6%)** |
+| String trong `full_sources/` | 3.762 | **3.917** |
+| Classes sạch hoàn toàn | 563/794 | **616/794** |
+| Classes còn unresolved | 231 | **178** (nặng nhất vẫn là `a.iI` 254 — call nội bộ machinery, invocation-dependent) |
+
+File kết quả: `tools/decompiler/out/decoded_merged.tsv` (đã copy đè lên
+`decoded.tsv` làm đầu vào rewrite), báo cáo ở `offline_report.txt`.

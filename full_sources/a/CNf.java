@@ -52,8 +52,8 @@ class CNf {
    private CNf(int var1, int @Nullable [] var2, String var3, @Nullable long var4, gJ var6) {
       var4 = c ^ var4;
       super();
-      this.b = c<"t">(27136, 2924903188018566954L ^ var4);
-      this.C = c<"t">(27136, 2924903188018566954L ^ var4);
+      this.b = "²\u007fҖ»Qa޲龉´>M£";
+      this.C = "²\u007fҖ»Qa޲龉´>M£";
       this.a = "";
       this.F = "";
       this.E = "";

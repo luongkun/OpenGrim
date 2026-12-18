@@ -102,7 +102,7 @@ class MG implements Consumer<So> {
 
    private void lambda$new$0(short var1, long var2, RE var4) {
       long var5 = ((long)var1 << 48 | var2 << 16 >>> 16) ^ a;
-      var4.O(a<"l">(15457, 55739360962826192L ^ var5), this.r);
+      var4.O("layerOpacity", this.r);
    }
 
    static {

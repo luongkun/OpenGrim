@@ -2261,7 +2261,7 @@ public class AG extends A7<fv, AG> {
       long var5 = ((long)var1 << 48 | (long)var2 << 32 >>> 16 | (long)var4 << 48 >>> 48) ^ a;
       Gz var7 = ((MU)var0[2]).pg().m();
       double var8 = Math.toDegrees(Math.atan2(var7.P(), var7.p()));
-      return Math.floorMod((int)Math.round(var8), c<"b">(12324, 5452224184442218684L ^ var5));
+      return Math.floorMod((int)Math.round(var8), "£Hr\u0016?Tqy½/.²½");
    }
 
    private AG V(Object[] var1) {

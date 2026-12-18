@@ -4112,7 +4112,7 @@ class LH {
       }
 
       IT var16 = this.V;
-      long var10001 = b<"l">(9592, 8654034444483534986L ^ var2) * var10;
+      long var10001 = " O۵l\\­<\u0006ޢrɕ^3̈pJd" * var10;
       Object[] var10004 = new Object[]{null, var7};
       var10004[0] = var10001;
       MemorySegment var11 = c<"X">(var16, var10004, 7286733453869327754L, var2);
@@ -4128,7 +4128,7 @@ class LH {
                      return var11.address();
                   }
 
-                  var10001 = b<"l">(9592, 8654034444483534986L ^ var2) * var12;
+                  var10001 = " O۵l\\­<\u0006ޢrɕ^3̈pJd" * var12;
                   int var10002 = c<"X">(var4, 7288564129075436740L, var2)[var12];
                   int var21 = c<"X">(var4, 7285259055268498676L, var2)[var12];
                   Object[] var10007 = new Object[]{null, null, null, null, null, c<"X">(var4, 7284954998520373055L, var2)[var12]};

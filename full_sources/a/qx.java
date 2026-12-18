@@ -3453,7 +3453,7 @@ public class qx extends qB {
    private String C(Object[] var1) {
       long var2 = (Long)var1[0];
       var2 = eb ^ var2;
-      return (String)h<"P">(this.NZ, b<"m">(413, 7678871610049918840L ^ var2), b<"m">(6793, 4351383831822888045L ^ var2), 4949418805416963932L, var2);
+      return (String)h<"P">(this.NZ, "#髖ž", "쀿­iXH", 4949418805416963932L, var2);
    }
 
    static {

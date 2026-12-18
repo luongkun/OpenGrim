@@ -30,8 +30,8 @@ public class wt {
    public wt() {
       long var1 = a ^ 69861478037935L;
       super();
-      this.F = a<"m">(31630, 3890748123634668386L ^ var1);
-      this.P = b<"r">(1744, 1807800455266108863L ^ var1);
+      this.F = "?ROޡȏH2'zmKf¯";
+      this.P = 0;
    }
 
    public native boolean p();

@@ -39,8 +39,8 @@ public class cl {
    public cl() {
       long var1 = b ^ 43890850173720L;
       super();
-      this.R = new jC(b<"p">(12381, 5778829686403915549L ^ var1));
-      this.u = new jC(b<"p">(12381, 5778829686403915549L ^ var1));
+      this.R = new jC(0);
+      this.u = new jC(0);
       this.G = new jB();
    }
 

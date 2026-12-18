@@ -99,8 +99,8 @@ public class OC implements Cm {
       this.E = new HashMap<>();
       this.f = new HashSet<>();
       this.n = 2147483647;
-      this.G = b<"f">(16198, 9190677696821135385L ^ var7);
-      this.H = b<"f">(16198, 9190677696821135385L ^ var7);
+      this.G = 0;
+      this.H = 0;
       this.S = new Da();
       this.r = new D3();
       this.O = Objects.requireNonNull(var1, (String)null);

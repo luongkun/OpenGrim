@@ -47,7 +47,7 @@ public class vG {
    vG(nQ var1, long var2) {
       var2 = c ^ var2;
       super();
-      this.p = a<"m">(8037, 1402701544431461865L ^ var2);
+      this.p = "7¹\u0016ᷓͳȩⷮ¸K";
       this.q = i;
       this.b = Objects.requireNonNull(var1, null);
    }

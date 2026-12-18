@@ -34,7 +34,7 @@ public class bQ {
       long var1 = a ^ 4771473626885L;
       super();
       this.J = new B_();
-      this.W = a<"d">(6055, 2830764098287479758L ^ var1);
+      this.W = "©\u0000憷洭#.֮";
    }
 
    B_ W(Object[] param1) {
