@@ -42,7 +42,7 @@ public abstract class jb {
       int var3 = (int)((var1 ^ 109081438398075L) >>> 48);
       int var4 = (int)((var1 ^ 109081438398075L) << 16 >>> 48);
       int var5 = (int)(var10001 << 32 >>> 32);
-      this(a<"m">(1777, 604817702113484473L ^ var1), (char)var3, (char)var4, var5);
+      this("웋'N⦣4窱p", (char)var3, (char)var4, var5);
    }
 
    jb(int param1, char param2, char param3, int param4) {
@@ -1530,8 +1530,8 @@ public abstract class jb {
       long var2 = (Long)var1[0];
       var2 = d ^ var2;
       Arrays.fill(this.U, 0L);
-      this.V = (boolean)a<"m">(13634, 6612880069180427349L ^ var2);
-      this.T = a<"m">(13634, 6612880069180427349L ^ var2);
+      this.V = (boolean)"*\\¨®0«;K\r";
+      this.T = "*\\¨®0«;K\r";
    }
 
    void A(Object[] var1) {

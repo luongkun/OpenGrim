@@ -43,9 +43,9 @@ public class wc extends wq {
 
    public static long O(int var0, int var1, int var2) {
       long var3 = a ^ 128307889308401L;
-      return (var0 & c<"x">(25034, 6997618725854704386L ^ var3)) << 42
-         | var1 & c<"x">(6358, 2857294259667274271L ^ var3)
-         | (var2 & c<"x">(25034, 6997618725854704386L ^ var3)) << 20;
+      return (var0 & -850368820676057305) << 42
+         | var1 & -3575849030166688092
+         | (var2 & -850368820676057305) << 20;
    }
 
    static {

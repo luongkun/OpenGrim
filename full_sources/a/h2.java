@@ -458,7 +458,7 @@ public class h2 extends xC implements F5 {
       CEs var2 = (CEs)var1[0];
       long var4 = (Long)var1[1];
       var4 = a ^ var4;
-      int var6 = Math.min(var3 + 3, a<"p">(22016, 4411033627093994341L ^ var4));
+      int var6 = Math.min(var3 + 3, "\to¥¤k~¼­䕪㒡=d");
       return b<"C">(
          b<"C">(
             b<"C">(b<"í">(-7564603897358529693L, var4), -7562388600527993247L, var4),

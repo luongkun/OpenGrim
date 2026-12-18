@@ -355,7 +355,7 @@ public class rp extends r6 {
       int var4 = var1 + 1;
 
       try {
-         if (var4 == a<"i">(26456, 7876838274320408572L ^ var2)) {
+         if (var4 == "l৏5 <«¦p.C\u0014ۖ") {
             return 0.2F;
          }
       } catch (Pl var5) {
@@ -369,11 +369,11 @@ public class rp extends r6 {
       long var1 = (Long)var0[0];
       var1 = a ^ var1;
       long var3 = var1 ^ 140273460284581L;
-      od[] var5 = new od[a<"i">(26456, 7876878430795481037L ^ var1)];
+      od[] var5 = new od["@º­d\u0014¡F궀q,8ɵ"];
       int var6 = 0;
 
       try {
-         while (var6 < a<"i">(26456, 7876878430795481037L ^ var1)) {
+         while (var6 < "@º­d\u0014¡F궀q,8ɵ") {
             if (var1 < 0L) {
                return var5;
             }

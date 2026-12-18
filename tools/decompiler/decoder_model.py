@@ -87,6 +87,14 @@ def decrypt_int(pool: dict[int, int], idx: int, salt: int, const_int: int) -> in
     return struct.unpack(">i", pt[4:8])[0]
 
 
+def decrypt_long(pool: dict[int, int], idx: int, salt: int, const_long: int) -> int:
+    """Third subsystem variant (e.g. a.iI c(int,long)->long): full 64-bit block."""
+    seed = idx ^ (salt & 32767) ^ const_long
+    ct = _be8(pool[seed])
+    pt = DES.new(_be8(salt), DES.MODE_CBC, iv=b"\x00" * 8).decrypt(ct)
+    return struct.unpack(">q", pt)[0]
+
+
 def member_scramble(v0: int, v2: int) -> int:
     return (v0 & M64) ^ ((((v2 & M64) << 48) & M64) | (v2 & M64))
 

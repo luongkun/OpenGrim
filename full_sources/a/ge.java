@@ -409,9 +409,9 @@ public class ge {
       var3 = a ^ var3;
       int var7 = (int)Math.round(Math.clamp(var1, 0.0, 1.0) * 255.0);
       int var8 = (int)Math.round(Math.clamp(var5, 0.0, 1.0) * 255.0);
-      return var8 << a<"l">(2349, 1659728207952881080L ^ var3)
-         | var7 << a<"l">(28147, 7000006753297613165L ^ var3)
-         | var7 << a<"l">(9537, 946540325381900755L ^ var3)
+      return var8 << 312897702453276778
+         | var7 << 7498353220152562497
+         | var7 << 6089216414750382980
          | var7;
    }
 

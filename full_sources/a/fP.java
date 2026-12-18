@@ -166,7 +166,7 @@ class fP implements DA {
       long var4 = (Long)var1[1];
       var4 = a ^ var4;
       Objects.checkIndex(var3, this.W);
-      long var6 = a<"z">(25135, 800576102765290119L ^ var4) * var3;
+      long var6 = "#5¢޸#?£c2沺O" * var3;
 
       try {
          if (this.L.get(ValueLayout.JAVA_INT, var6) != var2) {

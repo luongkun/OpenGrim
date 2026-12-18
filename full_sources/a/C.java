@@ -1404,7 +1404,7 @@ public class C {
          null,
          null,
          var7,
-         xE.N(var3.vertexBuffer(), var11.format().getVertexSize(), a<"p">(15769, 645907785116153330L ^ var5)),
+         xE.N(var3.vertexBuffer(), var11.format().getVertexSize(), 9197946906773843635),
          var11.primitiveTopology(),
          var11.vertexCount(),
          var8
@@ -3467,7 +3467,7 @@ public class C {
       long var2 = (Long)var0[0];
       var2 = a ^ var2;
       long var4 = var2 ^ 102534344613116L;
-      return p(new Object[]{var4, var1}).contains(a<"p">(9568, 2238744435873239704L ^ var2));
+      return p(new Object[]{var4, var1}).contains("ӥؑ翱sꋁl9MuǺ{FQ¯S쐐/&\u0019");
    }
 
    private static Set p(Object[] var0) {

@@ -48,7 +48,7 @@ public class tl {
       var3 = b ^ var3;
       super();
       this.f = 1.0;
-      this.S = (boolean)b<"l">(12244, 9040629628860605659L ^ var3);
+      this.S = (boolean)-7811916257975052150;
       this.R = var1;
    }
 

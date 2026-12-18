@@ -40,7 +40,7 @@ public class Fs {
    void M(Object[] var1) {
       long var2 = (Long)var1[0];
       var2 = a ^ var2;
-      this.t = a<"j">(12189, 1899988610167962983L ^ var2);
+      this.t = "=ŸՓ²ꍱ7JOP";
    }
 
    void Z(Object[] param1) {

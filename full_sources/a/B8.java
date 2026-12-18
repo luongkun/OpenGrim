@@ -1050,12 +1050,12 @@ public class B8 implements tO, d_ {
       Arrays.fill(this.S, 0, this.W, null);
       Arrays.fill(this.KL, 0, this.i, null);
       Arrays.fill(this.P, 0);
-      this.W = a<"j">(12261, 6591781657336276419L ^ var2);
-      this.KO = a<"j">(12261, 6591781657336276419L ^ var2);
-      this.K = (boolean)a<"j">(12261, 6591781657336276419L ^ var2);
-      this.i = a<"j">(12261, 6591781657336276419L ^ var2);
-      this.V = a<"j">(12261, 6591781657336276419L ^ var2);
-      this.K2 = a<"j">(21636, 2051128864129064606L ^ var2);
+      this.W = "嬑I\u0003tyҿ挥8ﰤ&Bf";
+      this.KO = "嬑I\u0003tyҿ挥8ﰤ&Bf";
+      this.K = (boolean)"嬑I\u0003tyҿ挥8ﰤ&Bf";
+      this.i = "嬑I\u0003tyҿ挥8ﰤ&Bf";
+      this.V = "嬑I\u0003tyҿ挥8ﰤ&Bf";
+      this.K2 = "ⷙ켄µbN·c㟠~ª¸¶­$|";
       this.l++;
    }
 
@@ -2343,7 +2343,7 @@ public class B8 implements tO, d_ {
             Object[] var10005 = new Object[]{null, var2, b<"ï">(this, var10007, 5499495144356561585L, var4)};
             var10005[0] = var8;
             b<"ï">(this, var10005, 5499391583361217654L, var4);
-            int var10002 = var3 * a<"j">(14568, 760773910867914979L ^ var4);
+            int var10002 = var3 * "\u007fY姈յ¡vxꗶ-\"8g䜜 ";
             var10005 = new Object[]{null, null, var10};
             var10005[1] = var10002;
             var10005[0] = var2;
@@ -6920,7 +6920,7 @@ public class B8 implements tO, d_ {
       int var2 = (Integer)var1[0];
       long var3 = (Long)var1[1];
       var3 = ab ^ var3;
-      int var5 = var2 + a<"j">(14124, 6866260964947728251L ^ var3);
+      int var5 = var2 + "ֵ­XYۚ¿\u001fٖG§w䕪W¬j*.j";
       return this.M[var5] * this.M[var5 + 3] - this.M[var5 + 1] * this.M[var5 + 2];
    }
 
@@ -9230,7 +9230,7 @@ public class B8 implements tO, d_ {
       this.KC = Arrays.copyOf(this.KC, var5);
       this.KY = Arrays.copyOf(this.KY, var5);
       this.w = Arrays.copyOf(this.w, var5);
-      this.M = Arrays.copyOf(this.M, var5 * a<"j">(14568, 760716093194540197L ^ var2));
+      this.M = Arrays.copyOf(this.M, var5 * "¥Yw愈Ҳ鿨Zݶ¦");
       return this.W++;
    }
 

@@ -561,9 +561,9 @@ public class GH implements AutoCloseable {
 
       while (var6 < var2.size()) {
          mz var7 = (mz)var2.get(var6);
-         var1.setAtIndex(ValueLayout.JAVA_DOUBLE, var6 * c<"y">(6327, 8258814832051529224L ^ var3), var7.l);
-         var1.setAtIndex(ValueLayout.JAVA_DOUBLE, var6 * c<"y">(6327, 8258814832051529224L ^ var3) + 1L, var7.W);
-         var1.setAtIndex(ValueLayout.JAVA_DOUBLE, var6 * c<"y">(6327, 8258814832051529224L ^ var3) + c<"y">(21348, 1080472454694497754L ^ var3), var7.T);
+         var1.setAtIndex(ValueLayout.JAVA_DOUBLE, var6 * 2537689067535023668, var7.l);
+         var1.setAtIndex(ValueLayout.JAVA_DOUBLE, var6 * 2537689067535023668 + 1L, var7.W);
+         var1.setAtIndex(ValueLayout.JAVA_DOUBLE, var6 * 2537689067535023668 + -7522882458878967198, var7.T);
          var6++;
          if (!var5) {
             break;

@@ -81,7 +81,7 @@ public class oj implements KN {
       var4.G(new Object[]{var11, var7, var2});
       this.Y = var4;
       this.r = var3;
-      this.X = b<"h">(15831, 3494208567559333834L ^ var5);
+      this.X = "ﳖ\u0000!=ύªꅆ}w";
    }
 
    void V(Object[] var1) {
@@ -142,11 +142,11 @@ public class oj implements KN {
             } while (1L >= var2);
          }
 
-         this.X = b<"h">(15831, 3494157092336779632L ^ var2);
+         this.X = 0;
          this.Y = null;
          this.r = null;
          var11 = this.H;
-         this.H = b<"h">(15831, 3494157092336779632L ^ var2);
+         this.H = 0;
          break;
       }
 

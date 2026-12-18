@@ -844,8 +844,8 @@ public class jU<T> {
       long var1 = (Long)var0[2];
       int var3 = (Integer)var0[1];
       var1 = a ^ var1;
-      long var6 = (var4 ^ var4 >>> a<"a">(16724, 9047020316436813004L ^ var1)) * f;
-      return (int)(var6 >>> a<"a">(16724, 9047020316436813004L ^ var1)) & var3;
+      long var6 = (var4 ^ var4 >>> "Hc¾#J⌹ª\u00165£랿Z") * f;
+      return (int)(var6 >>> "Hc¾#J⌹ª\u00165£랿Z") & var3;
    }
 
    static {

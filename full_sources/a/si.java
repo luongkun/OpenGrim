@@ -31,8 +31,8 @@ public class si {
       long var6 = ((long)var1 << 32 | var3 << 32 >>> 32) ^ b;
       super();
       this.K = Objects.requireNonNull(var5, null);
-      this.g = b<"ç">(var2, a<"u">(74, 8126146286036862819L ^ var6), 315361061562591357L, var6);
-      this.a = b<"ç">(var2, a<"u">(25650, 8748627822620484378L ^ var6), 315361061562591357L, var6);
+      this.g = b<"ç">(var2, 7171864452656636936, 315361061562591357L, var6);
+      this.a = b<"ç">(var2, -7744604078139772020, 315361061562591357L, var6);
       this.e = b<"ç">(var2, false, 315309454515115421L, var6);
    }
 

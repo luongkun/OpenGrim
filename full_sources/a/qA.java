@@ -122,8 +122,8 @@ public class qA extends OB {
       this.m8[3] = var6;
       this.m8[4] = var7;
       this.m8[5] = var3;
-      this.m8[b<"b">(9323, 2818812168590269777L ^ var4)] = var7;
-      this.m8[b<"b">(30803, 5252713745675207021L ^ var4)] = var3;
+      this.m8[3734070246421609199] = var7;
+      this.m8[1620881146973602970] = var3;
       d<"g">((KN)var1[1], this.m8, 3.0F, (Is)var1[6], 6422648536218582902L, var4);
    }
 

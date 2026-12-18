@@ -244,13 +244,13 @@ public class Go {
       long var11 = var8 ^ 9504001081648L;
       long var13 = var8 ^ 41572875141317L;
       int var10000 = c<"Ü">(7876996099060327618L, var8);
-      Matrix4f[] var16 = new Matrix4f[a<"w">(17575, 66849216185729675L ^ var8)];
+      Matrix4f[] var16 = new Matrix4f["°§l\u0006i¤a¨톲*6"];
       int var17 = 0;
       int var15 = var10000;
 
       label56:
       while (true) {
-         if (var17 < a<"w">(17575, 66849216185729675L ^ var8)) {
+         if (var17 < "°§l\u0006i¤a¨톲*6") {
             try {
                Object[] var10009 = new Object[]{null, null, null, null, null, null, var17};
                var10009[5] = var10;
@@ -291,7 +291,7 @@ public class Go {
             do {
                var10000 = var17;
                if (0L <= var8) {
-                  if (var17 >= a<"w">(17575, 66849216185729675L ^ var8)) {
+                  if (var17 >= "°§l\u0006i¤a¨톲*6") {
                      return;
                   }
 
@@ -1715,17 +1715,17 @@ public class Go {
          try {
             var10000 = System.currentTimeMillis();
             if (var5) {
-               var10001 = b<"c">(10541, 8925311460292617855L ^ var2);
+               var10001 = 7653281654732105132;
                break label17;
             }
          } catch (Pl var9) {
             throw c<"Ü">(var9, 7123159639453617009L, var2);
          }
 
-         var10001 = b<"c">(19724, 8248370028279202396L ^ var2);
+         var10001 = -4484038873538658738;
       }
 
-      long var6 = var10000 / var10001 % b<"c">(28001, 4785522966586139186L ^ var2);
+      long var6 = var10000 / var10001 % -586436977345549340;
       float var8 = (var4 + 1.0F) / 16.0F;
       return (float)Math.sin(Math.toRadians(var8 * 360.0F - (float)var6)) * 1.5F;
    }
@@ -1739,7 +1739,7 @@ public class Go {
       long var7 = var5 ^ 2093175712752L;
 
       try {
-         if (var3 == a<"w">(23987, 2038461010761876738L ^ var5)) {
+         if (var3 == 6150780931015629290) {
             int var10003 = var3 - 1;
             Object[] var10006 = new Object[]{null, null, null, var2};
             var10006[2] = var10003;
@@ -1817,10 +1817,10 @@ public class Go {
       ((VertexConsumer)var1[1])
          .addVertex(var6.x, var6.z, var6.H, var6.g)
          .setColor(
-            a<"w">(13401, 4137026635997615363L ^ var4),
-            a<"w">(13401, 4137026635997615363L ^ var4),
-            a<"w">(13401, 4137026635997615363L ^ var4),
-            a<"w">(13401, 4137026635997615363L ^ var4)
+            ",®¡\u000b°ڹm¨䕞V˄",
+            ",®¡\u000b°ڹm¨䕞V˄",
+            ",®¡\u000b°ڹm¨䕞V˄",
+            ",®¡\u000b°ڹm¨䕞V˄"
          )
          .setUv(var6.R, var6.J)
          .setOverlay(OverlayTexture.NO_OVERLAY)

@@ -490,7 +490,7 @@ public non-sealed class Bu<T> extends BF<T> {
    C0Z p(Object[] var1) {
       long var2 = (Long)var1[0];
       int var4 = this.y;
-      this.y = a<"u">(25056, 5492892797560328304L ^ var2);
+      this.y = "٬>朞o╈∆Ϊ";
 
       try {
          d<"b">(this.R, this.f[var4], this.P[var4], -417982170036536526L, var2);
@@ -505,11 +505,11 @@ public non-sealed class Bu<T> extends BF<T> {
    void P(Object[] var1) {
       long var2 = (Long)var1[0];
       synchronized (d<"µ">(this, 5547833378385708238L, var2)) {
-         this.g = (boolean)a<"u">(2631, 319864521166834975L ^ var2);
+         this.g = (boolean)"Ϝϝ\u0006&·dEؤᦜ'7GBӿϐ";
       }
 
       this.q.set(-1);
-      this.y = a<"u">(25056, 5492955537294698175L ^ var2);
+      this.y = "ވ¼ĥ·ܤ\u0013¡͑°()⼿p";
    }
 
    private int x(Object[] param1) {

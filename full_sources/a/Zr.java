@@ -28,20 +28,20 @@ public class Zr extends Z2<IP> {
       long var4 = ((long)var1 << 32 | (long)var2 << 48 >>> 32 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new C7(
-            a<"w">(18430, 8512186653091879069L ^ var4),
+            "media-button",
             List.of(
-               new rr(a<"w">(12850, 7001864214654037335L ^ var4), new lR(f9.K, null, false), false),
-               new rr(a<"w">(23730, 2379641188173562832L ^ var4), new lR(f9.q, null, false), false)
+               new rr("nudge", new lR(f9.K, null, false), false),
+               new rr("selected", new lR(f9.q, null, false), false)
             ),
             List.of(
-               new Bn(a<"w">(8704, 1723314760436530542L ^ var4), null),
-               new Bn(a<"w">(2773, 3648552692721128890L ^ var4), null),
-               new Bn(a<"w">(2275, 1433351151402719106L ^ var4), null),
-               new Bn(a<"w">(26427, 2972051286746986588L ^ var4), null),
-               new Bn(a<"w">(25870, 7746359130323057256L ^ var4), null),
-               new Bn(a<"w">(20707, 8057859577055301511L ^ var4), null),
-               new Bn(a<"w">(16111, 6263678065461305743L ^ var4), null),
-               new Bn(a<"w">(29897, 8667286249770675108L ^ var4), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          IP.class

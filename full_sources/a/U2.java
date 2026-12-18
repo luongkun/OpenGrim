@@ -4029,8 +4029,8 @@ public class U2 extends xC implements F5 {
       var2 = ab ^ var2;
       this.I = null;
       this.h6.X();
-      this.h8 = (boolean)b<"r">(22364, 1623087829312465137L ^ var2);
-      this.S = b<"r">(22364, 1623087829312465137L ^ var2);
+      this.h8 = (boolean)0;
+      this.S = 0;
       this.S(new Object[0]);
    }
 
@@ -6572,7 +6572,7 @@ public class U2 extends xC implements F5 {
       var2 = ab ^ var2;
       long var4 = var2 ^ 20484449863753L;
       this.h1 = this.he.f().trim();
-      this.h8 = (boolean)b<"r">(22364, 1622990773243451102L ^ var2);
+      this.h8 = (boolean)0;
       OptionalLong var6 = H(new Object[]{this.h1, var4});
 
       cn var10000;

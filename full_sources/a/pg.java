@@ -724,7 +724,7 @@ class pg {
          throw c<"Þ">(var4, -8192446638635462797L, var1);
       }
 
-      return 1L << a<"z">(22774, 8289810806384307460L ^ var1) - Integer.numberOfLeadingZeros(var3 - 1);
+      return 1L << "=l|rfĴ芡K$" - Integer.numberOfLeadingZeros(var3 - 1);
    }
 
    static {

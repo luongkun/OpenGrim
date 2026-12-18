@@ -662,7 +662,7 @@ public class yz {
       long var2 = (Long)var1[0];
       var2 = a ^ var2;
       AY[] var10000 = b<"µ">(-3993734726645620750L, var2);
-      int var6 = var4 & a<"g">(10316, 1289559245693786839L ^ var2);
+      int var6 = var4 & "´\u0019%L¶'£VE죻±";
       AY[] var5 = var10000;
 
       label28:
@@ -674,7 +674,7 @@ public class yz {
                   break;
                }
 
-               var8 = var6 + 1 & a<"g">(10316, 1289559245693786839L ^ var2);
+               var8 = var6 + 1 & "´\u0019%L¶'£VE죻±";
             }
 
             var6 = var8;

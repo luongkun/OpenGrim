@@ -2407,7 +2407,7 @@ public non-sealed class LM<T> extends HQ {
       long var2 = (Long)var1[0];
       long var4 = var2 ^ 75275798221247L;
       d<"ï">(this, new Object[]{var4}, 6262551085479537662L, var2);
-      this.f = (boolean)a<"n">(7500, 7838494695489735126L ^ var2);
+      this.f = (boolean)"w$e틂ee®\u0000";
       this.A++;
    }
 
@@ -2846,7 +2846,7 @@ public non-sealed class LM<T> extends HQ {
       var2 = c ^ var2;
       long var4 = var2 ^ 72710437620839L;
       d<"ï">(this, new Object[]{var4}, -8416933723491633626L, var2);
-      this.f = (boolean)a<"n">(16457, 2296095765284849930L ^ var2);
+      this.f = (boolean)"Z©`V\u0006²L펺£黗¹";
    }
 
    private void Q(Object[] var1) {

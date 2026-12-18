@@ -48,7 +48,7 @@ public class C05 {
    C05(long var1, LongSupplier var3) {
       var1 = a ^ var1;
       super();
-      this.Q = b<"z">(5580, 6532935912082020769L ^ var1);
+      this.Q = "³i\u0015z£̦驁+=)";
       this.Z = var3;
    }
 

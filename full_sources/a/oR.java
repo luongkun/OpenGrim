@@ -408,7 +408,7 @@ public class oR {
 
       try {
          if (var7 == null) {
-            return a<"x">(1899, 7866534062453601123L ^ var1);
+            return 0;
          }
       } catch (Pl var8) {
          throw b<"m">(var8, 8511747608823734879L, var1);
@@ -1270,7 +1270,7 @@ public class oR {
       r8 var10000;
       label41: {
          try {
-            if (var9 == a<"x">(1899, 7866568366021925729L ^ var2)) {
+            if (var9 == ",LԶA_UW崼⵾\u001cೃԭ-{J") {
                var10000 = null;
                break label41;
             }

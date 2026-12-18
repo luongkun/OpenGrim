@@ -1,6 +1,8 @@
 package probe;
 
 import java.io.BufferedReader;
+import java.io.PrintWriter;
+import java.io.StringWriter;
 import java.lang.instrument.Instrumentation;
 import java.lang.invoke.CallSite;
 import java.lang.invoke.MethodHandle;
@@ -120,6 +122,8 @@ public final class Stage2Agent {
             }
         }
         Set<String> forceTried = new LinkedHashSet<>();
+        Set<String> clientRetried = new LinkedHashSet<>();
+        boolean byFailLogged = false;
         int lastCovered = -1;
         int stalePolls = 0;
         for (int poll = 0; poll < 150; poll++) {
@@ -138,12 +142,35 @@ public final class Stage2Agent {
             if (shouldForce && loader != null) {
                 int ok = 0;
                 for (String name : missing) {
+                    // a.BY's <clinit> creates a TextureTarget: init must run on
+                    // the render thread. A failed init poisons the class for the
+                    // whole JVM run, so never try it on this agent thread first.
+                    if (name.equals("a.BY")) {
+                        if (!forceTried.contains(name)) {
+                            forceTried.add(name);
+                            if (initOnClientThread(name, loader)) ok++;
+                        }
+                        continue;
+                    }
                     if (forceTried.contains(name) && poll % 10 != 0) continue;
                     forceTried.add(name);
                     try {
                         Class.forName(name, true, loader);
                         ok++;
-                    } catch (Throwable ignored) { }
+                    } catch (Throwable t) {
+                        StringWriter sw = new StringWriter();
+                        t.printStackTrace(new PrintWriter(sw));
+                        String stack = sw.toString();
+                        if (name.equals("a.BY") && !byFailLogged) {
+                            byFailLogged = true;
+                            Dump.log("stage2: a.BY force-init failed:\n"
+                                    + stack.substring(0, Math.min(1200, stack.length())));
+                        }
+                        // NOTE: a failed <clinit> poisons the class permanently in
+                        // this JVM, so a wrong-thread retry cannot recover it.
+                        // Render-thread-only classes (a.BY) go straight to
+                        // initOnClientThread above instead of landing here.
+                    }
                 }
                 if (ok > 0) {
                     Dump.log("stage2: force-loaded " + ok + " classes (poll " + poll
@@ -164,6 +191,52 @@ public final class Stage2Agent {
             sleep(2_000);
         }
         Dump.log("stage2: giving up waiting, proceeding with loaded subset");
+    }
+
+    /**
+     * Initialize a class on the Minecraft client (render) thread via
+     * Minecraft.getInstance().execute(...). Some <clinit>s create render
+     * resources (e.g. a.BY -> TextureTarget) and throw
+     * "Rendersystem called from wrong thread" on this agent thread; a failed
+     * init poisons the class for the whole JVM run, so the retry must happen
+     * before any other init attempt of that class... in practice the first
+     * wrong-thread failure already poisons it; the useful path is that
+     * waitForClasses retries immediately, and classes whose clinit is
+     * render-thread-only should be skipped on first failure (see BY note).
+     */
+    private static boolean initOnClientThread(String name, ClassLoader loader) {
+        try {
+            Class<?> mc = Class.forName("net.minecraft.client.Minecraft", false, loader);
+            Object inst = mc.getMethod("getInstance").invoke(null);
+            if (inst == null) {
+                Dump.log("stage2: Minecraft instance not ready for " + name);
+                return false;
+            }
+            java.util.concurrent.CountDownLatch latch = new java.util.concurrent.CountDownLatch(1);
+            Throwable[] err = new Throwable[1];
+            Runnable task = () -> {
+                try {
+                    Class.forName(name, true, loader);
+                } catch (Throwable t) {
+                    err[0] = t;
+                }
+                latch.countDown();
+            };
+            inst.getClass().getMethod("execute", Runnable.class).invoke(inst, task);
+            if (!latch.await(30, java.util.concurrent.TimeUnit.SECONDS)) {
+                Dump.log("stage2: client-thread init timed out for " + name);
+                return false;
+            }
+            if (err[0] != null) {
+                Dump.log("stage2: client-thread init failed for " + name + ": " + err[0]);
+                return false;
+            }
+            Dump.log("stage2: client-thread init OK for " + name);
+            return true;
+        } catch (Throwable t) {
+            Dump.log("stage2: initOnClientThread failed for " + name + ": " + t);
+            return false;
+        }
     }
 
     /**
@@ -310,6 +383,8 @@ public final class Stage2Agent {
                     Object arr = f.get(null);
                     if (arr == null) continue;
                     int n = java.lang.reflect.Array.getLength(arr);
+                    sb.append(name).append('\t').append(f.getName()).append('\t')
+                            .append(-2).append('\t').append(n).append('\n');
                     if (ft == String[].class) {
                         for (int i = 0; i < n; i++) {
                             Object el = java.lang.reflect.Array.get(arr, i);

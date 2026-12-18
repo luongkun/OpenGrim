@@ -38,8 +38,8 @@ public class vJ implements Ft {
    vJ(long var1, float var3, int var4) {
       var1 = a ^ var1;
       super();
-      this.B = new float[a<"k">(21187, 7015137637970860171L ^ var1)];
-      this.F = new double[a<"k">(31010, 6381010396236051305L ^ var1)];
+      this.B = new float[8135942895814133784];
+      this.F = new double[2347391920695234385];
       this.g = var3;
       b<"Û">(this, var4, 3155848590385166384L, var1);
    }

@@ -767,7 +767,7 @@ public class TY {
       long var3 = (Long)var1[0];
       int var2 = (Integer)var1[1];
       var3 = a ^ var3;
-      return Math.floorMod(this.c - var2, a<"n">(31426, 3183885043313361721L ^ var3));
+      return Math.floorMod(this.c - var2, "|괊nߺզK|.");
    }
 
    private boolean j(Object[] param1) {

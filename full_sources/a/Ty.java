@@ -49,7 +49,7 @@ class Ty {
       super();
       this.e = new ArrayList<>();
       String[] var15 = var10000;
-      this.O = (boolean)a<"g">(20059, 7257085980630169887L ^ var8);
+      this.O = (boolean)-984818019495726289;
       this.D = var1.i();
       mz var16 = var1.f();
       float var17 = var1.m();
@@ -279,7 +279,7 @@ class Ty {
                var17,
                var18,
                var19[0],
-               Math.max(b<"s">(22241, 7043542434597287285L ^ var6), var19[0] / b<"s">(12850, 5688547265689178535L ^ var6)),
+               Math.max(3034508336473080060, var19[0] / -8539413230606635727),
                var19[1],
                var19[2],
                (Float)var1[7],

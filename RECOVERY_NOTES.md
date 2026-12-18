@@ -354,3 +354,38 @@ Kết quả fill thêm 207 row (đều là String có nghĩa thật khi đối c
 
 File kết quả: `tools/decompiler/out/decoded_merged.tsv` (đã copy đè lên
 `decoded.tsv` làm đầu vào rewrite), báo cáo ở `offline_report.txt`.
+
+---
+
+## 14. Theo method + BY render-thread init — lên 97,3%
+
+Ba cải tiến vòng này:
+
+1. **Extractor ghi thêm cột method** (`calls.tsv` cột 7): group theo
+   (class, indy, hint) cũ gộp nhiều method khác mask muối — tách theo method
+   giải được phần lớn (`a.BY` W/O/z/t mỗi method một mask riêng từ caller).
+2. **Sweep thêm subsystem long** (`c(int,long)->long`, pool long[], kết quả
+   int64 toàn khối) + nới plausibility cho group đã verify bằng oracle
+   (int32 đầy đủ, không chỉ codepoint range).
+3. **`a.BY` init trên render thread**: `<clinit>` của BY tạo TextureTarget nên
+   throw `Rendersystem called from wrong thread` khi force-init từ agent thread
+   — và một lần init fail là poison vĩnh viễn trong JVM. Stage2Agent nay init
+   BY qua `Minecraft.getInstance().execute(...)` ngay từ đầu (không thử agent
+   thread trước), pool về đủ.
+
+Tối ưu thuật toán kèm theo: hằng số ứng viên suy từ seed của row đầu
+(`C = base ^ seed` với seed ∈ pool keys) thay vì brute 65.536; XOR-mask gồm
+singles/pairs hằng số của class (mặt nạ khi salt field tự triệt tiêu kiểu
+`var = a ^ var`).
+
+| Chỉ số | Mục 13 | Mục 14 |
+|---|---|---|
+| Decoded ok (occurrence) | 20.495/21.898 (93,6%) | **21.307/21.898 (97,3%)** |
+| Classes sạch hoàn toàn | 616/794 | **747/794** |
+| Classes còn unresolved | 178 | **47** |
+| Decoder call còn trong source | 1.391 | **595** |
+| Strings trong `full_sources/` | 3.917 | **4.303** |
+
+Còn lại 591 row: nặng nhất `a.iI` (179 — call nội bộ machinery,
+invocation-dependent), `a.Xe` (42), `a.tC` (32), `a.BY` (21 — nhóm biểu thức
+SSA `var6xx/var7x` mà extractor không suy được mask dạng bit-slicing).

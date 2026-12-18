@@ -1429,7 +1429,7 @@ public class o8 {
       long var5 = ((long)var2 << 48 | var3 << 16 >>> 16) ^ a;
       var1.swapchainSuboptimal = true;
       var1.swapchainOutOfDate = true;
-      var1.eatenException = new SurfaceException(a<"k">(17756, 4027613591394115763L ^ var5));
+      var1.eatenException = new SurfaceException(-4166222334689442768);
    }
 
    private static VulkanGpuSurface z(Object[] param0) {

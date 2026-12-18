@@ -55,7 +55,7 @@ public class _0 {
    private _0(il var1, SI var2, mz var3, mz var4, long var5) {
       var5 = a ^ var5;
       super();
-      this.J = a<"i">(24210, 1657484861953603394L ^ var5);
+      this.J = 6079503044146634377;
       this.L = -128.0;
       this.j = 0.99F;
       this.G = 0.8F;
@@ -64,7 +64,7 @@ public class _0 {
       this.N = pN.g.Dy();
       this.k = E3.Z;
       this.O = gA.a;
-      this.n = (boolean)a<"i">(3546, 7317889403917673483L ^ var5);
+      this.n = (boolean)-1995362709187405297;
       this.R = 1.0;
       this.q = SI::m;
       this.b = var1;

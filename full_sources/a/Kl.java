@@ -481,7 +481,7 @@ public class Kl {
       long var5 = var3 ^ 35729651118708L;
       return this.J.computeIfAbsent(var2, var2x -> {
          var5 = a ^ var5;
-         return var2x.substring(a<"w">(1036, 3688755840341365416L ^ var5).length());
+         return var2x.substring(-5226637646278847913.length());
       });
    }
 

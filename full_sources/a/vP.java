@@ -42,7 +42,7 @@ public class vP {
    void u(Object[] var1) {
       long var2 = (Long)var1[0];
       var2 = a ^ var2;
-      this.I = (boolean)a<"p">(20927, 8008880933525140167L ^ var2);
+      this.I = (boolean)"ʏ9\u001b::¼S?";
    }
 
    boolean b(Object[] param1) {
@@ -205,7 +205,7 @@ public class vP {
       var2 = a ^ var2;
       long var4 = var2 ^ 99804140436315L;
       int var10000 = b<"ð">(8912122100449556094L, var2);
-      this.I = (boolean)a<"p">(21430, 7125108820551506226L ^ var2);
+      this.I = (boolean)"ʄ\u0005ͅ6Fĥ䘮E䦊Q";
       int var6 = var10000;
 
       label28: {

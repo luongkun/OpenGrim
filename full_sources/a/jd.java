@@ -151,7 +151,7 @@ public class jd {
       long var1 = (Long)var0[0];
       long var3 = (Long)var0[1];
       var3 = a ^ var3;
-      return (int)(var1 ^ var1 >>> a<"k">(32746, 8899546991429693163L ^ var3)) & a<"k">(18004, 6225383955153000278L ^ var3);
+      return (int)(var1 ^ var1 >>> -8135873901640110105) & -877256726375665001;
    }
 
    static {

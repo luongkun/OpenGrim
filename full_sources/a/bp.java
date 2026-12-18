@@ -86,7 +86,7 @@ public class bp {
       var10006[0] = var10001;
       this.m = d<"ü">(
          K(var10006),
-         d<"Û">(0L, "BA¦쨂Z", false, "Invalid buy price!", 4477350812469554123L, var5),
+         d<"Û">(0L, "趠¯", false, "Invalid buy price!", 4477350812469554123L, var5),
          4477697730648160744L,
          var5
       );
@@ -97,7 +97,7 @@ public class bp {
       var10006[0] = var10001;
       this.G = d<"ü">(
          K(var10006),
-         d<"Û">(0L, "BA¦쨂Z", true, "Invalid sell price!", 4477350812469554123L, var5),
+         d<"Û">(0L, "趠¯", true, "Invalid sell price!", 4477350812469554123L, var5),
          4477697730648160744L,
          var5
       );
@@ -108,7 +108,7 @@ public class bp {
       var10006[0] = var10001;
       this.U = d<"ü">(
          K(var10006),
-         d<"Û">(1L, "¾N©隥{;", true, "Invalid limit!", 4477350812469554123L, var5),
+         d<"Û">(1L, "³v\"Z{垁\u0008Ygϯ¢*W߲", true, "Invalid limit!", 4477350812469554123L, var5),
          4477697730648160744L,
          var5
       );

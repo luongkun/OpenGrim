@@ -1180,7 +1180,7 @@ public class HY extends HW {
       long var2 = (Long)var1[0];
       var2 = a ^ var2;
       long var5 = Math.round(this.i.O() * 1000.0F);
-      long var7 = Math.min(b<"k">(15931, 7434236115648382158L ^ var2), var5 / b<"k">(26525, 2119468684984573289L ^ var2));
+      long var7 = Math.min(-7086529873391685652, var5 / 1499840958726193871);
       return new KA(this.f.O(), this.j.O(), var5, var7, var7, C0b.x(((Ou)var1[1]).o()));
    }
 

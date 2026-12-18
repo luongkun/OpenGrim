@@ -56,7 +56,7 @@ class ln {
       var1 = c ^ var1;
       super();
       this.w = h;
-      this.I = (boolean)a<"p">(7108, 7651013708079700029L ^ var1);
+      this.I = (boolean)"\\܎%麄¬\u0018V괊x)";
       this.M = 1.0F;
       this.u = 1.0F;
       this.J = 1.0F;
@@ -214,7 +214,7 @@ class ln {
       this.v = var2;
       this.W = var4;
       this.Z = var8;
-      this.P = (boolean)a<"p">(7108, 7650931306760225190L ^ var6);
+      this.P = (boolean)"Si\u0006B«!Ⱊ5t9?+";
       this.w = (Long)var1[4];
    }
 

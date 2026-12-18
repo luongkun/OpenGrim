@@ -360,7 +360,7 @@ public class im {
       long var2 = (Long)var1[0];
       var2 = a ^ var2;
       boolean var4 = this.h;
-      this.h = (boolean)a<"a">(21809, 8382326172376574338L ^ var2);
+      this.h = (boolean)"⋠ιӢ¦H%»ox";
       return var4;
    }
 
@@ -393,7 +393,7 @@ public class im {
       }
 
       boolean var5 = var10000;
-      this.c = (boolean)a<"a">(2277, 312898224321298638L ^ var2);
+      this.c = (boolean)"¨ދ㽹в³ ŕM±";
       return var5;
    }
 

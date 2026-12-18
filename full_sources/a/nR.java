@@ -239,10 +239,10 @@ public class nR implements CPG {
       this.w = (tQ)var1[0];
       this.M = (LB)var1[2];
       this.U(new Object[]{var6});
-      this.Lk = b<"i">(2298, 1810619380682660324L ^ var3);
-      this.v = b<"i">(2298, 1810619380682660324L ^ var3);
-      this.D = b<"i">(2298, 1810619380682660324L ^ var3);
-      this.u = (boolean)b<"i">(2298, 1810619380682660324L ^ var3);
+      this.Lk = -118063644002713573;
+      this.v = -118063644002713573;
+      this.D = -118063644002713573;
+      this.u = (boolean)-118063644002713573;
    }
 
    CNw i(Object[] param1) {
@@ -404,7 +404,7 @@ public class nR implements CPG {
       float var10003 = var6.v();
       short var10005 = (short)var12;
       float var21 = var6.l();
-      Object[] var10011 = new Object[]{null, null, null, null, null, null, null, null, b<"i">(4582, 2683135557516150460L ^ var2)};
+      Object[] var10011 = new Object[]{null, null, null, null, null, null, null, null, -3113919014093988118};
       var10011[7] = var13;
       var10011[6] = var7;
       var10011[5] = var4;
@@ -438,7 +438,7 @@ public class nR implements CPG {
       long var20 = var3 ^ 116735568837046L;
       short var24 = (short)var15;
       short var10003 = (short)var16;
-      Object[] var10011 = new Object[]{null, null, null, null, null, null, null, null, b<"i">(4582, 2683141462018426236L ^ var3)};
+      Object[] var10011 = new Object[]{null, null, null, null, null, null, null, null, 6893745255461916660};
       var10011[7] = var17;
       var10011[6] = var5;
       var10011[5] = 0.0F;
@@ -478,7 +478,7 @@ public class nR implements CPG {
       long var16 = var3 ^ 65452245475756L;
       short var20 = (short)var11;
       short var10003 = (short)var12;
-      Object[] var10011 = new Object[]{null, null, null, null, null, null, null, null, b<"i">(4582, 2683050015749849662L ^ var3)};
+      Object[] var10011 = new Object[]{null, null, null, null, null, null, null, null, 7856580607393221598};
       var10011[7] = var13;
       var10011[6] = var9;
       var10011[5] = 0.0F;
@@ -513,7 +513,7 @@ public class nR implements CPG {
       long var13 = var2 ^ 55280488407544L;
       short var17 = (short)var10;
       short var10003 = (short)var11;
-      Object[] var10011 = new Object[]{null, null, null, null, null, null, null, null, b<"i">(19510, 814630216427347896L ^ var2)};
+      Object[] var10011 = new Object[]{null, null, null, null, null, null, null, null, 2048162626075247264};
       var10011[7] = var12;
       var10011[6] = var7;
       var10011[5] = var6;
@@ -958,7 +958,7 @@ public class nR implements CPG {
       float var10003 = var8.v();
       short var10005 = (short)var12;
       float var20 = var8.l();
-      Object[] var10011 = new Object[]{null, null, null, null, null, null, null, null, b<"i">(6669, 5047699021782786182L ^ var6)};
+      Object[] var10011 = new Object[]{null, null, null, null, null, null, null, null, -5667339309540259078};
       var10011[7] = var13;
       var10011[6] = null;
       var10011[5] = 1.0F;
@@ -1090,11 +1090,11 @@ public class nR implements CPG {
                throw c<"é">(var22, 6339986276905186947L, var6);
             }
 
-            var10006 = b<"i">(18440, 6263460925439591055L ^ var6);
+            var10006 = 6;
             break label27;
          }
 
-         var10006 = b<"i">(7886, 3493407877146645569L ^ var6);
+         var10006 = 7;
       }
 
       int var14 = var10006;
@@ -1142,7 +1142,7 @@ public class nR implements CPG {
       float var10003 = var2.v();
       short var10005 = (short)var10;
       float var18 = var2.l();
-      Object[] var10011 = new Object[]{null, null, null, null, null, null, null, null, b<"i">(23046, 7651952474343750410L ^ var3)};
+      Object[] var10011 = new Object[]{null, null, null, null, null, null, null, null, 1049967651723334257};
       var10011[7] = var11;
       var10011[6] = null;
       var10011[5] = 1.0F;
@@ -1298,7 +1298,7 @@ public class nR implements CPG {
       long var3 = var1 ^ 66993227480537L;
       long var5 = var1 ^ 131745621561668L;
       long var7 = var1 ^ 36083550547488L;
-      this.u = (boolean)b<"i">(3101, 5571286574186850918L ^ var1);
+      this.u = (boolean)1;
       this.U(new Object[]{var5});
       this.LG.M(new Object[]{var7});
       this.LS.M(new Object[]{var7});
@@ -6317,7 +6317,7 @@ public class nR implements CPG {
       long var13 = var11 ^ 10429850217998L;
       long var15 = var11 ^ 42962863245385L;
       int var17 = this.N(new Object[]{var15});
-      int var18 = var17 * b<"i">(4582, 2683031577076593049L ^ var11);
+      int var18 = var17 * -6235775951864811436;
       iC var19 = var9.l(new Object[0]);
       this.T[var18 + 0] = var3;
       this.T[var18 + 1] = var7;
@@ -6325,9 +6325,9 @@ public class nR implements CPG {
       this.T[var18 + 3] = var19.S();
       this.T[var18 + 4] = var19.O();
       this.T[var18 + 5] = var19.o();
-      this.T[var18 + b<"i">(18440, 6263518328558954610L ^ var11)] = var19.J();
-      this.T[var18 + b<"i">(7886, 3493429683022397116L ^ var11)] = var19.q();
-      this.T[var18 + b<"i">(1792, 4035620852124968810L ^ var11)] = var19.z();
+      this.T[var18 + -4834833908424739968] = var19.J();
+      this.T[var18 + -5846511601781380447] = var19.q();
+      this.T[var18 + -831645634547878066] = var19.z();
       this.Lj[var17] = (byte)var2;
       this.Lo[var17] = var10;
       tQ[] var10000 = this.g;
@@ -6508,15 +6508,15 @@ public class nR implements CPG {
       int var4 = (Integer)var1[1];
       long var2 = (Long)var1[0];
       var2 = ab ^ var2;
-      int var5 = var4 * b<"i">(4582, 2683156750220675402L ^ var2);
+      int var5 = var4 * 1083357599581471952;
       this.L3
          .t(
             this.T[var5 + 3],
             this.T[var5 + 4],
             this.T[var5 + 5],
-            this.T[var5 + b<"i">(18440, 6263393705297809569L ^ var2)],
-            this.T[var5 + b<"i">(7886, 3493473972267042415L ^ var2)],
-            this.T[var5 + b<"i">(1792, 4035524404930109369L ^ var2)]
+            this.T[var5 + 4773235462293171810],
+            this.T[var5 + -2540259147905924790],
+            this.T[var5 + -5698720005165115308]
          );
       this.A.t(1.0F, 0.0F, 0.0F, 1.0F, this.T[var5 + 0], this.T[var5 + 1]);
       this.L3.u(this.A);
@@ -7193,7 +7193,7 @@ public class nR implements CPG {
       long var2 = (Long)var1[0];
       var2 = ab ^ var2;
       int var4 = Math.multiplyExact(this.Lo.length, 2);
-      this.T = Arrays.copyOf(this.T, Math.multiplyExact(var4, b<"i">(4582, 2683042429504986615L ^ var2)));
+      this.T = Arrays.copyOf(this.T, Math.multiplyExact(var4, -2797700857628385472));
       this.Lj = Arrays.copyOf(this.Lj, var4);
       this.V = Arrays.copyOf(this.V, var4);
       this.Li = Arrays.copyOf(this.Li, var4);
@@ -7209,7 +7209,7 @@ public class nR implements CPG {
       this.F = Arrays.copyOf(this.F, Math.multiplyExact(var4, 4));
       this.LL = Arrays.copyOf(this.LL, var4);
       this.LQ = Arrays.copyOf(this.LQ, Math.multiplyExact(var4, 4));
-      this.h = Arrays.copyOf(this.h, Math.multiplyExact(var4, b<"i">(22424, 4819469225061866374L ^ var2)));
+      this.h = Arrays.copyOf(this.h, Math.multiplyExact(var4, -3845147770414868132));
       this.o = Arrays.copyOf(this.o, var4);
       this.c = Arrays.copyOf(this.c, var4);
       this.LT = Arrays.copyOf(this.LT, var4);

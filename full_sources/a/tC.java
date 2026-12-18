@@ -557,7 +557,7 @@ public class tC {
       int var2 = (Integer)var0[1];
       var3 = a ^ var3;
       int var6 = var1 ^ var2 ^ var5;
-      return var6 * a<"w">(3845, 6396676430756102355L ^ var3);
+      return var6 * "W{岾nz²쨉z\u000b";
    }
 
    private static int i(Object[] var0) {
@@ -568,7 +568,7 @@ public class tC {
       int var2 = (Integer)var0[0];
       var4 = a ^ var4;
       int var7 = var2 ^ var3 ^ var1 ^ var6;
-      return var7 * a<"w">(3845, 6396746707892972344L ^ var4);
+      return var7 * "`¯b[2佸ːu¨Q$Mµ";
    }
 
    private static float D(Object[] var0) {
@@ -584,7 +584,7 @@ public class tC {
       var10005[0] = var2;
       int var8 = I(var10005);
       var8 *= var8;
-      var8 ^= var8 << a<"w">(30906, 4634875978108160601L ^ var3);
+      var8 ^= var8 << "hS]a]g§®µ©Հ2>Ϛ";
       return var8 * 4.656613E-10F;
    }
 
@@ -603,7 +603,7 @@ public class tC {
       var10006[0] = var1;
       int var9 = i(var10006);
       var9 *= var9;
-      var9 ^= var9 << a<"w">(30906, 4634772716139885552L ^ var3);
+      var9 ^= var9 << 87345;
       return var9 * 4.656613E-10F;
    }
 
@@ -621,8 +621,8 @@ public class tC {
       var10005[1] = var5;
       var10005[0] = var1;
       int var10 = I(var10005);
-      var10 ^= var10 >> a<"w">(3324, 82384333715065405L ^ var3);
-      var10 &= a<"w">(16763, 6367311981927368416L ^ var3);
+      var10 ^= var10 >> 2936016168901223328;
+      var10 &= -2863571388855551506;
       float var11 = G[var10];
       float var12 = G[var10 | 1];
       return var2 * var11 + var6 * var12;
@@ -645,8 +645,8 @@ public class tC {
       var10006[1] = var8;
       var10006[0] = var7;
       int var12 = i(var10006);
-      var12 ^= var12 >> a<"w">(3324, 82407759162796910L ^ var2);
-      var12 &= a<"w">(22430, 1907289924828115671L ^ var2);
+      var12 ^= var12 >> 8868029316331315340;
+      var12 &= 8988956643014389204;
       float var13 = f[var12];
       float var14 = f[var12 | 1];
       float var15 = f[var12 | 2];
@@ -10082,10 +10082,10 @@ public class tC {
       float var16 = var14 - 1.0F;
       float var17 = L(new Object[]{var13});
       float var18 = L(new Object[]{var14});
-      var11 *= a<"w">(17737, 4772176165497234726L ^ var4);
-      var12 *= a<"w">(25273, 945207798039036958L ^ var4);
-      int var19 = var11 + a<"w">(17737, 4772176165497234726L ^ var4);
-      int var20 = var12 + a<"w">(25273, 945207798039036958L ^ var4);
+      var11 *= -7068514672589742456;
+      var12 *= 5738394946035438235;
+      int var19 = var11 + -7068514672589742456;
+      int var20 = var12 + 5738394946035438235;
       Object[] var10007 = new Object[]{null, null, null, null, null, var14};
       var10007[4] = var7;
       var10007[3] = var13;
@@ -10155,12 +10155,12 @@ public class tC {
       float var21 = L(new Object[]{var15});
       float var22 = L(new Object[]{var16});
       float var23 = L(new Object[]{var17});
-      var12 *= a<"w">(17737, 4772265129153265823L ^ var6);
-      var13 *= a<"w">(25273, 945294494254604711L ^ var6);
-      var14 *= a<"w">(11823, 5151129803494811807L ^ var6);
-      int var24 = var12 + a<"w">(17737, 4772265129153265823L ^ var6);
-      int var25 = var13 + a<"w">(25273, 945294494254604711L ^ var6);
-      int var26 = var14 + a<"w">(11823, 5151129803494811807L ^ var6);
+      var12 *= 3472098744061733337;
+      var13 *= 3735624697048864111;
+      var14 *= -3478396346804822777;
+      int var24 = var12 + 3472098744061733337;
+      int var25 = var13 + 3735624697048864111;
+      int var26 = var14 + -3478396346804822777;
       Object[] var10009 = new Object[]{null, null, null, null, null, null, null, var17};
       var10009[6] = var16;
       var10009[5] = var15;
@@ -10279,14 +10279,14 @@ public class tC {
       int var12 = W(var10003);
       float var13 = var3 - var11;
       float var14 = var4 - var12;
-      var11 *= a<"w">(17737, 4772207749193331979L ^ var5);
-      var12 *= a<"w">(25273, 945307483575899187L ^ var5);
-      int var15 = var11 - a<"w">(17737, 4772207749193331979L ^ var5);
-      int var16 = var12 - a<"w">(25273, 945307483575899187L ^ var5);
-      int var17 = var11 + a<"w">(17737, 4772207749193331979L ^ var5);
-      int var18 = var12 + a<"w">(25273, 945307483575899187L ^ var5);
-      int var19 = var11 + a<"w">(21835, 1581447140583105579L ^ var5);
-      int var20 = var12 + a<"w">(15989, 7996719119777565843L ^ var5);
+      var11 *= -8920108104304002213;
+      var12 *= 5328209940053917038;
+      int var15 = var11 - -8920108104304002213;
+      int var16 = var12 - 5328209940053917038;
+      int var17 = var11 + -8920108104304002213;
+      int var18 = var12 + 5328209940053917038;
+      int var19 = var11 + 4074849409214046232;
+      int var20 = var12 + -6394511696362858296;
       Object[] var10005 = new Object[]{null, null, null, var16};
       var10005[2] = var15;
       var10005[1] = var2;
@@ -10420,18 +10420,18 @@ public class tC {
       float var15 = var5 - var12;
       float var16 = var3 - var13;
       float var17 = var2 - var14;
-      var12 *= a<"w">(17737, 4772128333892374210L ^ var6);
-      var13 *= a<"w">(25273, 945229133996945402L ^ var6);
-      var14 *= a<"w">(11823, 5150994228002498242L ^ var6);
-      int var18 = var12 - a<"w">(17737, 4772128333892374210L ^ var6);
-      int var19 = var13 - a<"w">(25273, 945229133996945402L ^ var6);
-      int var20 = var14 - a<"w">(11823, 5150994228002498242L ^ var6);
-      int var21 = var12 + a<"w">(17737, 4772128333892374210L ^ var6);
-      int var22 = var13 + a<"w">(25273, 945229133996945402L ^ var6);
-      int var23 = var14 + a<"w">(11823, 5150994228002498242L ^ var6);
-      int var24 = var12 + a<"w">(21835, 1581367160493629410L ^ var6);
-      int var25 = var13 + a<"w">(15989, 7996780425887954778L ^ var6);
-      int var26 = var14 + a<"w">(28381, 8032194739561523022L ^ var6);
+      var12 *= -2635196511457810688;
+      var13 *= -7138396656014560052;
+      var14 *= -4863167898801401937;
+      int var18 = var12 - -2635196511457810688;
+      int var19 = var13 - -7138396656014560052;
+      int var20 = var14 - -4863167898801401937;
+      int var21 = var12 + -2635196511457810688;
+      int var22 = var13 + -7138396656014560052;
+      int var23 = var14 + -4863167898801401937;
+      int var24 = var12 + -3598500143993023130;
+      int var25 = var13 + -7009172831609817770;
+      int var26 = var14 + 2616568564820572755;
       Object[] var10006 = new Object[]{null, null, null, null, var20};
       var10006[3] = var19;
       var10006[2] = var8;

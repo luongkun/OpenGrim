@@ -60,7 +60,7 @@ public class N3<M> {
       this.b = new ArrayList<>();
       this.r = 1.0F;
       this.n = 1.0F;
-      this.H = (boolean)"Y¸ˊǄ¤⭮r殃S2槍b";
+      this.H = (boolean)"_\u001c13퉴ٷ­#毣";
       this.U = var2;
       this.w = var3;
       this.B = var6;

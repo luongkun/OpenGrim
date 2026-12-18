@@ -130,8 +130,8 @@ public class RZ {
       long var2 = (Long)var0[1];
       int var1 = (Integer)var0[0];
       var2 = a ^ var2;
-      int var4 = var1 * a<"f">(9259, 3053903284279626234L ^ var2);
-      return var4 ^ var4 >>> a<"f">(13428, 839372243853138342L ^ var2);
+      int var4 = var1 * -91893155639010903;
+      return var4 ^ var4 >>> 134492634171186065;
    }
 
    static {

@@ -28,21 +28,21 @@ public class Zo extends Z2<qN> {
       long var4 = ((long)var1 << 48 | (long)var2 << 32 >>> 16 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new C7(
-            a<"b">(3933, 5012253415286697203L ^ var4),
+            "music-bars",
             List.of(
-               new rr(a<"b">(1394, 2899711972285114079L ^ var4), new lR(f9.B, a<"b">(5155, 1549059278363621259L ^ var4), true), false),
-               new rr(a<"b">(4927, 3554939227344924822L ^ var4), new lR(f9.q, null, false), false),
-               new rr(a<"b">(31393, 410350707256367361L ^ var4), new lR(f9.q, null, false), false)
+               new rr("media", new lR(f9.B, "MediaSource", true), false),
+               new rr("selected", new lR(f9.q, null, false), false),
+               new rr("synced", new lR(f9.q, null, false), false)
             ),
             List.of(
-               new Bn(a<"b">(2669, 4034348145325238734L ^ var4), null),
-               new Bn(a<"b">(14087, 3656782004231296172L ^ var4), null),
-               new Bn(a<"b">(27811, 3099547109635493641L ^ var4), null),
-               new Bn(a<"b">(31599, 6392224810838956224L ^ var4), null),
-               new Bn(a<"b">(19947, 765188958200770121L ^ var4), null),
-               new Bn(a<"b">(25997, 3002661408186762796L ^ var4), null),
-               new Bn(a<"b">(24226, 6777181178575338766L ^ var4), null),
-               new Bn(a<"b">(9727, 6285275473895638618L ^ var4), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qN.class

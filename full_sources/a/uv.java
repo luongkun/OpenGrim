@@ -16868,9 +16868,9 @@ public class uv extends xC {
       this.x4 = null;
       this.xW = null;
       this.xM = t(new Object[0]);
-      this.A = b<"k">(23642, 5708492986487712729L ^ var2);
-      this.x5 = b<"k">(23642, 5708492986487712729L ^ var2);
-      this.v = (boolean)b<"k">(23642, 5708492986487712729L ^ var2);
+      this.A = 0;
+      this.x5 = 0;
+      this.v = (boolean)0;
       this.q.r();
    }
 

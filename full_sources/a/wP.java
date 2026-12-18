@@ -103,7 +103,7 @@ class wP implements Consumer<So> {
       var10009[1] = var10002;
       var10009[0] = var6;
       this.G(var10009);
-      this.L = (boolean)a<"e">(32143, 8329872124346254563L ^ var4);
+      this.L = (boolean)"酫}릔㤩ȝἎ1嘀¾";
       return this;
    }
 
@@ -117,7 +117,7 @@ class wP implements Consumer<So> {
       this.q = (yZ)var1[4];
       this.i = (Boolean)var1[5];
       this.S = (Double)var1[6];
-      this.L = (boolean)a<"e">(8675, 1761743505272582147L ^ var6);
+      this.L = (boolean)"(͑'5၆ԩ W¤";
       return this;
    }
 

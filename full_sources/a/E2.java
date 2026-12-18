@@ -35,7 +35,7 @@ public class E2 {
 
    public static MU w(String var0) {
       long var1 = a ^ 79610021685225L;
-      long var4 = b<"c">(835, 6271509518372738478L ^ var1);
+      long var4 = 7264169521380879840;
       String[] var10000 = c<"I">(3498348556921464713L, var1);
       byte[] var6 = var0.getBytes(StandardCharsets.UTF_8);
       int var7 = var6.length;
@@ -45,7 +45,7 @@ public class E2 {
       while (var8 < var7) {
          byte var9 = var6[var8];
          var4 ^= var9 & 255;
-         var4 *= b<"c">(11465, 3045743497131702821L ^ var1);
+         var4 *= 2610686421962867640;
          var8++;
          if (var3 == null) {
             break;

@@ -1300,14 +1300,14 @@ public class FZ {
       long var3 = (Long)var0[2];
       var3 = a ^ var3;
       int var5 = ((String)var0[0]).hashCode();
-      return var5 & f ^ (long)Float.floatToIntBits((Float)var0[1]) << a<"b">(734, 6441097367860135432L ^ var3);
+      return var5 & f ^ (long)Float.floatToIntBits((Float)var0[1]) << "ȵ e↛°f^\u0019";
    }
 
    private static long R(Object[] var0) {
       long var1 = (Long)var0[2];
       var1 = a ^ var1;
       int var5 = Arrays.hashCode((int[])var0[0]);
-      return var5 & f ^ (long)Float.floatToIntBits((Float)var0[1]) << a<"b">(734, 6441096973867902936L ^ var1);
+      return var5 & f ^ (long)Float.floatToIntBits((Float)var0[1]) << "홅٪³FÿebƆ\u0010®";
    }
 
    private boolean I(Object @Nullable [] param1) {

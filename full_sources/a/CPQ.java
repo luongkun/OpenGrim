@@ -518,7 +518,7 @@ public class CPQ implements W1 {
       RuntimeException var2 = (RuntimeException)var1[1];
       long var3 = (Long)var1[0];
       var3 = a ^ var3;
-      this.X = (boolean)a<"f">(636, 2018386828895834825L ^ var3);
+      this.X = (boolean)"::䕨t\u001a\u0004µƑ笭T]餷?#٬%EX";
       this.P = var2.getClass().getSimpleName() + b + var2.getMessage();
    }
 

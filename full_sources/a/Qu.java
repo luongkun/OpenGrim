@@ -1652,7 +1652,7 @@ public class Qu {
       var4 = a ^ var4;
       int var10000 = c<"i">(3357345568424054516L, var4);
       int var7 = 0;
-      int var8 = b<"e">(17274, 4046288228837432604L ^ var4);
+      int var8 = 5379032153750109847;
       int var6 = var10000;
 
       while (true) {

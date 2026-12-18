@@ -99,8 +99,8 @@ public abstract sealed class CFw permits CF9, CFe, CF3, CF5, CFn {
       this.e = var2;
       this.L = var2;
       this.j = b<"Ö">(-3753600168203927437L, var3);
-      this.W = (boolean)a<"p">(30781, 1801980663406137367L ^ var3);
-      this.g = (boolean)a<"p">(30781, 1801980663406137367L ^ var3);
+      this.W = (boolean)"P´9CV{ꂠS~¥¬";
+      this.g = (boolean)"P´9CV{ꂠS~¥¬";
    }
 
    void A(Object[] var1) {

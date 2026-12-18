@@ -57,11 +57,11 @@ public class sO {
    private static float[] j(Object[] var0) {
       long var1 = (Long)var0[0];
       var1 = a ^ var1;
-      float[] var3 = new float[a<"z">(30520, 4339611490380074542L ^ var1)];
+      float[] var3 = new float["~+T·\u000eTtJ"];
       int var4 = 0;
 
       try {
-         while (var4 < a<"z">(30520, 4339611490380074542L ^ var1)) {
+         while (var4 < "~+T·\u000eTtJ") {
             if (0L >= var1) {
                return var3;
             }
@@ -79,10 +79,10 @@ public class sO {
    private static float[] Q(Object[] var0) {
       long var1 = (Long)var0[0];
       var1 = a ^ var1;
-      float[] var3 = new float[a<"z">(30520, 4339594591239008187L ^ var1)];
+      float[] var3 = new float[-4458418271606871227];
       int var4 = 0;
 
-      while (var4 < a<"z">(5871, 5272747356129070692L ^ var1)) {
+      while (var4 < 6454124524881995086) {
          double var10000 = 0.4F;
          double var10001 = 0.29999998F * var4 / 15.0;
 
@@ -91,7 +91,7 @@ public class sO {
             double var5 = var10000 + var10001;
             int var7 = 0;
 
-            while (var7 < a<"z">(27036, 7686240519029256472L ^ var1)) {
+            while (var7 < 129384822645928491) {
                double var8 = var7 / 255.0;
                var10000 = var8;
                var10001 = var8;
@@ -100,7 +100,7 @@ public class sO {
                }
 
                double var10 = var8 * var8 * (3.0 - 2.0 * var8);
-               var3[var4 * a<"z">(27036, 7686240519029256472L ^ var1) + var7] = (float)Math.sin(Math.pow(var10, var5) * Math.PI);
+               var3[var4 * 129384822645928491 + var7] = (float)Math.sin(Math.pow(var10, var5) * Math.PI);
                var7++;
                if (var1 < 1L) {
                   break;

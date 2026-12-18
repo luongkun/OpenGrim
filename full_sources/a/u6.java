@@ -4058,13 +4058,13 @@ public class u6 extends xC implements F5 {
       var2 = ab ^ var2;
       String[] var10000 = d<"m">(1571705112343569011L, var2);
       LocalTime var6 = LocalTime.now((ZoneId)var1[0]);
-      int var7 = var6.getHour() * b<"q">(7138, 3057160135559634328L ^ var2) + var6.getMinute();
-      long var8 = Math.round(var7 / 1440.0 * 24000.0) + c<"z">(15545, 1743170051279988113L ^ var2);
+      int var7 = var6.getHour() * -1622965641443098205 + var6.getMinute();
+      long var8 = Math.round(var7 / 1440.0 * 24000.0) + 4265050230650412390;
       String[] var5 = var10000;
       long var12 = var8;
       if (var5 == null) {
          label15: {
-            long var10001 = c<"z">(28169, 7611796893359011623L ^ var2);
+            long var10001 = 7860841890606438519;
             if (var2 < 6412497084010308000L) {
                var8 %= var10001;
                if (var8 >= 0L) {
@@ -4072,7 +4072,7 @@ public class u6 extends xC implements F5 {
                }
 
                var12 = var8;
-               var10001 = c<"z">(28169, 7611796893359011623L ^ var2);
+               var10001 = 7860841890606438519;
             }
 
             var8 = var12 + var10001;

@@ -281,7 +281,7 @@ public class QW {
                } while (var2 <= 1L);
             }
 
-            this.L = a<"f">(25724, 726798839215454001L ^ var2);
+            this.L = "!㑮1fձu\u001agEµPQ«ʖ«¸";
             break;
          }
 
@@ -322,7 +322,7 @@ public class QW {
          break;
       }
 
-      this.W = a<"f">(25724, 726798839215454001L ^ var2);
+      this.W = "!㑮1fձu\u001agEµPQ«ʖ«¸";
    }
 
    private void Q(Object[] param1) {

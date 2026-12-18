@@ -43,7 +43,7 @@ public class qR extends OB {
       long var1 = ab ^ 33476845538357L;
       super();
       this.Bq = new Is[256];
-      this.Br = "ѹk隖˟Ǿ6脚ȯޱ";
+      this.Br = "RM1׾|n¹iBzD°Ǫ\u000c¶¹¦";
    }
 
    @Override

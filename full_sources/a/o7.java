@@ -52,7 +52,7 @@ class o7 implements AutoCloseable {
       var1 = a ^ var1;
       super();
       this.E = new Projection();
-      this.z = new ProjectionMatrixBuffer(a<"b">(27527, 4889834405833977993L ^ var1));
+      this.z = new ProjectionMatrixBuffer(-3465517801991587926);
    }
 
    void L(Object[] param1) {
@@ -298,7 +298,7 @@ class o7 implements AutoCloseable {
       this.Z = var6;
       this.Q = new CE9(var9, var3, var6);
       this.d = RenderSystem.getDevice()
-         .createTexture(a<"b">(25906, 8057180558975061669L ^ var7), b<"v">(29916, 2133603168742590487L ^ var7), GpuFormat.D32_FLOAT, var3, var6, 1, 1);
+         .createTexture(-6812323722763160248, -9221889660659444245, GpuFormat.D32_FLOAT, var3, var6, 1, 1);
       this.f = RenderSystem.getDevice().createTextureView(this.d);
       this.E.setupOrtho(-1000.0F, 1000.0F, var3, var6, true);
    }

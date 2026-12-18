@@ -4460,7 +4460,7 @@ public class q4 extends OB implements I_ {
    private void z(Object[] var1) {
       long var2 = (Long)var1[0];
       var2 = bb ^ var2;
-      this.V5 = (boolean)b<"x">(16816, 5776645419582662075L ^ var2);
+      this.V5 = (boolean)"¯¼¨-7ⴤ\u0012¤G¢׵";
       f<"ê">((f)var1[1], this.VM, 8964847227997112657L, var2);
    }
 
@@ -8131,7 +8131,7 @@ public class q4 extends OB implements I_ {
             throw f<"Ú">(var8, 6605241485793348590L, var2);
          }
 
-         return b<"x">(22007, 8422082984346719768L ^ var2);
+         return "z¦¹>WS2廒>§˓E\u0005";
       }
 
       CharSequence var6 = f<"ê">(this.VN, 6606298568644471976L, var2);

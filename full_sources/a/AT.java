@@ -442,7 +442,7 @@ public class AT extends AI {
                      break label80;
                   }
 
-                  if (var10000 > b<"f">(3554, 4018729334848265855L ^ var1)) {
+                  if (var10000 > 8705539224616078481) {
                      break label79;
                   }
                } catch (Pl var19) {
@@ -485,7 +485,7 @@ public class AT extends AI {
                         break label65;
                      }
 
-                     if (var10000 > b<"f">(25079, 7643194653283840591L ^ var1)) {
+                     if (var10000 > 5925672917221299304) {
                         break label99;
                      }
                   } catch (Pl var18) {
@@ -500,7 +500,7 @@ public class AT extends AI {
                      break label64;
                   }
 
-                  double var23 = (var3 - b<"f">(3554, 4018729334848265855L ^ var1)) / 3.0;
+                  double var23 = (var3 - 8705539224616078481) / 3.0;
                   AY[] var25 = var4;
                   double var29 = 1.0;
                   double var32 = 1.0 - 0.5 * var23;

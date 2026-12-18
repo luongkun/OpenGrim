@@ -29,7 +29,7 @@ public class Fh {
       long var3 = var1 ^ 66302654715472L;
       return B.computeIfAbsent(var0, var2 -> {
          var3 = a ^ var3;
-         return new yR(a<"k">(11451, 9050486242903213852L ^ var3) + var2, CPS.T);
+         return new yR("grim-asset:" + var2, CPS.T);
       });
    }
 

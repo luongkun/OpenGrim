@@ -41,15 +41,15 @@ public class _W extends _A<M0> {
       long var4 = ((long)var1 << 48 | (long)var2 << 48 >>> 16 | (long)var3 << 32 >>> 32) ^ a;
       super(
          new QR(
-            a<"w">(5852, 4790314297543938475L ^ var4),
+            "BaseRow",
             List.of(
-               new FC(a<"w">(14194, 4723588720078057474L ^ var4), new lR(f9.g, null, false)),
-               new FC(a<"w">(24338, 7871274380578461793L ^ var4), new lR(f9.U, null, false)),
-               new FC(a<"w">(24983, 4195882004856350438L ^ var4), new lR(f9.U, null, false)),
-               new FC(a<"w">(12643, 8392027590018397719L ^ var4), new lR(f9.q, null, false)),
-               new FC(a<"w">(16427, 4883661775522367321L ^ var4), new lR(f9.U, null, false)),
-               new FC(a<"w">(16654, 6763182318302070395L ^ var4), new lR(f9.U, null, false)),
-               new FC(a<"w">(16852, 2588345751148988066L ^ var4), new lR(f9.q, null, false))
+               new FC("angle", new lR(f9.g, null, false)),
+               new FC("distance", new lR(f9.U, null, false)),
+               new FC("icon", new lR(f9.U, null, false)),
+               new FC("pointed", new lR(f9.q, null, false)),
+               new FC("points", new lR(f9.U, null, false)),
+               new FC("title", new lR(f9.U, null, false)),
+               new FC("walking", new lR(f9.q, null, false))
             ),
             List.of()
          ),

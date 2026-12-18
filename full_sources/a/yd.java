@@ -1742,8 +1742,8 @@ public class yd {
       int[] var10000 = b<"u">(5700589869891331995L, var2);
       double var15 = Math.PI * (3.0 * (var11 + var13) - Math.sqrt(Math.max((3.0 * var11 + var13) * (var11 + 3.0 * var13), 0.0)));
       double var10001 = var15 * var5;
-      int var10002 = a<"m">(7997, 4910888935046880214L ^ var2);
-      Object[] var10006 = new Object[]{null, null, null, a<"m">(4969, 7691263982963595145L ^ var2)};
+      int var10002 = 1363608079282226005;
+      Object[] var10006 = new Object[]{null, null, null, -1005741686129431951};
       var10006[2] = var7;
       var10006[1] = var10002;
       var10006[0] = var10001;
@@ -1999,7 +1999,7 @@ public class yd {
          throw b<"u">(var35, 3773232242651364767L, var3);
       }
 
-      ArrayList var16 = new ArrayList(var2.size() * a<"m">(1582, 8869239755026430394L ^ var3));
+      ArrayList var16 = new ArrayList(var2.size() * 2100738602280969933);
       int var17 = 0;
 
       label58:
@@ -2039,7 +2039,7 @@ public class yd {
                b<"â">(this, new Object[]{var16, var27, var13}, 3776072953084946240L, var3);
                int var40 = a<"m">(27863, var41) + (int)Math.ceil(var7 * 6.0);
                var10001 = (Math.PI - var23) * var5 * var9;
-               Object[] var10006 = new Object[]{null, null, null, a<"m">(7997, 4910784395054276775L ^ var3)};
+               Object[] var10006 = new Object[]{null, null, null, 79197807225234470};
                var10006[2] = var11;
                var10006[1] = 2;
                var10006[0] = var10001;
@@ -4660,7 +4660,7 @@ public class yd {
                + b<"â">(this, new Object[]{var7, var10, var5}, -2996475114929682208L, var8)
          )
          * var2;
-      Object[] var10006 = new Object[]{null, null, null, a<"m">(26882, 5204788100942656662L ^ var8)};
+      Object[] var10006 = new Object[]{null, null, null, "\u0017*0㐆~ϼ^~뚚C\\\u0001;˪5¬병8D'ժ"};
       var10006[2] = var12;
       var10006[1] = 4;
       var10006[0] = var10001;
@@ -4709,7 +4709,7 @@ public class yd {
                + b<"â">(this, new Object[]{var2, var11, var4}, -5359735076922987756L, var5)
          )
          * var7;
-      Object[] var10006 = new Object[]{null, null, null, a<"m">(26882, 5204784210950330210L ^ var5)};
+      Object[] var10006 = new Object[]{null, null, null, ":ª>¯b¢針)ͤJS¥vUSRK"};
       var10006[2] = var13;
       var10006[1] = 4;
       var10006[0] = var10001;

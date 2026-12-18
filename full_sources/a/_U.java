@@ -41,15 +41,15 @@ public class _U extends _A<CJY> {
       long var4 = ((long)var1 << 32 | (long)var2 << 56 >>> 32 | (long)var3 << 40 >>> 40) ^ a;
       super(
          new QR(
-            a<"p">(12839, 3384149383271597182L ^ var4),
+            "ItemSlot",
             List.of(
-               new FC(a<"p">(28583, 6475219658838645232L ^ var4), new lR(f9.g, null, false)),
-               new FC(a<"p">(10043, 2933551185241002340L ^ var4), new lR(f9.K, null, false)),
-               new FC(a<"p">(25800, 2157922541796266643L ^ var4), new lR(f9.q, null, false)),
-               new FC(a<"p">(14341, 8754646684259896925L ^ var4), new lR(f9.K, null, false)),
-               new FC(a<"p">(23947, 3814273502940572625L ^ var4), new lR(f9.B, a<"p">(21977, 926984054484116357L ^ var4), false)),
-               new FC(a<"p">(23949, 2823379333924006864L ^ var4), new lR(f9.K, null, false)),
-               new FC(a<"p">(3004, 1765652347999026658L ^ var4), new lR(f9.g, null, false))
+               new FC("cooling", new lR(f9.g, null, false)),
+               new FC("count", new lR(f9.K, null, false)),
+               new FC("filled", new lR(f9.q, null, false)),
+               new FC("id", new lR(f9.K, null, false)),
+               new FC("look", new lR(f9.B, "ItemLook", false)),
+               new FC("percent", new lR(f9.K, null, false)),
+               new FC("wear", new lR(f9.g, null, false))
             ),
             List.of()
          ),

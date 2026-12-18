@@ -46,8 +46,8 @@ class C07 {
       this.this$0 = var3;
       super();
       this.u = c<"V">(c<"O">(this.this$0, 5076394914043179307L, var1), 5079453907521506811L, var1);
-      this.G = (boolean)a<"u">(3395, 8422842373195923658L ^ var1);
-      this.X = "ϥc¡t)¿t\u0004ꅿӯ*£bʊ£³R/";
+      this.G = (boolean)"燹)R瓬 ޺¡";
+      this.X = "I]Pp붜督᠌";
       this.d = var4;
       this.g = var5;
       this.A = var7;
@@ -1243,7 +1243,7 @@ class C07 {
 
    private void lambda$new$0(long var1) {
       var1 = a ^ var1;
-      this.G = (boolean)a<"u">(3395, 8422796860107648100L ^ var1);
+      this.G = (boolean)"A\u0018豝O\u0001MZDA´:»@·IGï£­";
    }
 
    static {

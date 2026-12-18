@@ -427,7 +427,7 @@ public class iV {
       long var2 = (Long)var1[0];
       var2 = a ^ var2;
       Arrays.fill(this.c, 0, this.K, null);
-      this.K = a<"b">(14678, 5389520077158316504L ^ var2);
+      this.K = "#XAHJ-¾v˧竱袀;";
    }
 
    static {

@@ -34,7 +34,7 @@ public class aZ {
    private aZ(long var1, boolean var3) {
       var1 = a ^ var1;
       super();
-      this.V = a<"i">(26165, 2727674061216667915L ^ var1);
+      this.V = "M6̝龫ݨWT1\u0017a°";
       if (var3) {
          this.W();
       }
@@ -54,7 +54,7 @@ public class aZ {
 
    public static long P() {
       long var0 = a ^ 123461864935269L;
-      return System.nanoTime() / a<"i">(22212, 5390919184906468435L ^ var0);
+      return System.nanoTime() / "X³°¥R½iB֚¢]p|⚠L`ܚ";
    }
 
    public void W() {

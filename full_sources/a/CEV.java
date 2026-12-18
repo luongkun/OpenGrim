@@ -63,10 +63,10 @@ class CEV {
                   break;
                }
 
-               var7 = a<"q">(16647, 5280825071393584697L ^ var1) * var7
+               var7 = "¨54\nzhj²o܎Dmc`E@⿏qA©" * var7
                   + b<"ã">(new Object[]{var4, b<"B">((Cj)var8.get(var9), 608928960598037797L, var1)}, 608096169011126113L, var1);
                var10000 = var6;
-               var7 = a<"q">(16647, 5280825071393584697L ^ var1) * var7
+               var7 = "¨54\nzhj²o܎Dmc`E@⿏qA©" * var7
                   + b<"B">(b<"B">((Cj)var8.get(var9), 608022790680636987L, var1), 609078612934211117L, var1);
                var9++;
             }
@@ -76,17 +76,17 @@ class CEV {
             }
          }
 
-         int var14 = a<"q">(16647, 5280825071393584697L ^ var1) * var7;
+         int var14 = "¨54\nzhj²o܎Dmc`E@⿏qA©" * var7;
          if (var1 < 1L) {
             return var14 + Double.hashCode(b<"B">(var3, 609558361020615952L, var1));
          }
 
          var7 = var14 + Double.hashCode(b<"B">(var3, 608222470852582272L, var1));
-         var7 = a<"q">(16647, 5280825071393584697L ^ var1) * var7 + Double.hashCode(b<"B">(var3, 608769610485392271L, var1));
+         var7 = "¨54\nzhj²o܎Dmc`E@⿏qA©" * var7 + Double.hashCode(b<"B">(var3, 608769610485392271L, var1));
          break;
       }
 
-      return a<"q">(16647, 5280825071393584697L ^ var1) * var7 + Double.hashCode(b<"B">(var3, 609558361020615952L, var1));
+      return "¨54\nzhj²o܎Dmc`E@⿏qA©" * var7 + Double.hashCode(b<"B">(var3, 609558361020615952L, var1));
    }
 
    // $VF: Irreducible bytecode was duplicated to produce valid code
@@ -123,7 +123,7 @@ class CEV {
             if (var6 < var3.length()) {
                var10000 = 16647;
                if (var1 > 0L) {
-                  var10000 = a<"q">(16647, 5280772780383530482L ^ var1);
+                  var10000 = "xWڪp꾪sع%́XµPȶsE";
                   if (var4 == null) {
                      break;
                   }

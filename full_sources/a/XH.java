@@ -28,16 +28,16 @@ public class XH extends PC<dF> {
       long var4 = ((long)var1 << 48 | (long)var2 << 48 >>> 16 | (long)var3 << 32 >>> 32) ^ a;
       super(
          new ma(
-            a<"u">(14329, 874077329850375388L ^ var4),
+            "target-pill",
             List.of(
-               new CNr(a<"u">(6419, 4769341441583559231L ^ var4), new lR(f9.g, null, false), true),
-               new CNr(a<"u">(22134, 3569871129605438807L ^ var4), new lR(f9.g, null, false), true),
-               new CNr(a<"u">(32093, 8195740360461407870L ^ var4), new lR(f9.K, null, false), true),
-               new CNr(a<"u">(22710, 8242550844924195732L ^ var4), new lR(f9.U, null, false), true),
-               new CNr(a<"u">(32099, 6582560911496238661L ^ var4), new lR(f9.q, null, false), true),
-               new CNr(a<"u">(310, 9193193077163338257L ^ var4), new lR(f9.g, null, false), true),
-               new CNr(a<"u">(27632, 2879644499476758736L ^ var4), new lR(f9.q, null, false), true),
-               new CNr(a<"u">(9491, 7698417829031153207L ^ var4), new lR(f9.U, null, false), true)
+               new CNr("across", new lR(f9.g, null, false), true),
+               new CNr("down", new lR(f9.g, null, false), true),
+               new CNr("id", new lR(f9.K, null, false), true),
+               new CNr("name", new lR(f9.U, null, false), true),
+               new CNr("on", new lR(f9.q, null, false), true),
+               new CNr("scale", new lR(f9.g, null, false), true),
+               new CNr("shown", new lR(f9.q, null, false), true),
+               new CNr("skin", new lR(f9.U, null, false), true)
             ),
             List.of(),
             List.of()

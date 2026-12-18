@@ -28,12 +28,12 @@ public class P_ extends PC<FN> {
       long var4 = ((long)var1 << 48 | (long)var2 << 32 >>> 16 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new ma(
-            a<"q">(8642, 1698271883051846472L ^ var4),
+            "trap-card",
             List.of(
-               new CNr(a<"q">(12292, 1014770445402692239L ^ var4), new lR(f9.U, null, false), true),
-               new CNr(a<"q">(1942, 6932329963564133662L ^ var4), new lR(f9.U, null, false), true),
-               new CNr(a<"q">(31719, 2006696344901521774L ^ var4), new lR(f9.U, null, false), true),
-               new CNr(a<"q">(19773, 1148702739127347120L ^ var4), new lR(f9.g, null, false), true)
+               new CNr("coordinates", new lR(f9.U, null, false), true),
+               new CNr("count", new lR(f9.U, null, false), true),
+               new CNr("distance", new lR(f9.U, null, false), true),
+               new CNr("fill", new lR(f9.g, null, false), true)
             ),
             List.of(),
             List.of()

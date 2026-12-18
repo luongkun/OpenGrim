@@ -210,13 +210,13 @@ public class AS extends AI {
       try {
          switch (pE.R[((CNb)var0[1]).ordinal()]) {
             case 1:
-               return b<"o">(26919, 3940363077909434772L ^ var1);
+               return "b䁕>?{";
             case 2:
-               return b<"o">(32679, 1473042307564259094L ^ var1);
+               return "ʧ¢慃ºC";
             case 3:
-               return b<"o">(4349, 5331953705392285775L ^ var1);
+               return "ɪу";
             case 4:
-               return b<"o">(31725, 7677686618526630749L ^ var1);
+               return "LJK懔£?";
             default:
                throw new MatchException(null, null);
          }

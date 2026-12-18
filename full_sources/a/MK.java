@@ -78,7 +78,7 @@ public class MK {
       this.X = new double[5];
 
       try {
-         this.o = a<"e">(25439, 5571293412166722074L ^ var3);
+         this.o = "怚\u000bҫ匤w</pt짟p滃";
          this.r = Double.NaN;
          this.E = Objects.requireNonNull(var1, null);
          this.M = Objects.requireNonNull(var2, null);
@@ -3477,9 +3477,9 @@ public class MK {
       while (true) {
          var6 += var8;
          var8 = (var8 - 0.08) * 0.98;
-         if (!(var6 > var1) || ++var10 >= a<"e">(4910, 3391568560111337225L ^ var2)) {
+         if (!(var6 > var1) || ++var10 >= "R<覀ѡ\u0003攑¸·9") {
             while (var2 < 1L || var5 != null) {
-               if (var10 < a<"e">(4910, 3391568560111337225L ^ var2)) {
+               if (var10 < "R<覀ѡ\u0003攑¸·9") {
                   continue label22;
                }
             }

@@ -52,10 +52,10 @@ public class BY {
          var4 = a ^ var4;
          int var8x = (int)((var4 ^ 54452437941798L) >>> 56);
          long var9x = (var4 ^ 54452437941798L) << 8 >>> 8;
-         var7x.W(a<"j">(15009, 8131018925537734509L ^ var4), var7.T(), CB.Y);
-         var7x.W(a<"j">(6681, 6175156675169390574L ^ var4), var6.qR().T(), CB.Y);
-         var7x.W(a<"j">(28951, 1725161758515160294L ^ var4), var6.qe().T(), CB.Y);
-         var7x.W(a<"j">(9733, 1151653736521774069L ^ var4), var9.T(), CB.Y);
+         var7x.W("maskTexture", var7.T(), CB.Y);
+         var7x.W("backgroundTexture", var6.qR().T(), CB.Y);
+         var7x.W("frostTexture", var6.qe().T(), CB.Y);
+         var7x.W("shapeTexture", var9.T(), CB.Y);
          var7x.H(var5x -> {
             long var6xx = ((long)var2xx << 56 | var9x << 8 >>> 8) ^ a;
             var5x.l(a<"j">(709, 6587280000816620161L ^ var6xx), var10.T(), var10.n());
@@ -82,14 +82,14 @@ public class BY {
       float[] var9 = var2.Qx();
       Object[] var10006 = new Object[]{null, null, n_.a, (Consumer<RE>)var4 -> {
          var5 = a ^ var5;
-         var4.S(a<"j">(9934, 3290957125093323000L ^ var5), var9[0], var9[1], var9[2], var9[3]);
-         var4.O(a<"j">(5141, 7295193914446561853L ^ var5), var2.hP());
-         var4.O(a<"j">(26110, 3393155213403173842L ^ var5), var2.hz());
-         var4.O(a<"j">(10408, 2270546075795750530L ^ var5), var2.hn());
-         var4.O(a<"j">(21391, 8940507928274699701L ^ var5), var2.h7());
-         var4.O(a<"j">(11943, 1902202872471713966L ^ var5), var2.h0());
-         var4.O(a<"j">(32340, 8846956652026964086L ^ var5), var2.hZ());
-         var4.O(a<"j">(31970, 1210933809549781740L ^ var5), var2.hf());
+         var4.S("waterColor", var9[0], var9[1], var9[2], var9[3]);
+         var4.O("flowSpeed", var2.hP());
+         var4.O("flowScale", var2.hz());
+         var4.O("refractionStrength", var2.hn());
+         var4.O("specularIntensity", var2.h7());
+         var4.O("waveHeight", var2.h0());
+         var4.O("choppiness", var2.hZ());
+         var4.O("waveFreq", var2.hf());
       }, var7};
       var10006[1] = var1;
       var10006[0] = var0;
@@ -103,10 +103,10 @@ public class BY {
       float[] var9 = var2.Ur();
       Object[] var10006 = new Object[]{null, null, n_.W, (Consumer<RE>)var4 -> {
          var5 = a ^ var5;
-         var4.O(a<"j">(26190, 663013052527547734L ^ var5), var2.ln());
-         var4.S(a<"j">(886, 5291761329488130155L ^ var5), var9[0], var9[1], var9[2], var9[3]);
-         var4.O(a<"j">(2486, 4649476992170719882L ^ var5), var2.l0());
-         var4.O(a<"j">(19431, 7040461803090589912L ^ var5), var2.lt());
+         var4.O("speed", var2.ln());
+         var4.S("tintColor", var9[0], var9[1], var9[2], var9[3]);
+         var4.O("rimSharpness", var2.l0());
+         var4.O("rimIntensity", var2.lt());
       }, var7};
       var10006[1] = var1;
       var10006[0] = var0;
@@ -123,23 +123,23 @@ public class BY {
       Cn var12 = var2.fH();
       Object[] var10006 = new Object[]{null, null, n_.Z, (Consumer<RE>)var7x -> {
          var5 = a ^ var5;
-         var7x.O(a<"j">(2591, 6079773299790506602L ^ var5), var2.K2());
-         var7x.O(a<"j">(12089, 3685366943409721158L ^ var5), var9.wr());
-         var7x.O(a<"j">(13106, 2664665649577874288L ^ var5), var9.w9());
-         var7x.O(a<"j">(23006, 4282750877088987537L ^ var5), var9.wB());
-         var7x.O(a<"j">(15280, 4564568600047049700L ^ var5), var9.wE());
-         var7x.O(a<"j">(17651, 747995864868103309L ^ var5), var10.e1());
-         var7x.O(a<"j">(13508, 9136313266266068147L ^ var5), var10.e5());
-         var7x.y(a<"j">(9158, 5961676985566512022L ^ var5), var11.SO()[0], var11.SO()[1], var11.SO()[2]);
-         var7x.y(a<"j">(21809, 4814484237953676662L ^ var5), var11.S6()[0], var11.S6()[1], var11.S6()[2]);
-         var7x.y(a<"j">(13495, 4943838210968769732L ^ var5), var11.Sl()[0], var11.Sl()[1], var11.Sl()[2]);
-         var7x.y(a<"j">(4891, 2463980284288791405L ^ var5), var11.Sp()[0], var11.Sp()[1], var11.Sp()[2]);
-         var7x.O(a<"j">(16865, 4549292749979197848L ^ var5), var12.gW());
-         var7x.O(a<"j">(26190, 662993464571495960L ^ var5), var12.gr());
-         var7x.O(a<"j">(12959, 2830415204213347031L ^ var5), var12.g3());
-         var7x.O(a<"j">(27836, 3369889512820935933L ^ var5), var12.ge());
-         var7x.O(a<"j">(25738, 4328729061537121481L ^ var5), var12.gn());
-         var7x.O(a<"j">(3738, 8395028676781960924L ^ var5), var12.g5());
+         var7x.O("scale", var2.K2());
+         var7x.O("noiseFreqX", var9.wr());
+         var7x.O("noiseFreqY", var9.w9());
+         var7x.O("noiseFreqX2", var9.wB());
+         var7x.O("noiseFreqY2", var9.wE());
+         var7x.O("warpIntensityX", var10.e1());
+         var7x.O("warpIntensityY", var10.e5());
+         var7x.y("color1", var11.SO()[0], var11.SO()[1], var11.SO()[2]);
+         var7x.y("color2", var11.S6()[0], var11.S6()[1], var11.S6()[2]);
+         var7x.y("color3", var11.Sl()[0], var11.Sl()[1], var11.Sl()[2]);
+         var7x.y("color4", var11.Sp()[0], var11.Sp()[1], var11.Sp()[2]);
+         var7x.O("brightness", var12.gW());
+         var7x.O("speed", var12.gr());
+         var7x.O("shiftRed", var12.g3());
+         var7x.O("shiftBlue", var12.ge());
+         var7x.O("contour", var12.gn());
+         var7x.O("softness", var12.g5());
       }, var7};
       var10006[1] = var1;
       var10006[0] = var0;
@@ -181,8 +181,8 @@ public class BY {
          var4 = a ^ var4;
          int var7x = (int)((var4 ^ 95961780845861L) >>> 32);
          long var8x = (var4 ^ 95961780845861L) << 32 >>> 32;
-         var6x.W(a<"j">(15009, 8131036628422844324L ^ var4), var0.W().T(), CB.Y);
-         var6x.W(a<"j">(6681, 6175139177838444327L ^ var4), var8.T(), CB.Y);
+         var6x.W("maskTexture", var0.W().T(), CB.Y);
+         var6x.W("backgroundTexture", var8.T(), CB.Y);
          var6x.H(var5x -> {
             long var6xx = ((long)var7x << 32 | var8x << 32 >>> 32) ^ a;
             boolean var10000x = b<"ã">(-3478835937344371191L, var6xx);

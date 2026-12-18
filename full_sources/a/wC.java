@@ -673,7 +673,7 @@ public class wC {
       this.F.x();
       this.Z.y();
       this.K.k();
-      this.f = b<"y">(4498, 8205468868755893162L ^ var2);
+      this.f = -3504793006004578216;
    }
 
    private static boolean r(Object[] var0) {
@@ -9164,7 +9164,7 @@ public class wC {
       long var7 = var5 ^ 61272744913849L;
 
       try {
-         if (var3.equals(a<"m">(13302, 4689437102545801906L ^ var5))) {
+         if (var3.equals(-3775569320246369792)) {
             return var4;
          }
       } catch (MatchException var9) {
@@ -9608,7 +9608,7 @@ public class wC {
       var3 = c ^ var3;
 
       try {
-         if (var2.sU().equals(a<"m">(13302, 4689474368541297985L ^ var3))) {
+         if (var2.sU().equals(3345910280810982885)) {
             return null;
          }
       } catch (MatchException var5) {
@@ -9623,7 +9623,7 @@ public class wC {
       Mm var4 = (Mm)var1[0];
       var2 = c ^ var2;
       ls var5 = var4.H8();
-      e_ var6 = new e_(new Lr(a<"m">(904, 2145950499212226167L ^ var2), Gz.G, oI.a), new fI(var5.Y(), var5.U(), G4.H, 0.0, 1.5));
+      e_ var6 = new e_(new Lr(-8022499359649030319, Gz.G, oI.a), new fI(var5.Y(), var5.U(), G4.H, 0.0, 1.5));
       this.i.v(var6, new Wi(var4.Ct()), Gz.Z(var5.UO(), var5.Ui()));
    }
 

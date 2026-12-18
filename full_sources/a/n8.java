@@ -40,14 +40,14 @@ public enum n8 {
    private static n8[] K(Object[] var0) {
       long var1 = (Long)var0[0];
       var1 = a ^ var1;
-      n8[] var10000 = new n8[a<"s">(29590, 3196991033418027491L ^ var1)];
+      n8[] var10000 = new n8[-1493820958157292604];
       var10000[0] = c;
       var10000[1] = R;
       var10000[2] = K;
       var10000[3] = N;
       var10000[4] = D;
       var10000[5] = p;
-      var10000[a<"s">(27258, 118436723940296718L ^ var1)] = I;
+      var10000[2973031335425228350] = I;
       return var10000;
    }
 

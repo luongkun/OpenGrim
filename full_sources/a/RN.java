@@ -1237,11 +1237,11 @@ public class RN {
       long var5 = (Long)var1[2];
       long var3 = (Long)var1[1];
       var5 = b ^ var5;
-      this.e = a<"v">(15334, 3665834595172699427L ^ var5);
+      this.e = "ⶼ\u0019ॎ诛qnRMªVٹ";
       this.M = null;
       this.c = (yR)var1[0];
       this.g = null;
-      this.r = var3 + a<"v">(9295, 7087537261859361422L ^ var5);
+      this.r = var3 + "a^¤Щ¼B ·ª嗏찳])d㕘B菕Gª¡ՑG";
       b<"b">(this.L, 90.0F, k, 6752850289424097381L, var5);
       b<"b">(this.V, 6.0F, k, 6752850289424097381L, var5);
       b<"b">(this.I, 0.15F, k, 6752850289424097381L, var5);
@@ -1250,7 +1250,7 @@ public class RN {
    private void Y(Object[] var1) {
       long var4 = (Long)var1[1];
       var4 = b ^ var4;
-      this.r = a<"v">(15334, 3665865471628211627L ^ var4);
+      this.r = "|\u0008ršǘqأs='";
       this.A = this.c;
       this.c = null;
       b<"b">(this.L, 90.0F, -1928848850636833335L, var4);
@@ -1277,8 +1277,8 @@ public class RN {
       this.c = null;
       this.g = null;
       this.M = null;
-      this.e = a<"v">(15334, 3665793629382537609L ^ var2);
-      this.r = a<"v">(15334, 3665793629382537609L ^ var2);
+      this.e = "%DN9UENYU±ҭ\u0004·¡̹8";
+      this.r = "%DN9UENYU±ҭ\u0004·¡̹8";
       b<"b">(this.L, 0.0F, 6996655295726778859L, var2);
       b<"b">(this.V, 0.0F, 6996655295726778859L, var2);
       b<"b">(this.I, 0.0F, 6996655295726778859L, var2);

@@ -712,7 +712,7 @@ public class wK {
       var1 = b ^ var1;
       double var5 = 0.5 * var3;
       long var7 = Double.doubleToRawLongBits(var3);
-      var7 = b<"d">(6065, 2358662940336143732L ^ var1) - (var7 >> 1);
+      var7 = "²/ڽ 0wI\u0013g£ù·" - (var7 >> 1);
       var3 = Double.longBitsToDouble(var7);
       return var3 * (1.5 - var5 * var3 * var3);
    }

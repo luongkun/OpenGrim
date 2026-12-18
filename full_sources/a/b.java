@@ -107,11 +107,11 @@ public class b {
       this.s = var6.U(new Object[0]);
       this.t = var6.k(new Object[0]);
       this._o = var6.X(new Object[0]);
-      this.Q = (boolean)a<"g">(19267, 4517504919871248354L ^ var3);
+      this.Q = (boolean)-1066598472620823439;
       this.G = 0.0;
       this._J = null;
       this.c = null;
-      this.u = a<"g">(16580, 1571480005240839279L ^ var3);
+      this.u = 5269748560574198848;
       this.x = 0.0F;
       this.R = 0.0F;
       this._K = 1.0F;
@@ -594,40 +594,40 @@ public class b {
       long var30 = var4 ^ 127367413086791L;
       double var32 = this.r(new Object[]{var18});
       this.recovery$S(var7, var2, (byte)var9, var3 + 0, var32);
-      Object[] var10005 = new Object[]{null, var2, var3 + a<"g">(10242, 6178847052482891800L ^ var4)};
+      Object[] var10005 = new Object[]{null, var2, var3 + -1286604543758939406};
       var10005[0] = var24;
       this.i(var10005);
-      int var10002 = var3 + a<"g">(16678, 7898483219443726648L ^ var4);
+      int var10002 = var3 + -7411324423654381961;
       Object[] var10006 = new Object[]{null, null, null, var26};
       var10006[2] = var32;
       var10006[1] = var10002;
       var10006[0] = var2;
       this.U(var10006);
-      var10006 = new Object[]{null, var2, var3 + a<"g">(6511, 3985174580221501810L ^ var4), var6};
+      var10006 = new Object[]{null, var2, var3 + 3182970639070112173, var6};
       var10006[0] = var28;
       this.W(var10006);
-      this.recovery$t(var2, var3 + a<"g">(12426, 5922885590435547267L ^ var4), var30);
-      var10005 = new Object[]{null, var2, var3 + a<"g">(12112, 4424617553674393430L ^ var4)};
+      this.recovery$t(var2, var3 + -1514286317834319551, var30);
+      var10005 = new Object[]{null, var2, var3 + 2432829286713716550};
       var10005[0] = var20;
       this.k(var10005);
-      int var10001 = var3 + a<"g">(21794, 5545202447418567975L ^ var4);
+      int var10001 = var3 + -8323719162059754463;
       var10005 = new Object[]{null, null, var6.Fx(), var22};
       var10005[1] = var10001;
       var10005[0] = var2;
       N(var10005);
-      var10002 = var3 + a<"g">(21896, 4454060990980468120L ^ var4);
+      var10002 = var3 + 39528414745888038;
       var10005 = new Object[]{null, null, var14};
       var10005[1] = var10002;
       var10005[0] = var2;
       this.q(var10005);
-      var10006 = new Object[]{null, var2, var3 + a<"g">(8490, 9194838451647535409L ^ var4), var6};
+      var10006 = new Object[]{null, var2, var3 + 8963286996561680612, var6};
       var10006[0] = var10;
       this.e(var10006);
-      var10005 = new Object[]{null, null, var3 + a<"g">(32327, 3898488866999633485L ^ var4)};
+      var10005 = new Object[]{null, null, var3 + 5832300066009011129};
       var10005[1] = var12;
       var10005[0] = var2;
       this.H(var10005);
-      var10001 = var3 + a<"g">(9209, 8202123006752185336L ^ var4);
+      var10001 = var3 + -7562766781760359224;
       var10005 = new Object[]{null, null, var6.Fx(), var16};
       var10005[1] = var10001;
       var10005[0] = var2;
@@ -660,12 +660,12 @@ public class b {
             var25.recovery$S(var7, var21, (byte)var9, var20, var18);
             var25 = this;
             if (0L < var3) {
-               this.recovery$t(var2, var5 + a<"g">(12426, 5922824469875006623L ^ var3), var16);
+               this.recovery$t(var2, var5 + 6417792738042478978, var16);
                if (this.L != r5.Z) {
                   return;
                }
 
-               var10002 = var5 + a<"g">(21896, 4454139981103135108L ^ var3);
+               var10002 = var5 + 4419122456240179567;
                Object[] var10005 = new Object[]{null, null, var12};
                var10005[1] = var10002;
                var10005[0] = var2;
@@ -679,7 +679,7 @@ public class b {
          }
       }
 
-      Object[] var27 = new Object[]{null, null, var5 + a<"g">(32327, 3898567592712917585L ^ var3)};
+      Object[] var27 = new Object[]{null, null, var5 + 7047814551445862027};
       var27[1] = var10;
       var27[0] = var10001;
       var25.H(var27);
@@ -2682,7 +2682,7 @@ public class b {
       int var10000 = w(var10003);
       Object[] var10004 = new Object[]{null, Math.clamp(var5, 0.0, (Double)var0[3])};
       var10004[0] = var9;
-      return var10000 | w(var10004) << a<"g">(841, 2404153515974895582L ^ var1);
+      return var10000 | w(var10004) << "뜜T\niTʝHƏ¯";
    }
 
    private static int w(Object[] var0) {
@@ -4298,12 +4298,12 @@ public class b {
       var10004[1] = var10001;
       var10004[0] = var3;
       K(var10004);
-      var10001 = var6 + a<"g">(29648, 4975823849365885918L ^ var1);
+      var10001 = var6 + -2868645274479896759;
       var10004 = new Object[]{null, null, var4};
       var10004[1] = var10001;
       var10004[0] = var3;
       K(var10004);
-      var10001 = var6 + a<"g">(3446, 7972312911164288354L ^ var1);
+      var10001 = var6 + -3969547793356874542;
       var10004 = new Object[]{null, null, var8};
       var10004[1] = var10001;
       var10004[0] = var3;
@@ -4321,8 +4321,8 @@ public class b {
       var3 = ab ^ var3;
       N.set((byte[])var8, (int)var5, (int)(Integer)var0[2]);
       N.set((byte[])var8, (int)(var5 + 4), (int)(Integer)var0[3]);
-      N.set((byte[])var8, (int)(var5 + a<"g">(29648, 4975796290073697451L ^ var3)), (int)(Integer)var0[4]);
-      N.set((byte[])var8, (int)(var5 + a<"g">(3446, 7972322881372119575L ^ var3)), (int)(Integer)var0[6]);
+      N.set((byte[])var8, (int)(var5 + 4693176246983802476), (int)(Integer)var0[4]);
+      N.set((byte[])var8, (int)(var5 + -1733077160691659174), (int)(Integer)var0[6]);
    }
 
    private static byte H(Object[] var0) {

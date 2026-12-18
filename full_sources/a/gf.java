@@ -336,8 +336,8 @@ public class gf {
    void Z(Object[] var1) {
       long var2 = (Long)var1[0];
       var2 = a ^ var2;
-      this.v = a<"y">(2246, 8208902890503479337L ^ var2);
-      this.l = a<"y">(2246, 8208902890503479337L ^ var2);
+      this.v = "/¾ӗ8<ݮ\tDǠы<";
+      this.l = "/¾ӗ8<ݮ\tDǠы<";
    }
 
    private boolean H(Object[] param1) {

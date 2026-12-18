@@ -926,7 +926,7 @@ public class Ut extends xC implements F5 {
    private static boolean R(Object[] var0) {
       long var1 = (Long)var0[0];
       var1 = a ^ var1;
-      return TV.M(a<"l">(3916, 5990599604619619009L ^ var1));
+      return TV.M(3104419845355446951);
    }
 
    private static @Nullable yV y(long param0, int param2, int param3) {
@@ -991,7 +991,7 @@ public class Ut extends xC implements F5 {
       String var1 = (String)var0[0];
       long var2 = (Long)var0[1];
       var2 = a ^ var2;
-      ia.N().g().X(sa.w(a<"l">(8163, 8314232189349554941L ^ var2) + var1));
+      ia.N().g().X(sa.w(676216672578948454 + var1));
    }
 
    @Generated

@@ -1137,9 +1137,9 @@ public class mL {
       int var1 = (Integer)var0[5];
       int var6 = (Integer)var0[0];
       long var7 = ((long)var5 << 56 | (long)var4 << 32 >>> 8 | (long)var1 << 40 >>> 40) ^ a;
-      return (long)(var6 & a<"n">(26178, 3247369487944650736L ^ var7)) << a<"n">(16824, 1963463802691889160L ^ var7)
-         | (long)(var2 & a<"n">(26178, 3247369487944650736L ^ var7)) << a<"n">(11644, 5452978062673528005L ^ var7)
-         | var3 + a<"n">(24541, 342737507677779553L ^ var7) & a<"n">(7500, 6151783103112279293L ^ var7);
+      return (long)(var6 & 696093299915341890) << -455267381595508231
+         | (long)(var2 & 696093299915341890) << 149268060630191728
+         | var3 + -7894031357464587964 & -7009775731596522860;
    }
 
    public boolean D(int param1, int param2, int param3) {

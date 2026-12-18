@@ -619,7 +619,7 @@ public class Ck {
       long var4 = (Long)var0[1];
       int var1 = (Integer)var0[2];
       var4 = a ^ var4;
-      return (int)(var2 >>> var1) & b<"o">(11073, 2146911605421239567L ^ var4);
+      return (int)(var2 >>> var1) & 6368422080055332405;
    }
 
    static {

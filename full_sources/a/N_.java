@@ -913,9 +913,9 @@ public class N_ implements AutoCloseable {
       long var3 = (Long)var1[0];
       int var2 = (Integer)var1[1];
       var3 = a ^ var3;
-      this.I = new gd(a<"n">(31520, 3511636459170684402L ^ var3), var2, var2, Dq.N());
+      this.I = new gd(-215070348772469855, var2, var2, Dq.N());
       this.y = RenderSystem.getDevice()
-         .createTexture(a<"n">(2638, 8947677134832446621L ^ var3), b<"o">(11131, 2269394154883136309L ^ var3), GpuFormat.D32_FLOAT, var2, var2, 1, 1);
+         .createTexture(4977729333933425872, -2335114519419343615, GpuFormat.D32_FLOAT, var2, var2, 1, 1);
       this.Z = RenderSystem.getDevice().createTextureView(this.y);
       RenderSystem.getDevice().createCommandEncoder().clearColorAndDepthTextures(this.I.a(), GuiRenderer.CLEAR_COLOR, this.y, 0.0);
    }

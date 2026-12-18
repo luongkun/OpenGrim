@@ -463,7 +463,7 @@ public class D7 {
 
       try {
          if (!R(var1)) {
-            throw new vg(a<"f">(24036, 3709515324228666553L ^ var2) + var4 + ":" + var1);
+            throw new vg("Non [a-z0-9/._-] character in path of location: " + var4 + ":" + var1);
          } else {
             return var1;
          }

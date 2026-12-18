@@ -956,7 +956,7 @@ public class C0S<T> {
       double var3 = (Double)var0[1];
       long var5 = (Long)var0[2];
       var5 = a ^ var5;
-      return Math.floorDiv((int)Math.floor((var1 + var3) * 0.5), a<"p">(24140, 2167375847192746534L ^ var5));
+      return Math.floorDiv((int)Math.floor((var1 + var3) * 0.5), "ы*¯㰙e༰X3#");
    }
 
    private static long F(Object[] var0) {
@@ -965,9 +965,9 @@ public class C0S<T> {
       int var2 = (Integer)var0[3];
       int var5 = (Integer)var0[1];
       var3 = a ^ var3;
-      return (var1 & b<"o">(5472, 5407726417096753941L ^ var3)) << a<"p">(9352, 6008853210559998152L ^ var3)
-         | (var5 & b<"o">(14240, 7074166550635373012L ^ var3)) << a<"p">(7102, 970176646195009529L ^ var3)
-         | var2 & b<"o">(5472, 5407726417096753941L ^ var3);
+      return (var1 & -7585783214359073029) << 9101090410925412059
+         | (var5 & 870992637313590652) << -5968378663906307603
+         | var2 & -7585783214359073029;
    }
 
    private static List lambda$merge$0(Long var0) {

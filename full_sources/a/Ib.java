@@ -130,7 +130,7 @@ public class Ib {
    void z(Object[] var1) {
       long var6 = (Long)var1[4];
       var6 = a ^ var6;
-      this.E = (boolean)a<"s">(31347, 9215250618830075973L ^ var6);
+      this.E = (boolean)"}y躴´±l2\u0019̆¸";
       this.n = (Float)var1[0];
       this.j = (Float)var1[1];
       this.L = (Float)var1[2];
@@ -142,7 +142,7 @@ public class Ib {
    void y(Object[] var1) {
       long var2 = (Long)var1[0];
       var2 = a ^ var2;
-      this.E = (boolean)a<"s">(14882, 7845938275298789467L ^ var2);
+      this.E = (boolean)"i5,V`ÆZ·¾j飇";
    }
 
    float e(Object[] var1) {

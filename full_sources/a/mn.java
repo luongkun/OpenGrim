@@ -47,7 +47,7 @@ public class mn {
    public mn(Uj var1) {
       long var2 = a ^ 60817138232963L;
       super();
-      this.x = b<"h">(14229, 5638948511853873645L ^ var2);
+      this.x = "뵧¨ጲ'\u000b>*-龺";
       this.d = var1.u(false);
       this.E = var1.O(32);
       this.Z = var1.u(false);
@@ -234,7 +234,7 @@ public class mn {
    public void u() {
       long var1 = a ^ 89738646138280L;
       this.d.B(false);
-      this.x = b<"h">(14229, 5639059815533578950L ^ var1);
+      this.x = "뵧¨ጲ'\u000b>*-龺";
    }
 
    public static void q(AY[] var0) {

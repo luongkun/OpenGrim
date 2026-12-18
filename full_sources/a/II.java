@@ -2492,9 +2492,9 @@ public class II extends OB {
       ln var1 = (ln)var0[1];
       long var2 = (Long)var0[0];
       var2 = ab ^ var2;
-      long var5 = b<"o">(2656, 5814294602274411820L ^ var2) - e<"z">(var1, 4824555746078545756L, var2);
-      long var7 = Math.min(d<"a">(2445, 1266472067344688208L ^ var2), (long)(e<"z">(var1, 4823404140393327001L, var2) * 100.0));
-      return var5 << b<"o">(27307, 2637173158312670693L ^ var2) | var7 << b<"o">(23158, 5099281716330743101L ^ var2) | var4;
+      long var5 = 2349064444228185749 - e<"z">(var1, 4824555746078545756L, var2);
+      long var7 = Math.min("Bvܑ±$λ¼*Ŵ¡ۓҥƲ+̕{힥k@笓Inꖞꃡ© ¤´¦³Pc֘\u0003;緛", (long)(e<"z">(var1, 4823404140393327001L, var2) * 100.0));
+      return var5 << 655899297643885983 | var7 << -2933630809087933154 | var4;
    }
 
    private static boolean i(Object[] param0) {

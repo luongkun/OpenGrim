@@ -33,8 +33,8 @@ public class C4 {
       long var4 = ((long)var1 << 32 | (long)var2 << 48 >>> 32 | (long)var3 << 48 >>> 48) ^ a;
       super();
       this.y = new ArrayList<>();
-      this.p = a<"i">(13572, 2350232577776644975L ^ var4);
-      this.n = a<"i">(10601, 5658463959994265347L ^ var4);
+      this.p = 1919887579519369260;
+      this.n = -8562497090520884620;
       this.d = Kj.t;
    }
 

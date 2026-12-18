@@ -58,6 +58,55 @@ def declared_class(text: str, fallback: str) -> str:
     return fallback
 
 
+SIG_RE = re.compile(r"(\w+)\s*\(([^)]*)\)\s*(?:throws[\w,\s]*)?\{\s*$")
+KEYWORDS = {"if", "while", "for", "catch", "switch", "return", "new", "synchronized"}
+
+
+def method_spans(text: str):
+    """[(start, end, key)] for each method/constructor body, key = name(types).
+
+    Line-based: Vineflower emits members at 3-space indent and the signature
+    line ends with '{'. (A regex over the whole file backtracks badly on the
+    maze-style bodies of the giant machinery classes.)
+    """
+    spans = []
+    offset = 0
+    for line in text.splitlines(True):
+        stripped = line.strip()
+        indent = len(line) - len(line.lstrip())
+        if indent == 3 and "(" in stripped and stripped.endswith("{"):
+            m = SIG_RE.search(stripped)
+            if m and m.group(1) not in KEYWORDS:
+                brace = offset + line.find("{")
+                depth, j = 0, brace
+                while j < len(text):
+                    if text[j] == "{":
+                        depth += 1
+                    elif text[j] == "}":
+                        depth -= 1
+                        if depth == 0:
+                            break
+                    j += 1
+                types = []
+                params = m.group(2).strip()
+                if params:
+                    for p in params.split(","):
+                        toks = [t for t in re.split(r"\s+", p.strip()) if t]
+                        types.append(" ".join(toks[:-1]) if len(toks) > 1 else toks[0])
+                spans.append((brace, j, f"{m.group(1)}({','.join(types)})"))
+        offset += len(line)
+    spans.sort()
+    return spans
+
+
+def enclosing_method(spans, pos: int) -> str:
+    key = ""
+    for start, end, k in spans:
+        if start <= pos <= end:
+            key = k
+    return key
+
+
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     consts_path = OUT / "literals.tsv"
@@ -127,10 +176,11 @@ def main() -> int:
                         break
                 return base, acc
 
+            spans = method_spans(text)
             for m in CALL_RE.finditer(text):
                 receiver, indy, idx, k, var = m.group(1), m.group(2), m.group(3), int(m.group(4)), m.group(5)
                 field, acc = lookup(var, m.start())
-                kf.write(f"{cls}\t{idx}\t{k ^ acc}\t{field}\t{indy}\t{receiver}\n")
+                kf.write(f"{cls}\t{idx}\t{k ^ acc}\t{field}\t{indy}\t{receiver}\t{enclosing_method(spans, m.start())}\n")
                 n_calls += 1
 
     print(f"classes with literals : {len(classes)}")

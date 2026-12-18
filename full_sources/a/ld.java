@@ -548,7 +548,7 @@ class ld {
       try {
          label30: {
             try {
-               String var10001 = a<"w">(2702, 3432293589945401921L ^ var3);
+               String var10001 = "equals";
                Class[] var10003 = new Class[]{Object.class};
                if (var2.getMethod(jzz.b(var10001, var2, var10003), var10003).getDeclaringClass() == Object.class) {
                   var13 = true;
@@ -563,7 +563,7 @@ class ld {
 
          var6 = var13;
       } catch (NoSuchMethodException var9) {
-         throw new AssertionError(a<"w">(13165, 1817129765590858659L ^ var3), var9);
+         throw new AssertionError("every class has equals", var9);
       }
 
       this.U.put(var2, var6);
@@ -3450,9 +3450,9 @@ class ld {
    void g(Object[] var1) {
       long var2 = (Long)var1[0];
       var2 = f ^ var2;
-      this.L.set(ValueLayout.JAVA_INT, c<"x">(27146, 4054869357375469906L ^ var2), 0);
-      this.L.set(ValueLayout.JAVA_INT, c<"x">(31930, 7855952962602807271L ^ var2), 0);
-      this.L.set(ValueLayout.JAVA_INT, c<"x">(9144, 8397460613943587046L ^ var2), 0);
+      this.L.set(ValueLayout.JAVA_INT, -461215892150002433, 0);
+      this.L.set(ValueLayout.JAVA_INT, -5598072673914357868, 0);
+      this.L.set(ValueLayout.JAVA_INT, 5202200751438375729, 0);
       this.W.clear();
    }
 
@@ -6018,7 +6018,7 @@ class ld {
                                     break label51;
                                  }
 
-                                 d<"ÿ">(var17, c<"x">(7627, 625726368485721318L ^ var4), -9140280052216538429L, var4);
+                                 d<"ÿ">(var17, -2860782556546043303, -9140280052216538429L, var4);
                                  var21 = var17;
                                  var10001 = var9;
                               }
@@ -8526,8 +8526,8 @@ class ld {
       var10007[1] = var6;
       var10007[0] = var5;
       d<"Ù">(var10007, 3191412244050531264L, var2);
-      var5.set(ValueLayout.ADDRESS, var6 + c<"x">(7466, 7847888783722277201L ^ var2), d<"ä">(var4, new Object[]{var10, var1}, 3192383112901982873L, var2));
-      var5.set(ValueLayout.JAVA_INT, var6 + c<"x">(2517, 2394064030115888544L ^ var2), var1.length());
+      var5.set(ValueLayout.ADDRESS, var6 + -7282469314612039610, d<"ä">(var4, new Object[]{var10, var1}, 3192383112901982873L, var2));
+      var5.set(ValueLayout.JAVA_INT, var6 + -5580732855403381635, var1.length());
    }
 
    private static void h(Object[] param0) {

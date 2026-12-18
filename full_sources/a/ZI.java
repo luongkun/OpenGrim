@@ -28,20 +28,20 @@ public class ZI extends Z2<qF> {
       long var4 = ((long)var1 << 32 | (long)var2 << 48 >>> 32 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new C7(
-            a<"v">(16020, 8624669626663723876L ^ var4),
+            "radar-arrow",
             List.of(
-               new rr(a<"v">(5889, 5120630104281500400L ^ var4), new lR(f9.g, null, false), false),
-               new rr(a<"v">(22590, 8718893830026659274L ^ var4), new lR(f9.q, null, false), false)
+               new rr("heading", new lR(f9.g, null, false), false),
+               new rr("selected", new lR(f9.q, null, false), false)
             ),
             List.of(
-               new Bn(a<"v">(31187, 213056659446244397L ^ var4), null),
-               new Bn(a<"v">(5885, 8541427250093181698L ^ var4), null),
-               new Bn(a<"v">(28118, 7143344476164304938L ^ var4), null),
-               new Bn(a<"v">(18310, 5830909357447518837L ^ var4), null),
-               new Bn(a<"v">(23452, 8989569793256457838L ^ var4), null),
-               new Bn(a<"v">(25064, 3746147182983691295L ^ var4), null),
-               new Bn(a<"v">(23498, 5090524132227778111L ^ var4), null),
-               new Bn(a<"v">(25731, 8513176585588160885L ^ var4), null)
+               new Bn("click", null),
+               new Bn("context-menu", null),
+               new Bn("context-press", null),
+               new Bn("double-click", null),
+               new Bn("drag-cancel", null),
+               new Bn("drag-start", null),
+               new Bn("middle-press", null),
+               new Bn("press", null)
             )
          ),
          qF.class

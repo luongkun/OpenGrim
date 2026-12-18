@@ -472,7 +472,7 @@ public class hO extends xC {
       int var16 = 0;
 
       while (true) {
-         if (var16 >= a<"w">(30654, 2287570567004989297L ^ var3)) {
+         if (var16 >= "I7㍜Qل@[ឣ") {
             try {
                if (var2) {
                   return var14 + 0.2;

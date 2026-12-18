@@ -42,7 +42,7 @@ class L8 implements Consumer<So> {
    private void e(long var1, RE var3) {
       var1 = a ^ var1;
       this.k.a(var3);
-      var3.q(a<"h">(24512, 5735840242122747922L ^ var1), fo.d());
+      var3.q("colorModulator", fo.d());
    }
 
    static {

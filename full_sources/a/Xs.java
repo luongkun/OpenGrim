@@ -28,18 +28,18 @@ public class Xs extends PC<Ld> {
       long var4 = ((long)var1 << 48 | (long)var2 << 32 >>> 16 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new ma(
-            a<"z">(14898, 4443457384570224659L ^ var4),
+            "world-tag",
             List.of(
-               new CNr(a<"z">(31414, 4427712930685763742L ^ var4), new lR(f9.q, null, false), true),
-               new CNr(a<"z">(12797, 7513411510764276702L ^ var4), new lR(f9.B, a<"z">(16621, 1382194170913979087L ^ var4), true), true),
-               new CNr(a<"z">(8544, 6285190601255983948L ^ var4), new lR(f9.U, null, false), true),
-               new CNr(a<"z">(4505, 1411095939644959667L ^ var4), new lR(f9.K, null, false), true),
-               new CNr(a<"z">(824, 2030300175805528349L ^ var4), new lR(f9.B, a<"z">(8575, 744526117183626068L ^ var4), true), true),
-               new CNr(a<"z">(13525, 898583167273832186L ^ var4), new lR(f9.U, null, false), true),
-               new CNr(a<"z">(25871, 5162460096080961327L ^ var4), new lR(f9.U, null, false), true),
-               new CNr(a<"z">(4969, 4813914254706354500L ^ var4), new lR(f9.B, a<"z">(16621, 1382194170913979087L ^ var4), true), true),
-               new CNr(a<"z">(21805, 3455721947096313604L ^ var4), new lR(f9.U, null, false), true),
-               new CNr(a<"z">(15876, 3920036208648750122L ^ var4), new lR(f9.B, a<"z">(16621, 1382194170913979087L ^ var4), true), true)
+               new CNr("badged", new lR(f9.q, null, false), true),
+               new CNr("dot", new lR(f9.B, "Tint", true), true),
+               new CNr("head", new lR(f9.U, null, false), true),
+               new CNr("icon", new lR(f9.K, null, false), true),
+               new CNr("look", new lR(f9.B, "ItemLook", true), true),
+               new CNr("name", new lR(f9.U, null, false), true),
+               new CNr("suffix", new lR(f9.U, null, false), true),
+               new CNr("tint", new lR(f9.B, "Tint", true), true),
+               new CNr("value", new lR(f9.U, null, false), true),
+               new CNr("wash", new lR(f9.B, "Tint", true), true)
             ),
             List.of(),
             List.of()

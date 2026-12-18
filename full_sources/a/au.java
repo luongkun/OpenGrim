@@ -215,7 +215,7 @@ public class au {
       System.arraycopy(this.p, this.G, var4, 0, var5);
       System.arraycopy(this.p, 0, var4, var5, this.G);
       this.p = var4;
-      this.G = a<"u">(21598, 3385842779961477609L ^ var2);
+      this.G = "8h°>̊\tΧR¨挍qqL̫])";
    }
 
    static {

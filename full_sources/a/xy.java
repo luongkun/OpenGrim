@@ -33,10 +33,10 @@ class xy extends AbstractTexture {
       this.texture = RenderSystem.getDevice()
          .createTexture(
             b,
-            a<"i">(11543, 7291562357170563043L ^ var1),
+            4060564593104371441,
             GpuFormat.RGBA8_UNORM,
-            a<"i">(28638, 7670881762895930667L ^ var1),
-            a<"i">(28638, 7670881762895930667L ^ var1),
+            -4320619783618101381,
+            -4320619783618101381,
             1,
             1
          );

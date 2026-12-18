@@ -39,7 +39,7 @@ class IT {
       super();
       this.R = new int[0];
       this.L = var1;
-      this.n = var1.allocate(Math.max((int)b, var2), a<"i">(31873, 7909305304126906021L ^ var3));
+      this.n = var1.allocate(Math.max((int)b, var2), "-:'\u0013ِʺ¿§nͱ");
    }
 
    MemorySegment F(Object[] var1) {
@@ -50,7 +50,7 @@ class IT {
       try {
          if (var2 > this.n.byteSize()) {
             this.n = this.L
-               .allocate(Math.max(var2, a<"i">(10671, 8657565448619447141L ^ var4) * this.n.byteSize()), a<"i">(31873, 7909241233040574024L ^ var4));
+               .allocate(Math.max(var2, -4583633352459197372 * this.n.byteSize()), -4646770061087814619);
          }
       } catch (Pl var6) {
          throw b<"u">(var6, 429141762680307102L, var4);

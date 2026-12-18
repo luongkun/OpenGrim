@@ -100,7 +100,7 @@ public class Hy {
       SymbolLookup var20;
       try {
          label75: {
-            FileLock var19 = var18.lock(0L, c<"l">(11701, 4250254096815223257L ^ var1), true);
+            FileLock var19 = var18.lock(0L, -4859934267796902695, true);
 
             try {
                try {
@@ -108,7 +108,7 @@ public class Hy {
                   var10005[1] = var8;
                   var10005[0] = var17;
                   if (!E(var10005)) {
-                     throw new IOException(var17 + a<"w">(2348, 8512242767697233893L ^ var1));
+                     throw new IOException(var17 + " changed between being written and being loaded");
                   }
                } catch (Throwable var25) {
                   throw d<"ÿ">(var25, -3204775343754719539L, var1);

@@ -2445,7 +2445,7 @@ public class gP {
       var2 = l ^ var2;
       this.C = 0.0F;
       this.v = 0.0F;
-      this.j = b<"i">(16876, 5252658306470296978L ^ var2);
+      this.j = "IZލ²@Ad⥙j8웣I|»®仍t`[J¡\u0015\u0010XfᾅN\u0015׉¯";
       this.u = this.K;
    }
 
@@ -4226,11 +4226,11 @@ public class gP {
       }
 
       double var8 = 0.0;
-      int var10 = b<"i">(18540, 4311647466966889110L ^ var2);
+      int var10 = -7329627746619901971;
 
       label54: {
          while (true) {
-            if (var10 <= b<"i">(28915, 6327972358543444529L ^ var2)) {
+            if (var10 <= 4252142589720415421) {
                if (var5 == null) {
                   break;
                }

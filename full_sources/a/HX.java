@@ -465,7 +465,7 @@ public class HX<T> {
       long var7 = ((long)var3 << 32 | (long)var4 << 48 >>> 32 | (long)var5 << 48 >>> 48) ^ a;
       this.i = (T)var1[0];
       this.F = (Integer)var1[1];
-      this.x = (boolean)b<"e">(13155, 8949143368853125041L ^ var7);
+      this.x = (boolean)-5019042267484393184;
    }
 
    static {

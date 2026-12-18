@@ -131,7 +131,7 @@ public class sC {
       long var2 = (Long)var1[1];
       int var4 = (Integer)var1[0];
       var2 = a ^ var2;
-      c<"E">((Cut)var1[2], this.R, var4 * b<"l">(32641, 5989223385254886589L ^ var2), -2604840579551091527L, var2);
+      c<"E">((Cut)var1[2], this.R, var4 * -6082788443620186985, -2604840579551091527L, var2);
    }
 
    void r(Object[] param1) {
@@ -1073,7 +1073,7 @@ public class sC {
       long var2 = (Long)var1[0];
       var2 = a ^ var2;
       int var4 = this.d.length * 2;
-      this.R = Arrays.copyOf(this.R, b<"l">(32641, 5989176730901116872L ^ var2) * var4);
+      this.R = Arrays.copyOf(this.R, 638226627038441512 * var4);
       this.i = Arrays.copyOf(this.i, 4 * var4);
       this.Z = Arrays.copyOf(this.Z, 4 * var4);
       this.d = Arrays.copyOf(this.d, var4);

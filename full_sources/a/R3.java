@@ -300,7 +300,7 @@ public class R3 extends AbstractTexture {
       long var2 = (Long)var1[0];
       NativeImage var4 = (NativeImage)var1[1];
       var2 = a ^ var2;
-      this.texture = RenderSystem.getDevice().createTexture(J1.K(a<"v">(6829, 7801520599615943405L ^ var2)), 5, GpuFormat.RGBA8_UNORM, this.Y, this.G, 1, 1);
+      this.texture = RenderSystem.getDevice().createTexture(J1.K("䢫¡㲲°=>69.ª"), 5, GpuFormat.RGBA8_UNORM, this.Y, this.G, 1, 1);
       this.textureView = RenderSystem.getDevice().createTextureView(this.texture);
       RenderSystem.getDevice().createCommandEncoder().writeToTexture(this.texture, var4);
       var4.close();

@@ -27,7 +27,7 @@ public class zD {
    private zD(long var1, long var3) {
       var3 = a ^ var3;
       super();
-      this.d = a<"z">(3515, 4077685054125536139L ^ var3);
+      this.d = 4424164833990874304;
       this.J = var1;
    }
 

@@ -205,7 +205,7 @@ public class fs {
 
          return false;
       });
-      this.X = Math.max(a<"j">(12912, 1961124200535810923L ^ var4), this.u.size() * 2);
+      this.X = Math.max("\u0016䋑A̶·ܣᎢND", this.u.size() * 2);
    }
 
    static {

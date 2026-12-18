@@ -364,7 +364,7 @@ public class dO {
       label17: {
          try {
             var10000 = this;
-            if (this.Y.get(ValueLayout.JAVA_INT, a<"c">(20875, 5693753649106796553L ^ var2)) == 0) {
+            if (this.Y.get(ValueLayout.JAVA_INT, 1530909441537374929) == 0) {
                var10001 = null;
                break label17;
             }
@@ -375,7 +375,7 @@ public class dO {
          var10001 = new mz(
             this.Y.getAtIndex(ValueLayout.JAVA_DOUBLE, 0L),
             this.Y.getAtIndex(ValueLayout.JAVA_DOUBLE, 1L),
-            this.Y.getAtIndex(ValueLayout.JAVA_DOUBLE, a<"c">(4315, 6952644467441959258L ^ var2))
+            this.Y.getAtIndex(ValueLayout.JAVA_DOUBLE, -8224944001829203976)
          );
       }
 

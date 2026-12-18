@@ -150,12 +150,12 @@ public non-sealed class BP<T> extends BF<T> {
                return var9;
             }
 
-            long var21 = b<"g">(20261, 7165551712780235251L ^ var1);
+            long var21 = -368506122244087850;
             // $VF: monitorexit
             return var21;
          }
 
-         long var20 = b<"g">(13564, 3901088209294707243L ^ var1);
+         long var20 = 83450043744758889;
          // $VF: monitorexit
          return var20;
       } finally {

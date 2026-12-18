@@ -71,10 +71,10 @@ class z4 {
       this.a = new ArrayList<>();
       this.y = new wx(var13);
       this.o = c<"È">("", 2037408898458332482L, var5);
-      this.t = new byte[a<"r">(27698, 5412621573535569117L ^ var5)];
+      this.t = new byte[-8159486368341831218];
       this.U = new WE(var9);
-      this.f = new long[a<"r">(30872, 3132953464773640314L ^ var5)];
-      this.D = new long[a<"r">(30872, 3132953464773640314L ^ var5)];
+      this.f = new long[-406539340112605966];
+      this.D = new long[-406539340112605966];
       this.m = var1;
       this.b = var2;
       this.Y = var3;
@@ -2353,7 +2353,7 @@ class z4 {
       var10004[0] = 1L;
       c<"I">(c<"k">(c<"I">(this, var10004, 5561333261709668450L, var2), 5565218148957915358L, var2), new Object[]{var6}, 5563928795865666650L, var2);
       this.k.clear();
-      this.N = a<"r">(25723, 242089757166063079L ^ var2);
+      this.N = "ZB·±e±\u0004놎귇8Htr\"햯5";
    }
 
    private void h(Object[] var1) {
@@ -2380,7 +2380,7 @@ class z4 {
                         break label54;
                      }
 
-                     c<"i">(var17, (boolean)a<"r">(10020, 8264107063244092681L ^ var2), -5288086751019057823L, var2);
+                     c<"i">(var17, (boolean)-8291543739510439124, -5288086751019057823L, var2);
                      var12++;
                      if (var10 == null) {
                         continue label54;
@@ -2433,7 +2433,7 @@ class z4 {
          var18 = this;
       }
 
-      var18.N = a<"r">(25723, 242124843213141574L ^ var2);
+      var18.N = -5180032056374807937;
    }
 
    private void P(Object[] var1) {
@@ -5704,7 +5704,7 @@ class z4 {
       }
 
       long var15 = c<"I">(this, new Object[]{var8}, -2289040257148690155L, var3);
-      int var17 = c<"I">(this, new Object[]{var8 + b<"r">(22367, 2921405027660103268L ^ var3)}, -2289579688866063376L, var3);
+      int var17 = c<"I">(this, new Object[]{var8 + 6500593870655219265}, -2289579688866063376L, var3);
       int[] var18 = new int[var17];
       int[] var19 = new int[var17];
       long[] var20 = new long[var17];
@@ -5712,10 +5712,10 @@ class z4 {
 
       label45:
       while (var21 < var17) {
-         long var22 = var8 + b<"r">(27950, 4988566007641031697L ^ var3) + b<"r">(25764, 1657230210608319898L ^ var3) * var21;
+         long var22 = var8 + -3442568099740080620 + 6280985498033530694 * var21;
          if (0L > var3) {
             try {
-               var20[var21] = c<"I">(this, new Object[]{var22 + b<"r">(22367, 2921405027660103268L ^ var3)}, -2289040257148690155L, var3);
+               var20[var21] = c<"I">(this, new Object[]{var22 + 6500593870655219265}, -2289040257148690155L, var3);
                var21++;
                if (var14 == null) {
                   continue;
@@ -5736,13 +5736,13 @@ class z4 {
                   return;
                }
 
-               var19[var21] = c<"I">(this, new Object[]{var22 + b<"r">(2624, 8438372197585691516L ^ var3)}, -2289579688866063376L, var3);
+               var19[var21] = c<"I">(this, new Object[]{var22 + -184289856791004828}, -2289579688866063376L, var3);
             } catch (IllegalArgumentException var25) {
                throw c<"È">(var25, -2289300477173835291L, var3);
             }
 
             try {
-               var20[var21] = c<"I">(this, new Object[]{var22 + b<"r">(22367, 2921405027660103268L ^ var3)}, -2289040257148690155L, var3);
+               var20[var21] = c<"I">(this, new Object[]{var22 + 6500593870655219265}, -2289040257148690155L, var3);
                var21++;
                if (var14 == null) {
                   continue label45;
@@ -6061,16 +6061,16 @@ class z4 {
       long var10 = (var3 ^ 53713618068582L) >>> 8;
       int var12 = (int)((var3 ^ 53713618068582L) << 56 >>> 56);
       float var13 = Float.intBitsToFloat(c<"I">(this, new Object[]{var5}, 8621241024185224301L, var3));
-      long var10001 = var5 + b<"r">(2624, 8438361011719058657L ^ var3);
+      long var10001 = var5 + 2431590442313534347;
       Object[] var10005 = new Object[]{null, null, Integer.valueOf((byte)var12)};
       var10005[1] = var10;
       var10005[0] = var10001;
       String var14 = c<"I">(this, var10005, 8628652882655877960L, var3);
       long var15 = var5
-         + b<"r">(22367, 2921393648016681465L ^ var3)
-         + c<"I">(this, new Object[]{var5 + b<"r">(2624, 8438361011719058657L ^ var3)}, 8621241024185224301L, var3);
+         + -5082708486508280139
+         + c<"I">(this, new Object[]{var5 + 2431590442313534347}, 8621241024185224301L, var3);
       Object var10000 = this.X;
-      var10001 = c<"I">(this, new Object[]{var15 + b<"r">(22367, 2921393648016681465L ^ var3)}, 8621781310873073288L, var3);
+      var10001 = c<"I">(this, new Object[]{var15 + -5082708486508280139}, 8621781310873073288L, var3);
       Object[] var10004 = new Object[]{null, var8};
       var10004[0] = var10001;
       Object var17 = c<"I">(var10000, var10004, 8624392253172206512L, var3);

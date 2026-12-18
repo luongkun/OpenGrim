@@ -38,7 +38,7 @@ class EW implements Consumer<So> {
       long var3 = var1 ^ 103128032937322L;
       super();
       this.K = this::l;
-      this.c = new float[b<"a">(1284, 526398116562158525L ^ var1)];
+      this.c = new float[1864062157599495978];
       this.a = new float[4];
    }
 
@@ -57,8 +57,8 @@ class EW implements Consumer<So> {
       this.c[3] = (float)(var15.au().vD() - var5);
       this.c[4] = (float)(var15.a0().v5() - var3);
       this.c[5] = (float)(var15.a0().vD() - var5);
-      this.c[b<"a">(8174, 5021447463906036174L ^ var13)] = (float)(var15.aT().v5() - var3);
-      this.c[b<"a">(19117, 8432153852531154062L ^ var13)] = (float)(var15.aT().vD() - var5);
+      this.c[-3163369673388590288] = (float)(var15.aT().v5() - var3);
+      this.c[-667479566455799710] = (float)(var15.aT().vD() - var5);
       this.l = (float)var7;
       this.Q = (float)var9;
       this.n = (float)var11;
@@ -76,7 +76,7 @@ class EW implements Consumer<So> {
       var3.l(a<"l">(13352, 6502121282626824059L ^ var1), this.c[0], this.c[1]);
       var3.l(a<"l">(6634, 2137701919237966527L ^ var1), this.c[2], this.c[3]);
       var3.l(a<"l">(29740, 5423220726209144699L ^ var1), this.c[4], this.c[5]);
-      var3.l(a<"l">(19770, 8042713454107549294L ^ var1), this.c[b<"a">(8174, 5021494966458530039L ^ var1)], this.c[b<"a">(19117, 8432193761421061559L ^ var1)]);
+      var3.l(a<"l">(19770, 8042713454107549294L ^ var1), this.c[-8791147012833755483], this.c[-1554289538759207461]);
       var3.O(a<"l">(16748, 4484920448899011134L ^ var1), this.n);
       var3.O(a<"l">(2220, 2959076018892184572L ^ var1), this.G);
       var3.q(a<"l">(27347, 8697287808663320962L ^ var1), this.a);

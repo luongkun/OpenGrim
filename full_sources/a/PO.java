@@ -28,13 +28,13 @@ public class PO extends PC<CNe> {
       long var4 = ((long)var1 << 48 | (long)var2 << 32 >>> 16 | (long)var3 << 48 >>> 48) ^ a;
       super(
          new ma(
-            a<"o">(21287, 4591661313015472453L ^ var4),
+            "island-direction",
             List.of(
-               new CNr(a<"o">(19086, 6591149634741958893L ^ var4), new lR(f9.g, null, false), true),
-               new CNr(a<"o">(21286, 5652803634571403590L ^ var4), new lR(f9.U, null, false), true),
-               new CNr(a<"o">(2620, 7501599655309097053L ^ var4), new lR(f9.q, null, false), true),
-               new CNr(a<"o">(9858, 4192964669811725543L ^ var4), new lR(f9.q, null, false), true),
-               new CNr(a<"o">(31733, 6074571780861381009L ^ var4), new lR(f9.B, a<"o">(2386, 1170562979844569909L ^ var4), false), true)
+               new CNr("angle", new lR(f9.g, null, false), true),
+               new CNr("label", new lR(f9.U, null, false), true),
+               new CNr("selected", new lR(f9.q, null, false), true),
+               new CNr("small", new lR(f9.q, null, false), true),
+               new CNr("tint", new lR(f9.B, "Color", false), true)
             ),
             List.of(),
             List.of()

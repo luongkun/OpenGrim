@@ -80,10 +80,10 @@ class CJ_ implements Consumer<B7> {
       long var1 = (Long)var0[2];
       od var4 = (od)var0[0];
       var1 = a ^ var1;
-      return (Math.round(Math.clamp((Float)var0[1], 0.0F, 255.0F)) & a<"u">(25136, 8600490012162000751L ^ var1)) << a<"u">(6543, 1870231935747325138L ^ var1)
-         | (Math.round(var4.W()) & a<"u">(25136, 8600490012162000751L ^ var1)) << a<"u">(2196, 5534710458904767946L ^ var1)
-         | (Math.round(var4.Z()) & a<"u">(25136, 8600490012162000751L ^ var1)) << a<"u">(9077, 8557048024052581929L ^ var1)
-         | Math.round(var4.e()) & a<"u">(25136, 8600490012162000751L ^ var1);
+      return (Math.round(Math.clamp((Float)var0[1], 0.0F, 255.0F)) & -9151561291019221699) << -2515789901277649975
+         | (Math.round(var4.W()) & -9151561291019221699) << 6464283289385988023
+         | (Math.round(var4.Z()) & -9151561291019221699) << -431653287155090823
+         | Math.round(var4.e()) & -9151561291019221699;
    }
 
    static {

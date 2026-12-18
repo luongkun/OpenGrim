@@ -48,7 +48,7 @@ public class bT {
    bT(C0D var1, long var2) {
       var2 = c ^ var2;
       super();
-      this.g = new int[a<"o">(31868, 7036815106452862738L ^ var2)];
+      this.g = new int["ˇa'.¡ޢr\u000b4ĝꑐ§ꂏҴ"];
       this.y = var1;
    }
 
@@ -101,8 +101,8 @@ public class bT {
       this.G = var2;
       b<"À">(7062308262370771612L, var4);
       this.a = (Ey)var1[3];
-      this.F = a<"o">(16117, 8562785977057526753L ^ var4);
-      this.w = (boolean)a<"o">(16117, 8562785977057526753L ^ var4);
+      this.F = "Վ۞پJ̄鬰㲋\u0013귯(::";
+      this.w = (boolean)"Վ۞پJ̄鬰㲋\u0013귯(::";
       fV var8 = b<"G">(var2, 7062252256467827479L, var4);
 
       try {

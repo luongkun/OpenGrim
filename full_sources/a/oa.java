@@ -336,7 +336,7 @@ public class oa {
    void u(Object[] var1) {
       long var2 = (Long)var1[0];
       var2 = a ^ var2;
-      this.I = (boolean)a<"g">(15063, 3865403388916731519L ^ var2);
+      this.I = (boolean)"s熻醶BA¯\u0017J,ٖ";
    }
 
    @Nullable ay r(Object[] param1) {
@@ -506,10 +506,10 @@ public class oa {
    void s(Object[] var1) {
       long var2 = (Long)var1[0];
       var2 = a ^ var2;
-      this.z = a<"g">(29624, 7955004227447466355L ^ var2);
-      this.h = a<"g">(29624, 7955004227447466355L ^ var2);
-      this.e = a<"g">(29624, 7955004227447466355L ^ var2);
-      this.I = (boolean)a<"g">(15063, 3865457587323920413L ^ var2);
+      this.z = 1772765144147018268;
+      this.h = 1772765144147018268;
+      this.e = 1772765144147018268;
+      this.I = (boolean)-5001387792532012120;
    }
 
    private int n(Object[] var1) {

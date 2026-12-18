@@ -67,7 +67,7 @@ public class l3 {
       this.Z = O;
       this.s = null;
       this.e = 0.0;
-      this.I = (boolean)b<"t">(2516, 1725785758641878779L ^ var2);
+      this.I = (boolean)-5963630822275464055;
       return this;
    }
 
@@ -110,7 +110,7 @@ public class l3 {
       this.Z = var4.j7();
       this.s = var4._z();
       this.e = 0.0;
-      this.I = (boolean)b<"t">(2516, 1725805582029663588L ^ var2);
+      this.I = (boolean)-1010412144987513250;
       return this;
    }
 
@@ -363,7 +363,7 @@ public class l3 {
       this.Z = fI.q(G4.H, this.Q);
       this.s = null;
       this.e = 0.0;
-      this.I = (boolean)b<"t">(2516, 1725847982313815315L ^ var5);
+      this.I = (boolean)-5347233450780978651;
    }
 
    private void T(Object[] var1) {

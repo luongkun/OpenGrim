@@ -83,7 +83,7 @@ public class CJ9 {
       this.O = this::i;
       this.k = ByteBuffer.allocate(w).order(ByteOrder.nativeOrder());
       this.f = n_.T;
-      this.X = b<"f">(5712, 7636440682620847520L ^ var5);
+      this.X = -6504391400788936164;
       this.v = new HX<>(var1);
       this.N = new yZ[var1];
       this.C = new FR[var1];
@@ -1339,10 +1339,10 @@ public class CJ9 {
       long var15 = var8 ^ 24923004955052L;
       r5 var10004 = r5.N;
       b var10000 = this.d.c(new Object[]{var6, var15, var4, var10004});
-      double var10001 = (var11 >>> b<"f">(30673, 4760022534610516821L ^ var8) & b<"f">(4444, 4625230323996040667L ^ var8)) / 255.0;
-      double var10002 = (var11 >>> b<"f">(25750, 2479768818938800147L ^ var8) & b<"f">(4444, 4625230323996040667L ^ var8)) / 255.0;
-      double var10003 = (var11 & b<"f">(4444, 4625230323996040667L ^ var8)) / 255.0;
-      Object[] var10006 = new Object[]{null, null, null, (var11 >>> b<"f">(20033, 6521281594618495682L ^ var8)) / 255.0};
+      double var10001 = (var11 >>> -3850097562383359478 & -2759747803873990144) / 255.0;
+      double var10002 = (var11 >>> 6818273396358291479 & -2759747803873990144) / 255.0;
+      double var10003 = (var11 & -2759747803873990144) / 255.0;
+      Object[] var10006 = new Object[]{null, null, null, (var11 >>> 244393960043596476) / 255.0};
       var10006[2] = var10003;
       var10006[1] = var10002;
       var10006[0] = var10001;
@@ -3196,12 +3196,12 @@ public class CJ9 {
       var2 = a ^ var2;
       long var4 = var2 ^ 16886058370313L;
       this.k.clear();
-      this.D = b<"f">(16658, 7815394989069241886L ^ var2);
-      this.X = b<"f">(5712, 7636490918852221272L ^ var2);
+      this.D = 4563237868991269042;
+      this.X = 740839133918967640;
       this.v.h();
       Arrays.fill(this.N, 0, this.i, null);
       Arrays.fill(this.C, 0, this.i, null);
-      this.i = b<"f">(16658, 7815394989069241886L ^ var2);
+      this.i = 4563237868991269042;
       this.T.Z(new Object[]{var4});
    }
 
