@@ -46,30 +46,30 @@ public class _a extends _A<Nk> {
 
    private _a(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"o">(31932, 2447149384733860626L ^ var1);
+      String var10003 = "ConfigCard";
       FC[] var10004 = new FC[11];
-      var10004[0] = new FC(a<"o">(25500, 5988941542040878140L ^ var1), new lR(d<"ô">(-3612575213795956672L, var1), null, false));
-      var10004[1] = new FC(a<"o">(29391, 2135407037366152549L ^ var1), new lR(d<"ô">(-3613183179004760100L, var1), null, false));
-      var10004[2] = new FC(a<"o">(21208, 6554239978295233904L ^ var1), new lR(d<"ô">(-3613472788623054253L, var1), null, false));
+      var10004[0] = new FC("date", new lR(d<"ô">(-3612575213795956672L, var1), null, false));
+      var10004[1] = new FC("delay", new lR(d<"ô">(-3613183179004760100L, var1), null, false));
+      var10004[2] = new FC("favourite", new lR(d<"ô">(-3613472788623054253L, var1), null, false));
       var10004[3] = new FC(
-         a<"o">(3550, 6047438570490614389L ^ var1), new lR(d<"ô">(-3614111754939509148L, var1), a<"o">(13227, 4832815263447968777L ^ var1), false)
+         "icon", new lR(d<"ô">(-3614111754939509148L, var1), "Picture", false)
       );
-      var10004[4] = new FC(a<"o">(25088, 2435795353550667169L ^ var1), new lR(d<"ô">(-3613183179004760100L, var1), null, false));
-      var10004[5] = new FC(a<"o">(15327, 8793083769082733683L ^ var1), new lR(d<"ô">(-3613183179004760100L, var1), null, false));
+      var10004[4] = new FC("id", new lR(d<"ô">(-3613183179004760100L, var1), null, false));
+      var10004[5] = new FC("key", new lR(d<"ô">(-3613183179004760100L, var1), null, false));
       var10004[6] = new FC(
-         a<"o">(14308, 2625511644648171591L ^ var1), new lR(d<"ô">(-3613472788623054253L, var1), null, false)
+         "leaving", new lR(d<"ô">(-3613472788623054253L, var1), null, false)
       );
       var10004[7] = new FC(
-         a<"o">(32630, 2062309750615351504L ^ var1), new lR(d<"ô">(-3612575213795956672L, var1), null, false)
+         "name", new lR(d<"ô">(-3612575213795956672L, var1), null, false)
       );
       var10004[8] = new FC(
-         a<"o">(2858, 3818446573432362117L ^ var1), new lR(d<"ô">(-3613472788623054253L, var1), null, false)
+         "opened", new lR(d<"ô">(-3613472788623054253L, var1), null, false)
       );
       var10004[9] = new FC(
-         a<"o">(8123, 2819347718263095318L ^ var1), new lR(d<"ô">(-3613472788623054253L, var1), null, false)
+         "rise", new lR(d<"ô">(-3613472788623054253L, var1), null, false)
       );
       var10004[10] = new FC(
-         a<"o">(474, 4039368908369026675L ^ var1), new lR(d<"ô">(-3613183179004760100L, var1), null, false)
+         "status", new lR(d<"ô">(-3613183179004760100L, var1), null, false)
       );
       super(new QR(var10003, List.of(var10004), List.of()), Nk.class);
    }

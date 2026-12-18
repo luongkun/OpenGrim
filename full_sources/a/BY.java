@@ -62,14 +62,14 @@ public class BY {
             float[] var8xx = var1.ZW();
             float[] var9xx = var1.Zv();
             var5x.O(a<"j">(3119, 3446177847106776180L ^ var6xx), var1.ch());
-            var5x.O(a<"j">(29085, 7034484635694289364L ^ var6xx), var1.c4());
-            var5x.O(a<"j">(5448, 1384019476926575917L ^ var6xx), var1.cP());
+            var5x.O("¯m±CV]", var1.c4());
+            var5x.O("앦/", var1.cP());
             var5x.O(a<"j">(1768, 5548983424780805797L ^ var6xx), var1.ck());
-            var5x.S(a<"j">(886, 5291822558822834996L ^ var6xx), var8xx[0], var8xx[1], var8xx[2], var8xx[3]);
+            var5x.S("d-³fٗIݡce?", var8xx[0], var8xx[1], var8xx[2], var8xx[3]);
             var5x.S(a<"j">(5700, 5295397676622001681L ^ var6xx), 1.0F, 1.0F, 1.0F, 1.0F);
-            var5x.O(a<"j">(16165, 4942366632550145897L ^ var6xx), var1.cY());
-            var5x.O(a<"j">(4253, 5627117796404375799L ^ var6xx), var1.cb());
-            var5x.S(a<"j">(18949, 203957802860800579L ^ var6xx), var9xx[0], var9xx[1], var9xx[2], var9xx[3]);
+            var5x.O("O\u001dȵ°ɂݪ殲&8¡", var1.cY());
+            var5x.O("Rƞfp놨4\u0011긅", var1.cb());
+            var5x.S("¤z̜}§P.\u0011>rO!ײ", var9xx[0], var9xx[1], var9xx[2], var9xx[3]);
             var5x.O(a<"j">(25093, 83089540877075028L ^ var6xx), var1.ce());
          });
       });
@@ -186,8 +186,8 @@ public class BY {
          var6x.H(var5x -> {
             long var6xx = ((long)var7x << 32 | var8x << 32 >>> 32) ^ a;
             boolean var10000x = b<"ã">(-3478835937344371191L, var6xx);
-            var5x.S(a<"j">(886, 5291767283358224638L ^ var6xx), var7[0], var7[1], var7[2], var7[3]);
-            var5x.O(a<"j">(32382, 9055678211691589119L ^ var6xx), var1.qG());
+            var5x.S("tintColor", var7[0], var7[1], var7[2], var7[3]);
+            var5x.O("mirrorOpacity", var1.qG());
             boolean var8xx = var10000x;
 
             String var10001;
@@ -196,7 +196,7 @@ public class BY {
                label21: {
                   try {
                      var10xx = var5x;
-                     var10001 = a<"j">(16650, 908923973816029855L ^ var6xx);
+                     var10001 = "mirrorFlip";
                      var10002 = var1.Pk();
                      if (!var8xx) {
                         break label22;

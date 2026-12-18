@@ -389,3 +389,34 @@ singles/pairs hằng số của class (mặt nạ khi salt field tự triệt ti
 Còn lại 591 row: nặng nhất `a.iI` (179 — call nội bộ machinery,
 invocation-dependent), `a.Xe` (42), `a.tC` (32), `a.BY` (21 — nhóm biểu thức
 SSA `var6xx/var7x` mà extractor không suy được mask dạng bit-slicing).
+
+---
+
+## 15. Per-method pending + SSA evaluate — lên 97,7%
+
+Hai sửa chữa cuối ở sweep:
+
+1. **Pending theo subsystem**: một group (indy, hint, method) có thể trộn
+   int và string (cùng tên indy, khác MethodType → bootstrap khác nhau — ca
+   `a.Xe`). Trước đây combo đầu tiên "thắng" là đóng cả group kể cả khi áp
+   được 0 row. Nay mỗi subsystem xử lý phần row còn pending của nó.
+2. **SSA evaluator** cho hint dạng `var6xx/var12xx`: đi các assignment trong
+   method theo thứ tự, seed field bằng giá trị runtime từ pool dump và long
+   param bằng giá trị đã capture (khi param chỉ có một giá trị duy nhất),
+   đánh giá biểu thức Java (shift/xor/cast...) tại call site để suy salt
+   trực tiếp. Gỡ được 9 row của `a.BY` (vd `shiftBlue`, `contour`); các group
+   còn lại (`a.Z1`, `a.Xq`, `a.W_`) là clone native — hằng số không có trong
+   source nên SSA chưa áp được.
+
+| Chỉ số | Mục 14 | Mục 15 |
+|---|---|---|
+| Decoded ok (occurrence) | 21.307/21.898 (97,3%) | **21.402/21.898 (97,7%)** |
+| Classes sạch hoàn toàn | 747/794 | **750/794** |
+| Classes còn unresolved | 47 | **44** |
+| Decoder call còn trong source | 595 | **500** |
+| Strings trong `full_sources/` | 4.303 | **4.398** |
+
+496 row còn lại chủ yếu là trần machinery-internal: các method `Object[]`
+dispatch của `a.iI` (178) và tương tự ở `a.tC`/`a.e8`/`a.Ww` — salt nằm trong
+phần tử mảng truyền vào theo từng invocation, không tồn tại plaintext tĩnh
+cho call site.

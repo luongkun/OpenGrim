@@ -35,59 +35,59 @@ public class Xe extends PC<tn> {
 
    private Xe(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"a">(1764, 7952825545292221735L ^ var1);
+      String var10003 = "theme-editor";
       List var10004 = List.of(
-         new CNr(a<"a">(18434, 2506703118951728075L ^ var1), new lR(d<"B">(-1923958639883822551L, var1), null, false), true),
-         new CNr(a<"a">(24848, 8776916697072626385L ^ var1), new lR(d<"B">(-1923958639883822551L, var1), null, false), true),
-         new CNr(a<"a">(16073, 2280121148689429763L ^ var1), new lR(d<"B">(-1924527682129786908L, var1), null, false), true),
-         new CNr(a<"a">(6745, 8455329220415918475L ^ var1), new lR(d<"B">(-1923958639883822551L, var1), null, false), true),
-         new CNr(a<"a">(29576, 8904556280952027256L ^ var1), new lR(d<"B">(-1924527682129786908L, var1), null, false), true),
-         new CNr(a<"a">(23307, 2166661323250192596L ^ var1), new lR(d<"B">(-1923958639883822551L, var1), null, false), true),
-         new CNr(a<"a">(23849, 4628607665810986739L ^ var1), new lR(d<"B">(-1924527682129786908L, var1), null, false), true),
-         new CNr(a<"a">(8644, 3983613413865466377L ^ var1), new lR(d<"B">(-1924674427083021256L, var1), a<"a">(5136, 783603704252309444L ^ var1), false), false),
-         new CNr(a<"a">(6723, 4817063797079871903L ^ var1), new lR(d<"B">(-1923958639883822551L, var1), null, false), true)
+         new CNr("adding", new lR(d<"B">(-1923958639883822551L, var1), null, false), true),
+         new CNr("creating", new lR(d<"B">(-1923958639883822551L, var1), null, false), true),
+         new CNr("current", new lR(d<"B">(-1924527682129786908L, var1), null, false), true),
+         new CNr("importing", new lR(d<"B">(-1923958639883822551L, var1), null, false), true),
+         new CNr("menu", new lR(d<"B">(-1924527682129786908L, var1), null, false), true),
+         new CNr("open", new lR(d<"B">(-1923958639883822551L, var1), null, false), true),
+         new CNr("page", new lR(d<"B">(-1924527682129786908L, var1), null, false), true),
+         new CNr("pages", new lR(d<"B">(-1924674427083021256L, var1), "ThemePage", false), false),
+         new CNr("settled", new lR(d<"B">(-1923958639883822551L, var1), null, false), true)
       );
       Fn[] var10005 = new Fn[17];
-      var10005[0] = new Fn(a<"a">(25863, 8528092366772596418L ^ var1), List.of());
-      var10005[1] = new Fn(a<"a">(28276, 4065629589037311416L ^ var1), List.of());
-      var10005[2] = new Fn(a<"a">(22885, 7499205141396804269L ^ var1), List.of());
-      var10005[3] = new Fn(a<"a">(11731, 5936376544029713922L ^ var1), List.of());
-      var10005[4] = new Fn(a<"a">(25662, 1557551332224364538L ^ var1), List.of());
-      var10005[5] = new Fn(a<"a">(7135, 2284211677022982152L ^ var1), List.of());
-      var10005[6] = new Fn(a<"a">(4176, 5086457740948577185L ^ var1), List.of());
+      var10005[0] = new Fn("close", List.of());
+      var10005[1] = new Fn("closeAdding", List.of());
+      var10005[2] = new Fn("closeCreating", List.of());
+      var10005[3] = new Fn("closeImporting", List.of());
+      var10005[4] = new Fn("closeMenu", List.of());
+      var10005[5] = new Fn("confirmImport", List.of());
+      var10005[6] = new Fn("create", List.of());
       var10005[7] = new Fn(
-         a<"a">(8531, 953497138963524243L ^ var1), List.of(new lR(d<"B">(-1925228889504729236L, var1), a<"a">(20646, 2256610746183375733L ^ var1), false))
+         "load", List.of(new lR(d<"B">(-1925228889504729236L, var1), "ThemeDot", false))
       );
       var10005[8] = new Fn(
-         a<"a">(27098, 7066972571251270168L ^ var1), List.of(new lR(d<"B">(-1925228889504729236L, var1), a<"a">(20646, 2256610746183375733L ^ var1), false))
+         "manage", List.of(new lR(d<"B">(-1925228889504729236L, var1), "ThemeDot", false))
       );
-      var10005[9] = new Fn(a<"a">(30680, 5409041544212577280L ^ var1), List.of());
-      var10005[10] = new Fn(a<"a">(22543, 4563069646065816530L ^ var1), List.of());
-      var10005[11] = new Fn(a<"a">(17199, 6891752172123867369L ^ var1), List.of());
+      var10005[9] = new Fn("openAdding", List.of());
+      var10005[10] = new Fn("openCreating", List.of());
+      var10005[11] = new Fn("openImporting", List.of());
       var10005[12] = new Fn(
-         a<"a">(16550, 5970157996685806463L ^ var1), List.of(new lR(d<"B">(-1925228889504729236L, var1), a<"a">(20646, 2256610746183375733L ^ var1), false))
+         "remove", List.of(new lR(d<"B">(-1925228889504729236L, var1), "ThemeDot", false))
       );
       var10005[13] = new Fn(
-         a<"a">(16507, 6645367832435674037L ^ var1), List.of(new lR(d<"B">(-1925228889504729236L, var1), a<"a">(20646, 2256610746183375733L ^ var1), false))
+         "share", List.of(new lR(d<"B">(-1925228889504729236L, var1), "ThemeDot", false))
       );
       var10005[14] = new Fn(
-         a<"a">(21612, 475733528794619806L ^ var1), List.of(new lR(d<"B">(-1924527682129786908L, var1), null, false))
+         "turn", List.of(new lR(d<"B">(-1924527682129786908L, var1), null, false))
       );
       var10005[15] = new Fn(
-         a<"a">(31726, 279457252630425633L ^ var1), List.of(new lR(d<"B">(-1924527682129786908L, var1), null, false))
+         "turnTo", List.of(new lR(d<"B">(-1924527682129786908L, var1), null, false))
       );
-      var10005[16] = new Fn(a<"a">(29922, 1460108730917420841L ^ var1), List.of());
+      var10005[16] = new Fn("turned", List.of());
       super(
          new ma(
             var10003,
             var10004,
             List.of(var10005),
             List.of(
-               new eg(a<"a">(26214, 1602316900952075704L ^ var1), a<"a">(10032, 163708029646154987L ^ var1)),
-               new eg(a<"a">(25466, 4664418765618243756L ^ var1), a<"a">(10032, 163708029646154987L ^ var1)),
-               new eg(a<"a">(14927, 1588853980903256479L ^ var1), a<"a">(10032, 163708029646154987L ^ var1)),
-               new eg(a<"a">(15777, 8219635879333803622L ^ var1), a<"a">(10032, 163708029646154987L ^ var1)),
-               new eg(a<"a">(1213, 6640543646059302760L ^ var1), a<"a">(10032, 163708029646154987L ^ var1))
+               new eg("blur", "option-list"),
+               new eg("coding", "option-list"),
+               new eg("colors", "option-list"),
+               new eg("glass", "option-list"),
+               new eg("naming", "option-list")
             )
          ),
          tn.class

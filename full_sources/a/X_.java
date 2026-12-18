@@ -35,71 +35,71 @@ public class X_ extends PC<OP> {
 
    private X_(long var1) {
       var1 = a ^ var1;
-      String var10003 = a<"i">(26481, 7604435555124203161L ^ var1);
+      String var10003 = "hotkey-window";
       List var10004 = List.of(
          new CNr(
-            a<"i">(26214, 5798136822277722010L ^ var1), new lR(d<"È">(-2535178780616484601L, var1), a<"i">(5981, 3825320896951172777L ^ var1), false), false
+            "bindings", new lR(d<"È">(-2535178780616484601L, var1), "SettingHotkey", false), false
          ),
          new CNr(
-            a<"i">(11631, 2272832980937573515L ^ var1), new lR(d<"È">(-2535178780616484601L, var1), a<"i">(30183, 8609604162979290119L ^ var1), false), false
+            "crumbs", new lR(d<"È">(-2535178780616484601L, var1), "SettingCrumb", false), false
          ),
-         new CNr(a<"i">(17889, 3669957412030671889L ^ var1), new lR(d<"È">(-2534755441434999040L, var1), null, false), true),
-         new CNr(a<"i">(2269, 5102456787578986804L ^ var1), new lR(d<"È">(-2535178780616484601L, var1), a<"i">(7494, 970347460846695607L ^ var1), false), false),
-         new CNr(a<"i">(20441, 1350228381722535475L ^ var1), new lR(d<"È">(-2535080692569233354L, var1), null, false), true),
-         new CNr(a<"i">(11909, 2930949864999946080L ^ var1), new lR(d<"È">(-2534755441434999040L, var1), null, false), true),
-         new CNr(a<"i">(7829, 1419223821163542374L ^ var1), new lR(d<"È">(-2535080692569233354L, var1), null, false), true),
-         new CNr(a<"i">(29285, 8458921860731231131L ^ var1), new lR(d<"È">(-2535080692569233354L, var1), null, false), true),
-         new CNr(a<"i">(6235, 7172647102264095152L ^ var1), new lR(d<"È">(-2535178780616484601L, var1), a<"i">(8747, 788911823031929799L ^ var1), false), false)
+         new CNr("empty", new lR(d<"È">(-2534755441434999040L, var1), null, false), true),
+         new CNr("groups", new lR(d<"È">(-2535178780616484601L, var1), "SettingGroup", false), false),
+         new CNr("modeOpen", new lR(d<"È">(-2535080692569233354L, var1), null, false), true),
+         new CNr("open", new lR(d<"È">(-2534755441434999040L, var1), null, false), true),
+         new CNr("shownOpen", new lR(d<"È">(-2535080692569233354L, var1), null, false), true),
+         new CNr("valueOpen", new lR(d<"È">(-2535080692569233354L, var1), null, false), true),
+         new CNr("values", new lR(d<"È">(-2535178780616484601L, var1), "SettingPick", false), false)
       );
       Fn[] var10005 = new Fn[16];
       var10005[0] = new Fn(
-         a<"i">(22159, 5885743015488552816L ^ var1),
+         "bind",
          List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false), new lR(d<"È">(-2535080692569233354L, var1), null, false))
       );
       var10005[1] = new Fn(
-         a<"i">(11858, 9007526674699782048L ^ var1),
+         "chooseMode",
          List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false), new lR(d<"È">(-2534755441434999040L, var1), null, false))
       );
       var10005[2] = new Fn(
-         a<"i">(29767, 8685490624957210045L ^ var1),
+         "chooseShown",
          List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false), new lR(d<"È">(-2534755441434999040L, var1), null, false))
       );
       var10005[3] = new Fn(
-         a<"i">(2719, 2888887781262009186L ^ var1),
+         "chooseValue",
          List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false), new lR(d<"È">(-2535080692569233354L, var1), null, false))
       );
-      var10005[4] = new Fn(a<"i">(25659, 8877783903780261333L ^ var1), List.of());
-      var10005[5] = new Fn(a<"i">(15139, 5893893848148087510L ^ var1), List.of());
+      var10005[4] = new Fn("close", List.of());
+      var10005[5] = new Fn("closeChips", List.of());
       var10005[6] = new Fn(
-         a<"i">(17531, 2474402609101696404L ^ var1), List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false))
+         "delete", List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false))
       );
-      var10005[7] = new Fn(a<"i">(18651, 7460414090480574764L ^ var1), List.of());
+      var10005[7] = new Fn("ignore", List.of());
       var10005[8] = new Fn(
-         a<"i">(21431, 6926622844403972689L ^ var1), List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false))
+         "listen", List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false))
       );
       var10005[9] = new Fn(
-         a<"i">(29458, 1642565090440796917L ^ var1), List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false))
+         "openMode", List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false))
       );
       var10005[10] = new Fn(
-         a<"i">(10251, 8869138199795597821L ^ var1), List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false))
+         "openShown", List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false))
       );
       var10005[11] = new Fn(
-         a<"i">(20652, 8288427113728637268L ^ var1), List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false))
+         "openValue", List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false))
       );
       var10005[12] = new Fn(
-         a<"i">(6796, 3298879942905181037L ^ var1),
+         "slide",
          List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false), new lR(d<"È">(-2535156733352082023L, var1), null, false))
       );
       var10005[13] = new Fn(
-         a<"i">(4429, 4620176635091630260L ^ var1),
+         "slideHigh",
          List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false), new lR(d<"È">(-2535156733352082023L, var1), null, false))
       );
       var10005[14] = new Fn(
-         a<"i">(5237, 6278931857375346062L ^ var1),
+         "slideLow",
          List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false), new lR(d<"È">(-2535156733352082023L, var1), null, false))
       );
       var10005[15] = new Fn(
-         a<"i">(30904, 8690802993391259989L ^ var1), List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false))
+         "stop", List.of(new lR(d<"È">(-2535080692569233354L, var1), null, false))
       );
       super(new ma(var10003, var10004, List.of(var10005), List.of()), OP.class);
    }
