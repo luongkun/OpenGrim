@@ -37,3 +37,5 @@ grim-5.0-full-sources.zip
 decompiled_full/recovery-bundle/native/*.dll
 full_sources/recovery-bundle/native/*.dll
 tools/probe/build/
+tools/probe/build-capture/
+__pycache__/
